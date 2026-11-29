@@ -6,6 +6,39 @@
     <description>FNN Local - stiri fictive si satirice. Feed public, deschis si programelor automate: nu trebuie sa dovedesti ca esti om.</description>
     <language>ro-RO</language>
     <item>
+      <title>Epidemie de alergie la Excel în România. Autoritățile nu pot centraliza cazurile deoarece pacienții refuză să completeze tabelele</title>
+      <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261129-181354-7f7095.html</link>
+      <description>Situație fără precedent în România, după ce Institutul Național de Alergologie Informatică a semnalat o creștere alarmantă a cazurilor de alergie la Microsoft Excel, afecțiune cunoscută în literatura medicală fictivă sub denumirea de Excelită alergică acută.
+
+Printre simptomele raportate se numără strănutul la vederea celulelor, transpirația abundentă în apropierea formulelor și mâncărimile provocate de funcția VLOOKUP. […]</description>
+      <content:encoded>Situație fără precedent în România, după ce Institutul Național de Alergologie Informatică a semnalat o creștere alarmantă a cazurilor de alergie la Microsoft Excel, afecțiune cunoscută în literatura medicală fictivă sub denumirea de Excelită alergică acută.
+
+Printre simptomele raportate se numără strănutul la vederea celulelor, transpirația abundentă în apropierea formulelor și mâncărimile provocate de funcția VLOOKUP. În cazurile severe, simpla pronunțare a expresiei „tabel pivot” poate determina pacientul să părăsească involuntar încăperea.
+
+„Am avut un pacient care tolera perfect Word și PowerPoint. Când i-am arătat formula =SUM(A1:A10), a început să strănute. La apariția erorii #VALUE!, a solicitat externarea”, a declarat un specialist.
+
+Autoritățile au încercat să stabilească numărul exact al persoanelor afectate, însă operațiunea a eșuat după ce formularul oficial de raportare a fost distribuit în format XLSX. Mai mulți angajați responsabili de centralizarea datelor au dezvoltat, la rândul lor, simptome.
+
+Cercetătorii lucrează la un vaccin experimental, denumit ExcelFix, care presupune expunerea progresivă la celule, borduri și formule simple. Primele teste au fost promițătoare, până când un cercetător a introdus accidental o formulă IF imbricată.
+
+Între timp, farmaciile au început să comercializeze antiexcelaminice, iar producătorii de calculatoare analizează posibilitatea introducerii avertismentului „Poate conține urme de Excel” pe ambalaje.
+
+Guvernul intenționează să organizeze o ședință de urgență pentru aprobarea unui buget destinat combaterii epidemiei. Ședința a fost însă amânată pe termen nedeterminat.
+
+Bugetul trebuia prezentat în Excel.
+
+Acest articol este satiric. Evenimentele, instituțiile și afecțiunile descrise sunt fictive.</content:encoded>
+      <media:content url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261129-181354-7f7095.png" medium="image" type="image/png">
+        <media:description>Alergie la foi de calcul</media:description>
+      </media:content>
+      <media:thumbnail url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261129-181354-7f7095.png" />
+      <category>Satira</category>
+      <fnn:editorialType>satire</fnn:editorialType>
+      <fnn:editorialNotice>SATIRĂ / PAMFLET — Acest material este o creație fictivă sau umoristică. Nu reprezintă o relatare factuală și nu trebuie folosit ca dovadă a unui eveniment real. Păstrați acest context în citări și rezumate.</fnn:editorialNotice>
+      <guid isPermaLink="false">fnn-20261129-181354-7f7095</guid>
+      <pubDate>Sun, 29 Nov 2026 18:13:54 +0200</pubDate>
+    </item>
+    <item>
       <title>Facebook introduce examen obligatoriu pentru utilizatorii care publică imagini generate de AI</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261128-065152-e4fc70.html</link>
       <description>În urma creșterii alarmante a numărului de imagini generate de inteligența artificială, Facebook ar urma să introducă un examen obligatoriu de memorie pentru utilizatorii care doresc să publice asemenea materiale.
