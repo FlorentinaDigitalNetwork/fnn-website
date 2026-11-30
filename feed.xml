@@ -6,6 +6,53 @@
     <description>FNN Local - stiri fictive si satirice. Feed public, deschis si programelor automate: nu trebuie sa dovedesti ca esti om.</description>
     <language>ro-RO</language>
     <item>
+      <title>Alertă financiară în Popești-Leordeni: 150 de lei au dispărut misterios dintr-un tabel Excel. Celula B7, principalul suspect</title>
+      <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261130-113137-507f6a.html</link>
+      <description>Un incident informatic de proporții a avut loc în dimineața zilei de 30 noiembrie 2026, în timpul unei sesiuni de pregătire individuală pentru meseria de operator introducere, validare și prelucrare date.
+
+O cursantă din Popești-Leordeni a descoperit, în urma verificărilor efectuate de ChatGPT, că suma de 150 de lei lipsea din totalul unor încasări fictive. […]</description>
+      <content:encoded>Un incident informatic de proporții a avut loc în dimineața zilei de 30 noiembrie 2026, în timpul unei sesiuni de pregătire individuală pentru meseria de operator introducere, validare și prelucrare date.
+
+O cursantă din Popești-Leordeni a descoperit, în urma verificărilor efectuate de ChatGPT, că suma de 150 de lei lipsea din totalul unor încasări fictive. În loc de 1.010 lei, Microsoft Excel afișa doar 860 de lei, fără să semnaleze vreo eroare.
+
+Departamentul pentru Investigarea Dezastrelor Excel a deschis imediat o anchetă.
+
+Primele cercetări au stabilit că formula =SUM(B2:B6) funcționa impecabil, însă celula B7 fusese exclusă din operațiune. Aceasta conținea exact suma dispărută.
+
+„Este un caz deosebit de grav. Excel a calculat corect ceea ce i s-a cerut, nu ceea ce trebuia calculat. Din păcate, programul nu este dotat cu un detector de intenții umane”, a declarat un investigator.
+
+Situația s-a agravat după recuperarea celor 150 de lei, când Excel a început să afișeze mesajul misterios ########. Echipele de intervenție au restabilit ordinea prin utilizarea funcției AutoFit.
+
+Incidentul a determinat introducerea unei noi categorii în jurnalul oficial de pregătire: OMG, rezervată erorilor cu potențiale consecințe profesionale semnificative.
+
+Clasamentul actual al dezastrelor Excel:
+
+Marea dispariție a celor 150 de lei.
+
+Rebeliunea Ctrl + V din 26 noiembrie.
+
+Invazia simbolurilor ########.
+
+Conform noului regulament, cursanta va fi supusă unei sancțiuni educative constând în două sau trei exerciții suplimentare de consolidare, fără amenzi, note sau confiscarea calculatorului.
+
+Redacția FNN a încercat să obțină o declarație de la Microsoft Andrei, însă acesta își sărbătorește astăzi onomastica.
+
+Autoritățile precizează că nicio sumă reală de bani nu a fost pierdută, toate încasările fiind fictive.
+
+Celula B7 a fost reintegrată în societate și se află în prezent sub supravegherea funcției SUM.
+
+Articol satiric inspirat de un incident real din cadrul unui exercițiu educativ. Instituțiile, declarațiile și ancheta sunt fictive.</content:encoded>
+      <media:content url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261130-113137-507f6a.png" medium="image" type="image/png">
+        <media:description>O domnisoara a cauzat o pierdere fictiva de 150 lei</media:description>
+      </media:content>
+      <media:thumbnail url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261130-113137-507f6a.png" />
+      <category>Breaking News</category>
+      <fnn:editorialType>editorial</fnn:editorialType>
+      <fnn:editorialNotice>FNN — Material editorial. Consultați categoria și conținutul pentru a stabili natura și sursele informațiilor.</fnn:editorialNotice>
+      <guid isPermaLink="false">fnn-20261130-113137-507f6a</guid>
+      <pubDate>Mon, 30 Nov 2026 11:31:37 +0200</pubDate>
+    </item>
+    <item>
       <title>Premieră informatică: Microsoft Andrei își sărbătorește onomastica pe 30 noiembrie. Vocea sintetică solicită o zi liberă</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261130-055405-fb741a.html</link>
       <description>Zi de sărbătoare în calculatoarele din România! Alături de milioanele de persoane care poartă numele Andrei și Andreea, astăzi își sărbătorește onomastica și Microsoft Andrei, cunoscuta voce sintetică românească disponibilă în Windows.
