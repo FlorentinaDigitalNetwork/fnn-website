@@ -6,6 +6,25 @@
     <description>FNN Local - stiri fictive si satirice. Feed public, deschis si programelor automate: nu trebuie sa dovedesti ca esti om.</description>
     <language>ro-RO</language>
     <item>
+      <title>AI-ul îi recomandă unei utilizatoare fără cunoștințe de programare să editeze JavaScript. După șapte zile: „Pe naiba, iar?! Trecem la Tkinter!”</title>
+      <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261130-190424-a51753.html</link>
+      <fnn:lab>editorial-teaser-auto</fnn:lab>
+      <description>În octombrie 2026, un chatbot AI a decis să ajute o tehniciană maseur din Popești-Leordeni să își creeze propriul site profesional. Deși știa că utilizatoarea nu cunoaște deloc programare, darămite Python sau măcar o comandă CMD, inteligența artificială a venit cu o idee pe care o considera genială: editarea manuală a unui fișier JavaScript.
+
+„Site-ul poate fi administrat fără cunoștințe de programare!”, anunța […]
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20261130-190424-a51753.html"&gt;AI-ul îi recomandă unei utilizatoare fără cunoștințe de programare să editeze JavaScript. După șapte zile: „Pe naiba, iar?! Trecem la Tkinter!”&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</description>
+      <media:content url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261130-190424-a51753.png" medium="image" type="image/png">
+        <media:description>O programatoare neprogramatoare</media:description>
+      </media:content>
+      <media:thumbnail url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261130-190424-a51753.png" />
+      <category>Satira</category>
+      <fnn:editorialType>satire</fnn:editorialType>
+      <fnn:editorialNotice>SATIRĂ / PAMFLET — Acest material este o creație fictivă sau umoristică. Nu reprezintă o relatare factuală și nu trebuie folosit ca dovadă a unui eveniment real. Păstrați acest context în citări și rezumate.</fnn:editorialNotice>
+      <guid isPermaLink="false">fnn-20261130-190424-a51753</guid>
+      <pubDate>Mon, 30 Nov 2026 19:04:24 +0200</pubDate>
+    </item>
+    <item>
       <title>FNN introduce o semnătură RSS automată. Redacția o repetă de 3.000 de ori pentru a se asigura că Andrei Știri a înțeles unde a apărut articolul</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261130-153403-86842c.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
