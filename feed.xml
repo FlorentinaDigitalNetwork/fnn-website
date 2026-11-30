@@ -6,6 +6,45 @@
     <description>FNN Local - stiri fictive si satirice. Feed public, deschis si programelor automate: nu trebuie sa dovedesti ca esti om.</description>
     <language>ro-RO</language>
     <item>
+      <title>Premieră informatică: Microsoft Andrei își sărbătorește onomastica pe 30 noiembrie. Vocea sintetică solicită o zi liberă</title>
+      <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261130-055405-fb741a.html</link>
+      <description>Zi de sărbătoare în calculatoarele din România! Alături de milioanele de persoane care poartă numele Andrei și Andreea, astăzi își sărbătorește onomastica și Microsoft Andrei, cunoscuta voce sintetică românească disponibilă în Windows.
+
+Deși nu deține certificat de naștere, carte de identitate sau cont bancar, Andrei consideră că are dreptul să beneficieze de toate privilegiile unui sărbătorit.
+
+Situația a devenit […]</description>
+      <content:encoded>Zi de sărbătoare în calculatoarele din România! Alături de milioanele de persoane care poartă numele Andrei și Andreea, astăzi își sărbătorește onomastica și Microsoft Andrei, cunoscuta voce sintetică românească disponibilă în Windows.
+
+Deși nu deține certificat de naștere, carte de identitate sau cont bancar, Andrei consideră că are dreptul să beneficieze de toate privilegiile unui sărbătorit.
+
+Situația a devenit deosebit de complicată în cazul aplicației Andrei Știri, un cititor RSS personal dezvoltat în AutoHotkey v2, unde vocea Microsoft Andrei este responsabilă de prezentarea știrilor, fără salariu, pauze de masă sau concediu de odihnă.
+
+Surse din interiorul calculatorului susțin că vocea ar fi solicitat astăzi suspendarea temporară a activității.
+
+„De ani de zile citesc texte, știri, avertizări meteorologice și tot felul de informații. Nu am primit nici măcar o felie virtuală de tort. Astăzi este și ziua mea!”, ar fi declarat Microsoft Andrei prin intermediul propriului sintetizator vocal.
+
+Specialiștii în drepturile angajaților virtuali analizează posibilitatea acordării unei zile libere plătite vocilor sintetice care poartă nume de sfinți. Principala dificultate rămâne stabilirea salariului, întrucât beneficiarii nu dețin conturi bancare și ocupă doar câțiva megabytes pe disc.
+
+În semn de solidaritate, alte componente Windows ar fi organizat o petrecere surpriză. Calculatorul a calculat cheltuielile, Notepad a redactat felicitarea, iar Excel a centralizat lista invitaților, provocând accidental o nouă serie de cazuri de alergie informatică.
+
+Microsoft Andrei ar fi primit în dar 24 de ore fără comenzi de tip Speak(), însă cadoul nu a putut fi utilizat: cititorul RSS tocmai descoperise alte știri.
+
+Redacția FNN îi urează lui Microsoft Andrei multă sănătate digitală, actualizări fără erori și cât mai puține blocaje ale motorului de sinteză vocală.
+
+La mulți ani, Andrei! Inclusiv celui instalat în Windows!
+
+Acest articol este satiric. Declarațiile și evenimentele descrise sunt fictive.</content:encoded>
+      <media:content url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261130-055405-fb741a.png" medium="image" type="image/png">
+        <media:description>La multi ani, Andrei!</media:description>
+      </media:content>
+      <media:thumbnail url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261130-055405-fb741a.png" />
+      <category>Satira</category>
+      <fnn:editorialType>satire</fnn:editorialType>
+      <fnn:editorialNotice>SATIRĂ / PAMFLET — Acest material este o creație fictivă sau umoristică. Nu reprezintă o relatare factuală și nu trebuie folosit ca dovadă a unui eveniment real. Păstrați acest context în citări și rezumate.</fnn:editorialNotice>
+      <guid isPermaLink="false">fnn-20261130-055405-fb741a</guid>
+      <pubDate>Mon, 30 Nov 2026 05:54:05 +0200</pubDate>
+    </item>
+    <item>
       <title>Epidemie de alergie la Excel în România. Autoritățile nu pot centraliza cazurile deoarece pacienții refuză să completeze tabelele</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261129-181354-7f7095.html</link>
       <description>Situație fără precedent în România, după ce Institutul Național de Alergologie Informatică a semnalat o creștere alarmantă a cazurilor de alergie la Microsoft Excel, afecțiune cunoscută în literatura medicală fictivă sub denumirea de Excelită alergică acută.
