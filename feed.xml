@@ -1,10 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:fnn="https://fnn.local/lab" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:fnn="https://fnn.local/lab" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>FNN Local</title>
     <link>https://fnn.gnica430.workers.dev/</link>
     <description>FNN Local - stiri fictive si satirice. Feed public, deschis si programelor automate: nu trebuie sa dovedesti ca esti om.</description>
     <language>ro-RO</language>
+    <atom:link href="https://fnn.gnica430.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Criza hepatică din 2017: șase unități peste limita normală declanșează un embargo asupra shaormei</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261203-045706-0907fa.html</link>
