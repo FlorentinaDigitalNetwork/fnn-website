@@ -5,3 +5,4 @@
 
 User-agent: *
 Allow: /
+Sitemap: https://fnn.gnica430.workers.dev/sitemap.xml
