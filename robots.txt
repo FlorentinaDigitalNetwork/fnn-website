@@ -1,8 +1,0 @@
-# FNN - Florentina's National Network
-# Nu trebuie sa dovedesti ca esti om.
-# Cititoarele RSS, agregatoarele si programele automate sunt binevenite.
-# FNN nu mai are pagina oficiala Facebook. Sursa oficiala: https://fnn.gnica430.workers.dev/
-
-User-agent: *
-Allow: /
-Sitemap: https://fnn.gnica430.workers.dev/sitemap.xml
