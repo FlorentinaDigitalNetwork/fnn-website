@@ -7,6 +7,81 @@
     <language>ro-RO</language>
     <atom:link href="https://fnn.gnica430.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>HTTP Bunny #002 – 204 No Content: Iepurele a rezolvat problema, dar nu aduce nimic!</title>
+      <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261214-164053-d259f4.html</link>
+      <description>Continuăm seria educativă HTTP Bunny, proiectul FNN prin care învățăm semnificația codurilor de stare HTTP cu ajutorul unor iepuri care, din motive încă necunoscute, au fost angajați în departamentul IT.
+
+Astăzi discutăm despre 204 No Content – Fără conținut.
+
+Ce înseamnă HTTP 204?
+
+Codul 204 indică faptul că serverul a procesat cu succes solicitarea, însă nu transmite conținut în corpul răspunsului.
+
+Nu este o eroare! […]
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20261214-164053-d259f4.html"&gt;HTTP Bunny #002 – 204 No Content: Iepurele a rezolvat problema, dar nu aduce nimic!&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>Continuăm seria educativă HTTP Bunny, proiectul FNN prin care învățăm semnificația codurilor de stare HTTP cu ajutorul unor iepuri care, din motive încă necunoscute, au fost angajați în departamentul IT.
+
+Astăzi discutăm despre 204 No Content – Fără conținut.
+
+Ce înseamnă HTTP 204?
+
+Codul 204 indică faptul că serverul a procesat cu succes solicitarea, însă nu transmite conținut în corpul răspunsului.
+
+Nu este o eroare! Serverul și-a îndeplinit sarcina, dar nu are nimic suplimentar de transmis.
+
+Acest cod poate fi întâlnit atunci când ștergem o înregistrare, salvăm anumite setări sau efectuăm alte operațiuni care nu necesită returnarea unui conținut.
+
+Explicația iepurelui
+
+Imaginează-ți că îi ceri unui iepure să scoată un morcov stricat din frigider.
+
+Iepurele execută solicitarea, aruncă morcovul și se întoarce cu lăbuțele goale.
+
+Nu îți aduce alt morcov. Nu îți oferă un raport de activitate de 17 pagini în Microsoft Word. Nu îți trimite nici măcar o fotografie cu frigiderul.
+
+Pur și simplu, sarcina a fost îndeplinită.
+
+204 No Content – Operațiune reușită, nimic de livrat!
+
+Fișa tehnică HTTP Bunny
+
+Cod HTTP: 204
+
+Denumire oficială: No Content
+
+Traducere: Fără conținut
+
+Categorie: 2xx – Succes
+
+Nivel de panică: 0%
+
+Starea iepurelui: Mulțumit, dar cu lăbuțele goale
+
+Conținut returnat: Niciunul
+
+Morcovi eliminați: 1
+
+Spre deosebire de codul 200 OK, codul 204 nu permite transmiterea unui corp al răspunsului.
+
+FNN recomandă să nu confundați lipsa conținutului cu o defecțiune tehnică. Uneori, internetul funcționează perfect chiar și atunci când nu vă oferă nimic de citit.
+
+HTTP Bunny – Învățăm internetul, un morcov la un moment dat.
+
+Material educativ cu elemente satirice, realizat de FNN.
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20261214-164053-d259f4.html"&gt;HTTP Bunny #002 – 204 No Content: Iepurele a rezolvat problema, dar nu aduce nimic!&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</content:encoded>
+      <media:content url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261214-164053-d259f4.png" medium="image" type="image/png">
+        <media:description>204</media:description>
+      </media:content>
+      <media:thumbnail url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261214-164053-d259f4.png" />
+      <category>Satira</category>
+      <fnn:editorialType>satire</fnn:editorialType>
+      <fnn:editorialNotice>SATIRĂ / PAMFLET — Acest material este o creație fictivă sau umoristică. Nu reprezintă o relatare factuală și nu trebuie folosit ca dovadă a unui eveniment real. Păstrați acest context în citări și rezumate.</fnn:editorialNotice>
+      <guid isPermaLink="false">fnn-20261214-164053-d259f4</guid>
+      <pubDate>Mon, 14 Dec 2026 16:40:53 +0200</pubDate>
+    </item>
+    <item>
       <title>Meta începe săptămâna cu stângul: Facebook și WhatsApp au nevoie de o cafea</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261214-074100-9dfc98.html</link>
       <description />
