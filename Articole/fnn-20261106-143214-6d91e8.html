@@ -268,16 +268,46 @@ body.fnn-winter>header,body.fnn-winter>main,body.fnn-winter>footer{position:rela
  const fmt=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Bucharest",month:"2-digit",day:"2-digit"});
  const reduce=window.matchMedia("(prefers-reduced-motion: reduce)");
  const modes=["off","low","normal","storm"], labels=["Oprit","Slab","Normal","Viscol"];
- let mode="normal",panel=null,canvas=null,ctx=null,raf=0,particles=[],streaks=[],w=0,h=0,last=0,wind=0,target=0,nextGust=0;
+ let mode="normal",panel=null,canvas=null,ctx=null,raf=0,particles=[],streaks=[],w=0,h=0,last=0,wind=0,target=0,nextGust=0,depth=0,clearing=false,catTime=0;
  try{const saved=localStorage.getItem("fnn-weather-mode");if(modes.includes(saved))mode=saved;else if(localStorage.getItem("fnn-snow-disabled")==="1")mode="off";}catch(e){}
  // Viscolul trebuie ales din nou la fiecare incarcare, nu surprinde vizitatorul.
  if(mode==="storm")mode="normal";
  function isWinter(){const parts=fmt.formatToParts(new Date());const n=t=>Number(parts.find(p=>p.type===t).value);return n("month")===12||(n("month")===1&&n("day")<=15);}
- function stop(){cancelAnimationFrame(raf);raf=0;if(canvas)canvas.remove();canvas=null;ctx=null;particles=[];streaks=[];last=0;wind=0;target=0;nextGust=0;}
+ function stop(){cancelAnimationFrame(raf);raf=0;if(canvas)canvas.remove();canvas=null;ctx=null;particles=[];streaks=[];last=0;wind=0;target=0;nextGust=0;depth=0;clearing=false;catTime=0;}
  function resize(){if(!canvas)return;w=innerWidth;h=innerHeight;const d=Math.min(devicePixelRatio||1,2);canvas.width=Math.round(w*d);canvas.height=Math.round(h*d);ctx.setTransform(d,0,0,d,0,0);const count=mode==="storm"?(w<600?150:280):mode==="low"?10:Math.min(42,Math.max(18,Math.floor(w/27)));particles=Array.from({length:count},()=>({x:Math.random()*w,y:Math.random()*h,r:1+Math.random()*(mode==="storm"?4:2.5),v:15+Math.random()*(mode==="storm"?150:35),a:.3+Math.random()*.55}));streaks=Array.from({length:mode==="storm"?18:0},()=>({x:Math.random()*w,y:Math.random()*h,len:30+Math.random()*110}));}
- function frame(t){raf=0;if(!canvas||reduce.matches||document.hidden){stop();return;}const dt=last?Math.min((t-last)/1000,.05):0;last=t;const storm=mode==="storm";if(storm&&t>=nextGust){target=(Math.random()<.5?-1:1)*(180+Math.random()*420);nextGust=t+1500+Math.random()*3500;}wind+=(target-wind)*Math.min(1,dt*1.8);ctx.clearRect(0,0,w,h);for(const p of particles){p.x+=(storm?wind:12)*dt;p.y+=p.v*dt;if(p.x>w+10)p.x=-10;if(p.x< -10)p.x=w+10;if(p.y>h+10){p.y=-10;p.x=Math.random()*w;}ctx.beginPath();ctx.fillStyle=`rgba(255,255,255,${p.a})`;ctx.strokeStyle="rgba(65,105,145,.35)";ctx.lineWidth=.7;ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill();ctx.stroke();}if(storm){for(const p of streaks){p.x+=wind*1.4*dt;p.y+=18*dt;if(p.x>w+150)p.x=-150;if(p.x< -150)p.x=w+150;if(p.y>h)p.y=0;ctx.beginPath();ctx.strokeStyle="rgba(180,210,235,.35)";ctx.lineWidth=1.5;ctx.moveTo(p.x,p.y);ctx.lineTo(p.x-Math.sign(wind)*p.len*Math.min(1,Math.abs(wind)/200),p.y-12);ctx.stroke();}}raf=requestAnimationFrame(frame);}
+
+ function snowbank(dt,t){
+   const cap=Math.min(100,h*.17);
+   if(!clearing){depth=Math.min(cap,depth+dt*6);if(depth>=cap){clearing=true;catTime=0;}}
+   else{catTime+=dt;depth=Math.max(0,cap*(1-catTime/7));}
+   ctx.save();
+   ctx.fillStyle="#edf6ff";ctx.strokeStyle="#b6cfe3";ctx.lineWidth=1;
+   ctx.beginPath();ctx.moveTo(0,h);
+   for(let x=0;x<=w+8;x+=8)ctx.lineTo(x,h-depth+Math.sin(x/26)*Math.min(5,depth*.2));
+   ctx.lineTo(w,h);ctx.closePath();ctx.fill();ctx.stroke();
+   if(clearing){
+     const x=35+Math.max(0,w-90)*Math.min(1,catTime/7),y=h-depth-24;
+     ctx.translate(x,y+Math.sin(t/110)*2);
+     // Misty: pisica desenata vectorial, alba cu pete gri.
+     function oval(x,y,rx,ry,color){ctx.fillStyle=color;ctx.beginPath();ctx.ellipse(x,y,rx,ry,0,0,Math.PI*2);ctx.fill();}
+     ctx.strokeStyle="#555c66";ctx.lineWidth=8;ctx.lineCap="round";
+     ctx.beginPath();ctx.moveTo(-14,8);ctx.quadraticCurveTo(-40,0,-29,-17+Math.sin(t/180)*5);ctx.stroke();
+     oval(-7,8,21,13,"#fff");oval(-14,5,8,7,"#555c66");
+     oval(-15,19,6,5,"#fff");oval(6,19,6,5,"#fff");
+     ctx.fillStyle="#555c66";ctx.beginPath();ctx.moveTo(0,-12);ctx.lineTo(1,-29);ctx.lineTo(12,-18);ctx.lineTo(23,-29);ctx.lineTo(27,-9);ctx.closePath();ctx.fill();
+     oval(13,-8,16,15,"#fff");oval(5,-16,7,7,"#555c66");oval(21,-16,7,7,"#555c66");
+     oval(7,-8,2,3,"#263343");oval(19,-8,2,3,"#263343");oval(13,-2,3,2,"#e899a5");
+     ctx.save();ctx.translate(18,9);ctx.rotate(-.5+Math.sin(t/140)*.65);
+     ctx.strokeStyle="#936137";ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(0,-18);ctx.lineTo(0,22);ctx.stroke();
+     ctx.fillStyle="#668ba8";ctx.fillRect(-9,18,18,12);ctx.restore();
+     ctx.font="bold 12px Arial";ctx.textAlign="center";ctx.fillStyle="#173d62";ctx.fillText("Misty",0,-36);
+     if(catTime>=7){clearing=false;depth=0;catTime=0;}
+   }
+   ctx.restore();
+ }
+ function frame(t){raf=0;if(!canvas||reduce.matches||document.hidden){stop();return;}const dt=last?Math.min((t-last)/1000,.05):0;last=t;const storm=mode==="storm";if(storm&&t>=nextGust){target=(Math.random()<.5?-1:1)*(180+Math.random()*420);nextGust=t+1500+Math.random()*3500;}wind+=(target-wind)*Math.min(1,dt*1.8);ctx.clearRect(0,0,w,h);for(const p of particles){p.x+=(storm?wind:12)*dt;p.y+=p.v*dt;if(p.x>w+10)p.x=-10;if(p.x< -10)p.x=w+10;if(p.y>h-(storm?depth:0)+10){p.y=-10;p.x=Math.random()*w;}ctx.beginPath();ctx.fillStyle=`rgba(255,255,255,${p.a})`;ctx.strokeStyle="rgba(65,105,145,.35)";ctx.lineWidth=.7;ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill();ctx.stroke();}if(storm){for(const p of streaks){p.x+=wind*1.4*dt;p.y+=18*dt;if(p.x>w+150)p.x=-150;if(p.x< -150)p.x=w+150;if(p.y>h)p.y=0;ctx.beginPath();ctx.strokeStyle="rgba(180,210,235,.35)";ctx.lineWidth=1.5;ctx.moveTo(p.x,p.y);ctx.lineTo(p.x-Math.sign(wind)*p.len*Math.min(1,Math.abs(wind)/200),p.y-12);ctx.stroke();}snowbank(dt,t);}raf=requestAnimationFrame(frame);}
  function start(){stop();if(mode==="off"||reduce.matches||document.hidden||!isWinter())return;canvas=document.createElement("canvas");canvas.id="fnn-snow-layer";canvas.setAttribute("aria-hidden","true");ctx=canvas.getContext("2d");if(!ctx){canvas=null;return;}document.body.appendChild(canvas);resize();raf=requestAnimationFrame(frame);}
- function sync(){if(!panel)return;panel.querySelector("p").textContent=reduce.matches?"Animații oprite de sistem":mode==="storm"?"COD ROȘU FNN — rafale fictive": "Meteo FNN";panel.querySelectorAll("button").forEach((b,i)=>{b.setAttribute("aria-pressed",String(mode===modes[i]));b.disabled=reduce.matches&&i!==0;});}
+ function sync(){if(!panel)return;panel.querySelector("p").textContent=reduce.matches?"Animații oprite de sistem":mode==="storm"?"COD ROȘU FNN — Misty de serviciu": "Meteo FNN";panel.querySelectorAll("button").forEach((b,i)=>{b.setAttribute("aria-pressed",String(mode===modes[i]));b.disabled=reduce.matches&&i!==0;});}
  function choose(m){mode=m;try{localStorage.setItem("fnn-weather-mode",m==="storm"?"normal":m);localStorage.setItem("fnn-snow-disabled",m==="off"?"1":"0");}catch(e){}sync();start();}
  function update(){const active=isWinter();document.body.classList.toggle("fnn-winter",active);if(!active){stop();if(panel)panel.remove();panel=null;return;}if(!panel){panel=document.createElement("section");panel.id="fnn-weather-controls";panel.setAttribute("aria-label","Control ninsoare FNN");const title=document.createElement("p"),row=document.createElement("div");panel.append(title,row);modes.forEach((m,i)=>{const b=document.createElement("button");b.type="button";b.textContent=labels[i];b.addEventListener("click",()=>choose(m));row.appendChild(b);});document.body.appendChild(panel);sync();start();}}
  update();setInterval(update,60000);window.addEventListener("resize",resize);document.addEventListener("visibilitychange",start);const changed=()=>{sync();start();};if(reduce.addEventListener)reduce.addEventListener("change",changed);else if(reduce.addListener)reduce.addListener(changed);
