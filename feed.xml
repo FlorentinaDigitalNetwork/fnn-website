@@ -7,6 +7,71 @@
     <language>ro-RO</language>
     <atom:link href="https://fnn.gnica430.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Dincolo de satiră: fondatoarea FNN are nevoie de sprijin tehnic</title>
+      <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261215-191812-3fd5dc.html</link>
+      <description>Notă editorială: Acest articol nu este satiric. Situația prezentată este reală.
+
+În spatele publicației Florentina’s National Network (FNN) se află o singură persoană: eu, Florentina. Administrez atât această publicație, cât și site-ul dedicat activității mele profesionale de tehnician maseur.
+
+Am reușit să construiesc aceste două site-uri cu ajutorul inteligenței artificiale, în ciuda faptului că nu am cunoștințe de programare. […]
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20261215-191812-3fd5dc.html"&gt;Dincolo de satiră: fondatoarea FNN are nevoie de sprijin tehnic&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>Notă editorială: Acest articol nu este satiric. Situația prezentată este reală.
+
+În spatele publicației Florentina’s National Network (FNN) se află o singură persoană: eu, Florentina. Administrez atât această publicație, cât și site-ul dedicat activității mele profesionale de tehnician maseur.
+
+Am reușit să construiesc aceste două site-uri cu ajutorul inteligenței artificiale, în ciuda faptului că nu am cunoștințe de programare. ChatGPT și alte instrumente AI m-au ajutat enorm, de la construirea paginilor și a fluxurilor RSS până la dezvoltarea unor programe de administrare și monitorizare.
+
+Însă inteligența artificială are limite. Poate genera cod, identifica probleme și propune soluții, dar nu poate garanta securitatea permanentă a unui site și nici nu poate interveni independent în orice situație de urgență. Mai mult, nimeni nu îmi poate garanta că aceste servicii vor rămâne disponibile permanent.
+
+Am nevoie și de sprijinul unei persoane reale, cu experiență în administrarea și securizarea site-urilor web.
+
+În prezent, urmez un curs de operator introducere, validare și prelucrare date, început în noiembrie 2026, care se va încheia în jurul verii anului 2027. Pregătirea profesională îmi ocupă o parte considerabilă din timp, astfel încât nu am momentan posibilitatea de a studia și programarea în mod serios.
+
+Din păcate, în acest moment nu am un loc de muncă și nici venituri curente care să îmi permită să angajez un specialist sau să plătesc servicii profesionale de administrare web.
+
+Prin urmare, caut o persoană de încredere, dispusă să ofere voluntar, în limita timpului disponibil, îndrumare și sprijin tehnic în următoarele domenii:
+
+Administrarea și securizarea site-urilor statice HTML, CSS și JavaScript;
+
+Utilizarea platformelor Cloudflare Workers și GitHub;
+
+Identificarea eventualelor vulnerabilități;
+
+Realizarea copiilor de siguranță și recuperarea site-urilor în cazul unui incident;
+
+Verificarea codului generat de inteligența artificială;
+
+Îndrumarea mea către o administrare cât mai independentă și responsabilă.
+
+Nu solicit disponibilitate permanentă, muncă zilnică sau asumarea întregii responsabilități pentru cele două site-uri. Orice colaborare trebuie să respecte confidențialitatea, securitatea conturilor și limitele stabilite de comun acord.
+
+Chiar și câteva sfaturi oferite ocazional ar putea face o diferență importantă.
+
+Îmi doresc ca, începând cu vara anului 2027, să învăț treptat programare și să înțeleg mai bine tehnologiile pe care le folosesc.
+
+FNN este un proiect construit din pasiune, curiozitate și dorința de a demonstra că tehnologia poate fi folosită inclusiv pentru educație și divertisment, fără a face rău nimănui.
+
+De această dată, însă, redacția lasă satira deoparte.
+
+Dacă aveți experiență în domeniu și considerați că mă puteți ajuta, vă invit să mă contactați prin intermediul datelor de contact disponibile pe site.
+
+Vă mulțumesc pentru timpul acordat și pentru orice formă de sprijin.
+
+Florentina – fondatoarea FNN
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20261215-191812-3fd5dc.html"&gt;Dincolo de satiră: fondatoarea FNN are nevoie de sprijin tehnic&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</content:encoded>
+      <media:content url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261215-191812-3fd5dc.png" medium="image" type="image/png">
+        <media:description>FNN cauta voluntari</media:description>
+      </media:content>
+      <media:thumbnail url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261215-191812-3fd5dc.png" />
+      <category>Diverse</category>
+      <fnn:editorialType>editorial</fnn:editorialType>
+      <fnn:editorialNotice>FNN — Material editorial. Consultați categoria și conținutul pentru a stabili natura și sursele informațiilor.</fnn:editorialNotice>
+      <guid isPermaLink="false">fnn-20261215-191812-3fd5dc</guid>
+      <pubDate>Tue, 15 Dec 2026 19:18:12 +0200</pubDate>
+    </item>
+    <item>
       <title>Cod roșu de viscol în aplicația Up România. Tichetele de masă, căutate printre nămeți digitali</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261215-131344-fd58ea.html</link>
       <description>În pragul sărbătorilor de iarnă, aplicația Up Mobil+ pare să fi decis că simpla administrare a beneficiilor extrasalariale nu mai este suficientă. Utilizatorii trebuie să beneficieze și de o experiență meteorologică, direct pe ecranul telefonului, indiferent dacă și-au exprimat sau nu dorința de a participa la aceasta.
