@@ -7,6 +7,61 @@
     <language>ro-RO</language>
     <atom:link href="https://fnn.gnica430.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Cum am transformat Windows într-un cititor RSS, fără ca Microsoft să știe ce punem la cale</title>
+      <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261215-065201-e6af3c.html</link>
+      <description>În cadrul redacției FNN există un program numit Andrei Știri, un cititor automatizat de știri care dispune de prezentatori, personalități distincte, reguli editoriale, protocoale de securitate și chiar un departament specializat în informații inutile. Dar care este secretul tehnologiei sale?
+
+Surprinzător, o bună parte dintre instrumentele necesare există deja în Windows.
+
+Andrei Știri este construit în AutoHotkey v2, un limbaj de scripting destinat automatizării sarcinilor pe calculator. […]
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20261215-065201-e6af3c.html"&gt;Cum am transformat Windows într-un cititor RSS, fără ca Microsoft să știe ce punem la cale&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>În cadrul redacției FNN există un program numit Andrei Știri, un cititor automatizat de știri care dispune de prezentatori, personalități distincte, reguli editoriale, protocoale de securitate și chiar un departament specializat în informații inutile. Dar care este secretul tehnologiei sale?
+
+Surprinzător, o bună parte dintre instrumentele necesare există deja în Windows.
+
+Andrei Știri este construit în AutoHotkey v2, un limbaj de scripting destinat automatizării sarcinilor pe calculator. Acesta permite programului să comunice cu diverse componente Windows și să le coordoneze activitatea.
+
+Pentru a înțelege mecanismul, să ne imaginăm o redacție formată din următoarele departamente:
+
+WinHTTP – reporterul care accesează internetul și descarcă fluxurile RSS, Atom și paginile web.
+
+MSXML – specialistul care deschide documentele XML și identifică titlurile, descrierile și adresele știrilor.
+
+SAPI – departamentul de prezentatori care transformă textul în vorbire, folosind vocile disponibile în sistem.
+
+Notepad – departamentul responsabil cu afișarea rapoartelor.
+
+AutoHotkey – directorul care coordonează întreaga activitate.
+
+Un flux RSS este, în esență, un document structurat care permite distribuirea automată a știrilor. Calculatorul îl descarcă, identifică articolele, iar scriptul decide ce merită prezentat utilizatorului.
+
+Windows furnizează instrumentele, însă regulile editoriale, selecția știrilor, mecanismele de protecție, umorul și dialogurile dintre prezentatori sunt implementate în script.
+
+Vocile Microsoft nu înțeleg glumele pe care le rostesc. Dacă programul îi solicită unei voci să anunțe solemn dispariția unei lopeți HTML, aceasta va executa instrucțiunea fără să pună întrebări.
+
+Situația devine și mai absurdă pe 1 aprilie, când programul poate căuta intenționat footere, meniuri, sloganuri și alte informații inutile de pe site-uri reale. Practic, tehnologia utilizată pentru eliminarea informațiilor irelevante este folosită în scopul opus.
+
+Cu peste 38.000 de linii de cod, Andrei Știri demonstrează cât de multe lucruri pot fi realizate prin combinarea unor tehnologii deja existente, fără a construi fiecare componentă de la zero.
+
+Nu am modificat sistemul de operare și nici nu am transformat Windows într-o inteligență artificială. Am construit, în schimb, un program care utilizează facilitățile sale pentru a simula activitatea unei redacții.
+
+Microsoft a furnizat instrumentele. Noi am furnizat nebunia.
+
+Precizare FNN: Nicio voce Windows nu a fost consultată înainte de angajarea sa în redacție. Salariile prezentatorilor rămân, până la noi ordine, la valoarea de zero lei.
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20261215-065201-e6af3c.html"&gt;Cum am transformat Windows într-un cititor RSS, fără ca Microsoft să știe ce punem la cale&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</content:encoded>
+      <media:content url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261215-065201-e6af3c.png" medium="image" type="image/png">
+        <media:description>Cititor RSS</media:description>
+      </media:content>
+      <media:thumbnail url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261215-065201-e6af3c.png" />
+      <category>Satira</category>
+      <fnn:editorialType>satire</fnn:editorialType>
+      <fnn:editorialNotice>SATIRĂ / PAMFLET — Acest material este o creație fictivă sau umoristică. Nu reprezintă o relatare factuală și nu trebuie folosit ca dovadă a unui eveniment real. Păstrați acest context în citări și rezumate.</fnn:editorialNotice>
+      <guid isPermaLink="false">fnn-20261215-065201-e6af3c</guid>
+      <pubDate>Tue, 15 Dec 2026 06:52:01 +0200</pubDate>
+    </item>
+    <item>
       <title>Agenția Informațiilor Inutile devine accidental utilă și furnizează materiale didactice pentru Excel</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261214-192751-627d1a.html</link>
       <description>O situație alarmantă a fost semnalată în cadrul Agenției Informațiilor Inutile, după ce instituția a reușit, contrar obiectivului său fundamental, să producă ceva util.
