@@ -7,6 +7,97 @@
     <language>ro-RO</language>
     <atom:link href="https://fnn.gnica430.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>HTTP Bunny #003 – 201 Created: Iepurele a creat ceva nou!</title>
+      <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261216-051300-376722.html</link>
+      <description>Continuăm seria educativă HTTP Bunny, proiectul FNN prin care explicăm codurile de stare HTTP cu ajutorul unor iepuri care par să înțeleagă informatica mai bine decât ne-am fi așteptat.
+
+După ce am discutat despre 200 OK și 204 No Content, a venit momentul să descoperim un alt cod din familia succesului: 201 Created – Creat cu succes!
+
+Ce înseamnă HTTP 201?
+
+Codul HTTP 201 indică faptul că solicitarea a fost […]
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20261216-051300-376722.html"&gt;HTTP Bunny #003 – 201 Created: Iepurele a creat ceva nou!&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>Continuăm seria educativă HTTP Bunny, proiectul FNN prin care explicăm codurile de stare HTTP cu ajutorul unor iepuri care par să înțeleagă informatica mai bine decât ne-am fi așteptat.
+
+După ce am discutat despre 200 OK și 204 No Content, a venit momentul să descoperim un alt cod din familia succesului: 201 Created – Creat cu succes!
+
+Ce înseamnă HTTP 201?
+
+Codul HTTP 201 indică faptul că solicitarea a fost procesată cu succes și a avut ca rezultat crearea uneia sau mai multor resurse noi.
+
+Acest cod poate fi întâlnit atunci când:
+
+Creăm un cont de utilizator.
+
+Publicăm un articol nou.
+
+Adăugăm un produs într-un magazin online.
+
+Creăm o înregistrare într-o bază de date.
+
+Încărcăm un fișier care devine o resursă nouă pe server.
+
+Serverul poate comunica inclusiv adresa la care poate fi accesată resursa nou-creată, prin antetul HTTP „Location”.
+
+Explicația iepurelui
+
+Imaginează-ți că îi ceri unui iepure să cultive un morcov nou.
+
+Iepurele primește solicitarea, plantează semințele, udă pământul și, beneficiind de o tehnologie agricolă inexplicabil de rapidă, îți prezintă un morcov proaspăt.
+
+Mai mult decât atât, îți comunică și locul exact în care se află noul morcov.
+
+201 Created – Morcov creat cu succes!
+
+Spre deosebire de episodul anterior, în care iepurele s-a întors cu lăbuțele goale, de această dată există ceva nou.
+
+Departamentul agricol al FNN confirmă succesul operațiunii, dar refuză să dezvăluie tehnologia prin care morcovul a crescut în câteva milisecunde.
+
+Fișa tehnică HTTP Bunny
+
+Cod HTTP: 201
+
+Denumire oficială: Created
+
+Traducere: Creat
+
+Categorie: 2xx – Succes
+
+Nivel de panică: 0%
+
+Starea iepurelui: Mândru de realizarea sa
+
+Resursă nouă: Da
+
+Morcovi creați: 1
+
+Legile agriculturii respectate: Discutabil
+
+Care este diferența dintre 200, 201 și 204?
+
+Codul 200 confirmă succesul unei solicitări, codul 201 confirmă succesul însoțit de crearea unei resurse noi, iar codul 204 confirmă succesul fără transmiterea unui corp al răspunsului.
+
+Toate cele trei coduri reprezintă rezultate favorabile, nu erori.
+
+FNN precizează că iepurii implicați în această serie nu au acces autorizat la bazele de date ale publicației, indiferent de competențele lor agricole sau informatice.
+
+HTTP Bunny – Învățăm internetul, un morcov la un moment dat.
+
+Material educativ cu elemente satirice, realizat de FNN.
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20261216-051300-376722.html"&gt;HTTP Bunny #003 – 201 Created: Iepurele a creat ceva nou!&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</content:encoded>
+      <media:content url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261216-051300-376722.png" medium="image" type="image/png">
+        <media:description>201</media:description>
+      </media:content>
+      <media:thumbnail url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261216-051300-376722.png" />
+      <category>Satira</category>
+      <fnn:editorialType>satire</fnn:editorialType>
+      <fnn:editorialNotice>SATIRĂ / PAMFLET — Acest material este o creație fictivă sau umoristică. Nu reprezintă o relatare factuală și nu trebuie folosit ca dovadă a unui eveniment real. Păstrați acest context în citări și rezumate.</fnn:editorialNotice>
+      <guid isPermaLink="false">fnn-20261216-051300-376722</guid>
+      <pubDate>Wed, 16 Dec 2026 05:13:00 +0200</pubDate>
+    </item>
+    <item>
       <title>Dincolo de satiră: fondatoarea FNN are nevoie de sprijin tehnic</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261215-191812-3fd5dc.html</link>
       <description>Notă editorială: Acest articol nu este satiric. Situația prezentată este reală.
