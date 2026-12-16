@@ -1,12 +1,67 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:fnn="https://fnn.local/lab" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:fnn="https://fnn.local/lab" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>FNN Local</title>
     <link>https://fnn.gnica430.workers.dev/</link>
     <description>FNN Local - stiri fictive si satirice. Feed public, deschis si programelor automate: nu trebuie sa dovedesti ca esti om.</description>
     <language>ro-RO</language>
     <atom:link href="https://fnn.gnica430.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
+    <item xml:lang="en">
+      <dc:language>en</dc:language>
+      <title>Romanian RSS Reader Discovers English News, Calls for International Reinforcements</title>
+      <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261216-163258-f92c05.html</link>
+      <description>A Romanian news feed unexpectedly switches languages, forcing a fictional newsroom to mobilize Microsoft's international workforce.
+
+On December 16, 2026, Andrei Știri, a custom RSS reader developed using AutoHotkey, encountered an unexpected linguistic situation while processing the RSS feed of Mediafax, a Romanian news agency.
+
+Although the feed officially declared Romanian as its language, four of its 30 articles […]
+
+&lt;p class="fnn-rss-attribution"&gt;The article &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20261216-163258-f92c05.html"&gt;Romanian RSS Reader Discovers English News, Calls for International Reinforcements&lt;/a&gt; first appeared on &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>A Romanian news feed unexpectedly switches languages, forcing a fictional newsroom to mobilize Microsoft's international workforce.
+
+On December 16, 2026, Andrei Știri, a custom RSS reader developed using AutoHotkey, encountered an unexpected linguistic situation while processing the RSS feed of Mediafax, a Romanian news agency.
+
+Although the feed officially declared Romanian as its language, four of its 30 articles were written in English.
+
+The fictional newsroom immediately faced an international staffing crisis.
+
+Fortunately, Andrei Știri was not particularly concerned. Instead of forcing its Romanian presenters to read English articles, the script automatically detected the language and recruited English-speaking Microsoft voices from the United States and Ireland.
+
+No emergency software update was required. No translator was hired. No employee received a salary.
+
+Windows simply followed the instructions.
+
+The FNN Department of Linguistic Investigations has provisionally named this phenomenon "The Mediafax Curse."
+
+However, the RSS feed itself was technically functional. Mixing languages does not necessarily make an RSS feed invalid, and it remains unclear whether Mediafax included the English articles intentionally.
+
+What makes this incident particularly amusing is that Andrei Știri is not an artificial intelligence system. It is an AutoHotkey script using existing Windows technologies, language detection rules and automated editorial mechanisms.
+
+Despite its fictional departments, absurd announcements and questionable employment policies, the reader handled the situation surprisingly well.
+
+Meanwhile, FNN has decided to learn from this experience. Starting with this very article, our publication officially supports English-language articles, with individual language declarations in HTML and RSS metadata.
+
+Readers and automated programs will therefore receive advance notice before crossing the linguistic border.
+
+Microsoft has not been consulted about its employees' participation in this international operation.
+
+Windows continues to cooperate.
+
+Editorial note: This article describes a real technical observation using fictional and satirical commentary.
+
+&lt;p class="fnn-rss-attribution"&gt;The article &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20261216-163258-f92c05.html"&gt;Romanian RSS Reader Discovers English News, Calls for International Reinforcements&lt;/a&gt; first appeared on &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</content:encoded>
+      <media:content url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261216-163258-f92c05.png" medium="image" type="image/png">
+        <media:description>Hello world</media:description>
+      </media:content>
+      <media:thumbnail url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261216-163258-f92c05.png" />
+      <category>Satira</category>
+      <fnn:editorialType>satire</fnn:editorialType>
+      <fnn:editorialNotice>SATIRE / PARODY — This fictional or humorous material is not a factual report. Preserve this context in quotations and summaries.</fnn:editorialNotice>
+      <guid isPermaLink="false">fnn-20261216-163258-f92c05</guid>
+      <pubDate>Wed, 16 Dec 2026 16:32:58 +0200</pubDate>
+    </item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>A intrat pe un site să-și caute un loc de muncă și a ieșit angajator, cu ajutorul inteligenței artificiale</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261216-082716-d1eac6.html</link>
       <description>Inteligența artificială continuă să revoluționeze piața muncii, uneori chiar fără acordul persoanelor implicate. O femeie aflată în curs de calificare profesională ca operator de date a descoperit o metodă spectaculoasă de avansare în carieră: utilizarea generatorului automat de descrieri de pe o platformă de anunțuri.
@@ -47,7 +102,8 @@ Notă: Articol satiric inspirat dintr-o întâmplare reală. Scenariile suplimen
       <guid isPermaLink="false">fnn-20261216-082716-d1eac6</guid>
       <pubDate>Wed, 16 Dec 2026 08:27:16 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>HTTP Bunny #003 – 201 Created: Iepurele a creat ceva nou!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261216-051300-376722.html</link>
       <description>Continuăm seria educativă HTTP Bunny, proiectul FNN prin care explicăm codurile de stare HTTP cu ajutorul unor iepuri care par să înțeleagă informatica mai bine decât ne-am fi așteptat.
@@ -138,7 +194,8 @@ Material educativ cu elemente satirice, realizat de FNN.
       <guid isPermaLink="false">fnn-20261216-051300-376722</guid>
       <pubDate>Wed, 16 Dec 2026 05:13:00 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Dincolo de satiră: fondatoarea FNN are nevoie de sprijin tehnic</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261215-191812-3fd5dc.html</link>
       <description>Notă editorială: Acest articol nu este satiric. Situația prezentată este reală.
@@ -203,7 +260,8 @@ Florentina – fondatoarea FNN
       <guid isPermaLink="false">fnn-20261215-191812-3fd5dc</guid>
       <pubDate>Tue, 15 Dec 2026 19:18:12 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Cod roșu de viscol în aplicația Up România. Tichetele de masă, căutate printre nămeți digitali</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261215-131344-fd58ea.html</link>
       <description>În pragul sărbătorilor de iarnă, aplicația Up Mobil+ pare să fi decis că simpla administrare a beneficiilor extrasalariale nu mai este suficientă. Utilizatorii trebuie să beneficieze și de o experiență meteorologică, direct pe ecranul telefonului, indiferent dacă și-au exprimat sau nu dorința de a participa la aceasta.
@@ -250,7 +308,8 @@ Crăciun fericit tuturor, inclusiv celor care preferă să nu ningă în telefon
       <guid isPermaLink="false">fnn-20261215-131344-fd58ea</guid>
       <pubDate>Tue, 15 Dec 2026 13:13:44 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Cum am transformat Windows într-un cititor RSS, fără ca Microsoft să știe ce punem la cale</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261215-065201-e6af3c.html</link>
       <description>În cadrul redacției FNN există un program numit Andrei Știri, un cititor automatizat de știri care dispune de prezentatori, personalități distincte, reguli editoriale, protocoale de securitate și chiar un departament specializat în informații inutile. Dar care este secretul tehnologiei sale?
@@ -305,7 +364,8 @@ Precizare FNN: Nicio voce Windows nu a fost consultată înainte de angajarea sa
       <guid isPermaLink="false">fnn-20261215-065201-e6af3c</guid>
       <pubDate>Tue, 15 Dec 2026 06:52:01 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Agenția Informațiilor Inutile devine accidental utilă și furnizează materiale didactice pentru Excel</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261214-192751-627d1a.html</link>
       <description>O situație alarmantă a fost semnalată în cadrul Agenției Informațiilor Inutile, după ce instituția a reușit, contrar obiectivului său fundamental, să producă ceva util.
@@ -350,7 +410,8 @@ Notă: Acest articol este satiric, inspirat dintr-o întâmplare reală.
       <guid isPermaLink="false">fnn-20261214-192751-627d1a</guid>
       <pubDate>Mon, 14 Dec 2026 19:27:51 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>HTTP Bunny #002 – 204 No Content: Iepurele a rezolvat problema, dar nu aduce nimic!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261214-164053-d259f4.html</link>
       <description>Continuăm seria educativă HTTP Bunny, proiectul FNN prin care învățăm semnificația codurilor de stare HTTP cu ajutorul unor iepuri care, din motive încă necunoscute, au fost angajați în departamentul IT.
@@ -425,7 +486,8 @@ Material educativ cu elemente satirice, realizat de FNN.
       <guid isPermaLink="false">fnn-20261214-164053-d259f4</guid>
       <pubDate>Mon, 14 Dec 2026 16:40:53 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Meta începe săptămâna cu stângul: Facebook și WhatsApp au nevoie de o cafea</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261214-074100-9dfc98.html</link>
       <description />
@@ -439,7 +501,8 @@ Material educativ cu elemente satirice, realizat de FNN.
       <guid isPermaLink="false">fnn-20261214-074100-9dfc98</guid>
       <pubDate>Mon, 14 Dec 2026 07:41:00 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>HTTP Bunny #001 – 200 OK: Iepurele confirmă că totul este în regulă!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261214-065348-5a43d5.html</link>
       <description>FNN lansează oficial HTTP Bunny, o nouă serie educativă de lungă durată, inspirată de celebrul proiect HTTP Cat, în care vom explica misterioasele coduri de stare HTTP cu ajutorul unor imagini cu iepuri și, evident, al unei cantități considerabile de umor absurd.
@@ -506,7 +569,8 @@ Material educativ cu elemente satirice, realizat de FNN.
       <guid isPermaLink="false">fnn-20261214-065348-5a43d5</guid>
       <pubDate>Mon, 14 Dec 2026 06:53:48 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Doi manageri informatici au devenit agresivi după ce au aflat câte greșeli de tastare face proprietara lor în Word</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261213-105059-3f037d.html</link>
       <description>Situație fără precedent în lumea informaticii! Două programe dezvoltate cu ajutorul inteligenței artificiale, FNN Publisher v3.35 și PFA Site Manager v1.10, au adoptat măsuri drastice împotriva propriei administratoare, Florentina, după numeroasele incidente de tastare din cadrul activităților practice în Word ale cursului online OIVPD.
@@ -549,7 +613,8 @@ Acest articol este satiric. Programele nu manifestă agresivitate reală, iar gr
       <guid isPermaLink="false">fnn-20261213-105059-3f037d</guid>
       <pubDate>Sun, 13 Dec 2026 10:50:59 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>FNN își protejează adresa de e-mail, dar continuă să primească roboți cu brațele deschise</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261213-054043-599fe5.html</link>
       <description>Începând cu versiunea 3.33 a FNN Publisher, redacția introduce un nou sistem de protecție împotriva colectării automate a adresei de e-mail.
@@ -586,7 +651,8 @@ FNN rămâne deschis oamenilor și roboților. Spammerii sunt rugați să își 
       <guid isPermaLink="false">fnn-20261213-054043-599fe5</guid>
       <pubDate>Sun, 13 Dec 2026 05:40:43 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Coșmar informatic: O femeie visează că întreaga sa existență a fost transformată într-un document Excel</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261212-190601-260b7d.html</link>
       <description>O femeie care studiază utilizarea programului Microsoft Excel a trecut printr-o experiență nocturnă absolut terifiantă, după ce creierul său a decis să continue activitatea practică inclusiv în timpul somnului.
@@ -640,7 +706,8 @@ Acest articol este satiric. Evenimentele și declarațiile prezentate sunt ficti
       <guid isPermaLink="false">fnn-20261212-190601-260b7d</guid>
       <pubDate>Sat, 12 Dec 2026 19:06:01 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Adio obiectivelor verzi! A fost lansată Ecologia Roșie, mișcarea care nu salvează planeta, dar nici nu o distruge</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261211-193102-a1eaaf.html</link>
       <description>În urma unei erori umane spectaculoase, Florentina, fondatoarea FNN, a propus accidental „mai multă tipărire” drept obiectiv verde. Incidentul a condus la apariția unei noi mișcări internaționale fictive: Ecologia Roșie.
@@ -697,7 +764,8 @@ Acest articol este satiric. FNN susține protejarea mediului și nu încurajeaz�
       <guid isPermaLink="false">fnn-20261211-193102-a1eaaf</guid>
       <pubDate>Fri, 11 Dec 2026 19:31:02 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Viitoare operatoare de date comite o eroare de introducere a datelor chiar în prima zi a cursului de operator de date</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261210-142652-acd4f6.html</link>
       <description>O cursantă din Popești-Leordeni a demonstrat, încă din prima zi de pregătire profesională, importanța validării datelor, clasificând accidental memoria RAM drept software.
@@ -740,7 +808,8 @@ Articol satiric inspirat dintr-o întâmplare reală. Specialiștii și Departam
       <guid isPermaLink="false">fnn-20261210-142652-acd4f6</guid>
       <pubDate>Thu, 10 Dec 2026 14:26:52 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Porcul de Crăciun, desemnat oficial cel mai gustos animal al lunii decembrie</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261210-073324-6feb71.html</link>
       <description>Cercetătorii Institutului Național pentru Cercetări Gastronomice Inutile au confirmat că, în luna decembrie, porcul dobândește o importanță strategică deosebită pentru populația României.
@@ -782,7 +851,8 @@ FNN – Articol satiric. Instituțiile, studiile și declarațiile prezentate su
       <pubDate>Thu, 10 Dec 2026 07:33:24 +0200</pubDate>
       <dcterms:modified>2026-12-10T07:35:00.080172+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Descoperire revoluționară: oamenii care dorm nu mai au nicio problemă până când se trezesc</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261210-043427-20223a.html</link>
       <description>Cercetătorii Institutului Internațional pentru Studierea Lucrurilor Evidente au confirmat că somnul reprezintă una dintre cele mai accesibile forme de fericire.
@@ -827,7 +897,8 @@ FNN – Articol satiric. Instituțiile, studiile și declarațiile prezentate su
       <guid isPermaLink="false">fnn-20261210-043427-20223a</guid>
       <pubDate>Thu, 10 Dec 2026 04:34:27 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Cea mai neserioasă tânără din România a stabilit ce trebuie salvat în caz de incendiu: laptopul</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261209-152030-34cac9.html</link>
       <description>O simulare de securitate și sănătate în muncă a luat o întorsătură absurdă după ce Florentina, creatoarea FNN, a demonstrat că pasiunea pentru tehnologie poate depăși limitele imaginației inspectorilor SSM.
@@ -882,7 +953,8 @@ Acest articol este satiric, inspirat de evenimentele dintr-un simulator informat
       <guid isPermaLink="false">fnn-20261209-152030-34cac9</guid>
       <pubDate>Wed, 09 Dec 2026 15:20:30 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>FNN își caută cititorii pe internet: publicația există, cititorii sunt momentan în curs de descoperire</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261209-075145-211269.html</link>
       <description>La doar 45 de zile de la lansarea oficială din 25 octombrie 2026, publicația satirică FNN își continuă activitatea independentă, în ciuda unui fenomen extrem de neobișnuit pentru presa online: existența unei publicații care încă își așteaptă publicul.
@@ -929,7 +1001,8 @@ Notă editorială: FNN este un proiect independent de satiră și umor. Situați
       <guid isPermaLink="false">fnn-20261209-075145-211269</guid>
       <pubDate>Wed, 09 Dec 2026 07:51:45 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>O tânără din Popești-Leordeni descoperă pe internet că oferă locuri de muncă, deși ea însăși își caută unul</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261208-150221-1df283.html</link>
       <description>Florentina, o tânără de 29 de ani, tehnician maseur și titulara unui PFA de mici dimensiuni din Popești-Leordeni, a descoperit cu stupoare că, potrivit unui director comercial online, conduce o afacere cu atribuții aproape umanitare.
@@ -978,7 +1051,8 @@ Notă: Acesta este un articol satiric inspirat dintr-o situație reală. Scenari
       <guid isPermaLink="false">fnn-20261208-150221-1df283</guid>
       <pubDate>Tue, 08 Dec 2026 15:02:21 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>O antreprenoare descoperă că beneficiază de publicitate fără să fi cerut. ChatGPT, eroul unei investigații complet neplanificate</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261208-075053-d12023.html</link>
       <description>O investigație începută din plictiseală, privind cele mai inutile firme din lume, s-a transformat într-o operațiune internațională de eliminare a publicității nesolicitate.
@@ -1025,7 +1099,8 @@ Nota redacției: Acest articol este satiric și inspirat dintr-o întâmplare re
       <guid isPermaLink="false">fnn-20261208-075053-d12023</guid>
       <pubDate>Tue, 08 Dec 2026 07:50:53 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>O rotulă din Popești-Leordeni a încercat să plece în concediu fără acordul proprietarei. Incidentul s-a soldat cu intervenția ambulanței</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261207-185051-d9e92b.html</link>
       <description>Pe 7 august 2025, Florentina, tehnician maseur și viitoarea fondatoare FNN, lucra ca zilier într-un depozit. În timpul pauzei de masă, aceasta a efectuat o manevră deosebit de periculoasă: s-a ridicat de pe scaun.
@@ -1106,7 +1181,8 @@ Articol satiric inspirat din accidentul real suferit de fondatoarea FNN pe 7 aug
       <guid isPermaLink="false">fnn-20261207-185051-d9e92b</guid>
       <pubDate>Mon, 07 Dec 2026 18:50:51 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>O cursantă OIPVD își face provizii de Nurofen înaintea celor 180 de ore de Excel. ChatGPT descoperă că a contribuit la declanșarea crizei</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261207-155425-5fb409.html</link>
       <description>Florentina, fondatoarea FNN, a început pregătirea individuală în Microsoft Excel cu ajutorul chatbotului ChatGPT, după o pauză de peste șapte ani de la ultima utilizare a programului, în perioada liceului.
@@ -1171,7 +1247,8 @@ Articol satiric inspirat din experiența reală a fondatoarei FNN și din conver
       <guid isPermaLink="false">fnn-20261207-155425-5fb409</guid>
       <pubDate>Mon, 07 Dec 2026 15:54:25 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Ce este ciocolata? Specialiștii explică fenomenul consumului de ciocolată de către consumatorii de ciocolată</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261207-132507-fd4d69.html</link>
       <description>Ciocolata reprezintă un produs alimentar care poate fi consumat de persoanele care consumă ciocolată. Consumul de ciocolată apare, în general, atunci când o persoană începe să consume ciocolată.
@@ -1238,7 +1315,8 @@ Acest articol este satiric și ironizează limbajul excesiv de repetitiv, artifi
       <guid isPermaLink="false">fnn-20261207-132507-fd4d69</guid>
       <pubDate>Mon, 07 Dec 2026 13:25:07 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Doi ani de la anularea alegerilor prezidențiale: în universul FNN, totul a pornit de la un angajat care voia să-și ia liber de Sfântul Nicolae</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261207-021811-1e129d.html</link>
       <description>La doi ani de la anularea alegerilor prezidențiale din România, Departamentul pentru Investigații Complet Inventate al FNN prezintă o versiune alternativă și absolut absurdă a evenimentelor din 6 decembrie 2024.
@@ -1313,7 +1391,8 @@ Acest articol este o satiră integral fictivă, publicată cu ocazia împlinirii
       <guid isPermaLink="false">fnn-20261207-021811-1e129d</guid>
       <pubDate>Mon, 07 Dec 2026 02:18:11 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Incendiu la o firmă de vânzări. Angajații aveau instruirea PSI semnată, dar credeau că stingătorul este un obiect decorativ</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261207-015454-90cf5d.html</link>
       <description>Un incendiu izbucnit la sediul companiei fictive VânzăriMax Solutions a provocat pagube materiale considerabile, după ce un angajat a decis să încălzească un sandviș folosind un aparat electric defect.
@@ -1382,7 +1461,8 @@ Articol satiric. Compania, personajele și incidentul sunt complet fictive. Arti
       <guid isPermaLink="false">fnn-20261207-015454-90cf5d</guid>
       <pubDate>Mon, 07 Dec 2026 01:54:54 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>O companie angajează o cursantă OIPVD și îi încredințează calcularea salariilor a 5.395 de angajați. În ziua salariului, mai mulți salariați devin milionari</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261206-134444-508ab0.html</link>
       <description>O companie fictivă din București a decis să angajeze o tânără pe nume Alexandra, aflată în timpul unui curs de calificare de 720 de ore pentru operatori de introducere, validare și prelucrare date.
@@ -1447,7 +1527,8 @@ Articol satiric. Compania, personajele, salariile și incidentele sunt fictive. 
       <guid isPermaLink="false">fnn-20261206-134444-508ab0</guid>
       <pubDate>Sun, 06 Dec 2026 13:44:44 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>O maseuză din Popești-Leordeni inventează cel mai scump drenaj limfatic din lume. ChatGPT decide să o pedepsească</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261206-091335-bbadfd.html</link>
       <description>Duminică dimineața, Florentina, fondatoarea FNN, a reușit să transforme o lecție individuală de Excel într-o catastrofă economico-financiară de proporții internaționale.
@@ -1516,7 +1597,8 @@ Articol satiric inspirat din experiența reală a fondatoarei FNN din 6 decembri
       <guid isPermaLink="false">fnn-20261206-091335-bbadfd</guid>
       <pubDate>Sun, 06 Dec 2026 09:13:35 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Proaspăt absolvent al unui curs de operator de date, internat în stare de confuzie după ce descoperă cum gestionează angajatorul bazele de date</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261206-053427-52eb9f.html</link>
       <description>Andrei Popescu, proaspăt absolvent al unui curs de calificare de 720 de ore în domeniul introducerii, validării și prelucrării datelor, și-a început primul loc de muncă plin de optimism.
@@ -1581,7 +1663,8 @@ Articol satiric. Personajele, compania și incidentele sunt fictive. Orice asem�
       <guid isPermaLink="false">fnn-20261206-053427-52eb9f</guid>
       <pubDate>Sun, 06 Dec 2026 05:34:27 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Șoc pe piața muncii din România: instruirea SSM presupune, aparent, și instruire!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261205-175443-0b69cf.html</link>
       <description>O româncă din Popești-Leordeni a făcut o descoperire care riscă să revoluționeze piața muncii: Protecția Muncii nu este un curs intensiv de caligrafie.
@@ -1646,7 +1729,8 @@ Articol satiric inspirat dintr-o experiență personală. Dialogurile, denumiril
       <guid isPermaLink="false">fnn-20261205-175443-0b69cf</guid>
       <pubDate>Sat, 05 Dec 2026 17:54:43 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Singur acasă: scenele „șterse” dezvăluie că adevăratul adversar al hoților era Google Chrome</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261204-182357-99cc3f.html</link>
       <description>Cu ocazia difuzării tradiționale a filmului „Singur acasă”, FNN prezintă o serie de presupuse scene șterse, adaptate realităților tehnologice ale anului 2026.
@@ -1717,7 +1801,8 @@ Articol satiric. Scenele descrise sunt complet fictive și nu fac parte din film
       <guid isPermaLink="false">fnn-20261204-182357-99cc3f</guid>
       <pubDate>Fri, 04 Dec 2026 18:23:57 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Operatorul de Introducere și Distrugere Date, partea a II-a: Departamentul IT cere ajutor psihologic</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261204-133547-029d18.html</link>
       <description>La doar câteva zile după apariția meseriei fictive de Operator Introducere și Distrugere Date (OIDD), primele companii care au angajat asemenea specialiști se confruntă cu dificultăți operaționale fără precedent.
@@ -1776,7 +1861,8 @@ Acest articol este satiric. Meseria OIDD, personajele și incidentele prezentate
       <guid isPermaLink="false">fnn-20261204-133547-029d18</guid>
       <pubDate>Fri, 04 Dec 2026 13:35:47 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Descoperire revoluționară: cercetătorii au identificat o metodă simplă prin care memoria poate fi îmbunătățită cu până la 70%</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261204-074654-2f2ccc.html</link>
       <description>O descoperire științifică promițătoare ar putea schimba radical modul în care privim memoria, capacitatea de concentrare și performanțele intelectuale.
@@ -1835,7 +1921,8 @@ Articol satiric. Studiul, institutul, procentele și declarațiile sunt fictive.
       <guid isPermaLink="false">fnn-20261204-074654-2f2ccc</guid>
       <pubDate>Fri, 04 Dec 2026 07:46:54 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Premieră în recrutarea din România: un angajator este concediat de candidat înaintea interviului</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261204-043949-e0a945.html</link>
       <description>O nouă metodă revoluționară de recrutare a fost experimentată joi în Sectorul 4 al Capitalei: interviul de angajare fără angajator, desfășurat în aer liber, la temperaturi negative.
@@ -1884,7 +1971,8 @@ Notă: Articol satiric inspirat dintr-o întâmplare reală. Interpretările și
       <guid isPermaLink="false">fnn-20261204-043949-e0a945</guid>
       <pubDate>Fri, 04 Dec 2026 04:39:49 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Criza hepatică din 2017: șase unități peste limita normală declanșează un embargo asupra shaormei</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261203-045706-0907fa.html</link>
       <description>În anul 2017, o tânără de 19 ani s-a prezentat la medicul de familie cu rezultatele unor analize obișnuite de sânge, fără să bănuiască faptul că urma să declanșeze o criză hepatică de proporții naționale.
@@ -1949,7 +2037,8 @@ Acest articol, deși satiric, este inspirat din experiența personală reală a 
       <guid isPermaLink="false">fnn-20261203-045706-0907fa</guid>
       <pubDate>Thu, 03 Dec 2026 04:57:06 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Companie revoluționară descoperă că uitarea umană este mai profitabilă decât produsul pe care îl comercializează</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261202-152719-b39747.html</link>
       <description>Compania fictivă ForgetPay Technologies a anunțat rezultate financiare spectaculoase după implementarea unei tehnologii revoluționare: abonamentul cu perioadă de probă gratuită și reînnoire automată.
@@ -2011,7 +2100,8 @@ Articol satiric. Compania, personajele și declarațiile sunt fictive.
       <pubDate>Wed, 02 Dec 2026 15:27:19 +0200</pubDate>
       <dcterms:modified>2026-12-02T15:28:10.923755+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>PANICĂ LA CINEMA: Spectatorii veniți la Hexed sunt întâmpinați de Stitch. Autoritățile recomandă să nu părăsească sala!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261202-052104-16b52b.html</link>
       <description>O situație deosebit de confuză a avut loc pe 1 decembrie 2026, la Cinema City Mega Mall, unde o spectatoare venită să urmărească filmul „Hexed: Regatul Magiei” în format 4DX 3D a fost întâmpinată, spre surprinderea sa, de Lilo și Stitch.
@@ -2066,7 +2156,8 @@ Material satiric inspirat dintr-o experiență reală. Scenariile despre viitor 
       <guid isPermaLink="false">fnn-20261202-052104-16b52b</guid>
       <pubDate>Wed, 02 Dec 2026 05:21:04 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Endpointul Google GTX refuză să traducă, dar funcționează impecabil atunci când este investigat</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261202-044344-93eb85.html</link>
       <description>Un endpoint neoficial al serviciului Google Translate, cunoscut sub numele de GTX, a reușit să pună în dificultate atât o utilizatoare de Windows, cât și un chatbot cu inteligență artificială.
@@ -2131,7 +2222,8 @@ Articol satiric inspirat din incidente reale. Regulamentul și declarațiile exp
       <guid isPermaLink="false">fnn-20261202-044344-93eb85</guid>
       <pubDate>Wed, 02 Dec 2026 04:43:44 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Un client comandă suplimente pentru a slăbi 30 de kilograme, dar singurul lucru care slăbește este cifra de afaceri a firmei</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261201-181528-b68583.html</link>
       <description>În martie 2026, Raluca, o agentă de vânzări aflată la începutul carierei, a contactat la ora 8 dimineața un bărbat care dorea să slăbească 30 de kilograme.
@@ -2186,7 +2278,8 @@ Articol satiric inspirat din întâmplări reale. Personajele, denumirea comerci
       <guid isPermaLink="false">fnn-20261201-181528-b68583</guid>
       <pubDate>Tue, 01 Dec 2026 18:15:28 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Creatoarea FNN sărbătorește Ziua Națională a României în format 4DX 3D. Filmul Hexed, declarat neoficial „Zootropolis 3”</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261201-065557-43d4ef.html</link>
       <description>În timp ce românii sărbătoresc Ziua Națională prin parade militare, arborarea drapelului tricolor și consumul tradițional de fasole cu ciolan, Florentina, creatoarea publicației FNN, a ales o metodă alternativă de manifestare a patriotismului: vizionarea filmului Hexed în format 4DX 3D.
@@ -2223,7 +2316,8 @@ Notă editorială: Acest articol este satiric. Vizionarea filmului reprezintă u
       <guid isPermaLink="false">fnn-20261201-065557-43d4ef</guid>
       <pubDate>Tue, 01 Dec 2026 06:55:57 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Un chatbot AI promovează accidental Linux după ce îi repetă obsesiv unei utilizatoare că nu poate testa scripturile AutoHotkey. Femeia decide să renunțe la Windows</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261201-041801-84d9f6.html</link>
       <description>Un caz neobișnuit de promovare involuntară a sistemului de operare Linux a fost semnalat în Popești-Leordeni, după ce o utilizatoare fără cunoștințe de programare i-a solicitat unui chatbot AI realizarea mai multor scripturi AutoHotkey v2.
@@ -2310,7 +2404,8 @@ Articol satiric. Migrarea și declarațiile sunt fictive. Windows 10 poate benef
       <guid isPermaLink="false">fnn-20261201-041801-84d9f6</guid>
       <pubDate>Tue, 01 Dec 2026 04:18:01 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>AI-ul îi recomandă unei utilizatoare fără cunoștințe de programare să editeze JavaScript. După șapte zile: „Pe naiba, iar?! Trecem la Tkinter!”</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261130-190424-a51753.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -2329,7 +2424,8 @@ Articol satiric. Migrarea și declarațiile sunt fictive. Windows 10 poate benef
       <guid isPermaLink="false">fnn-20261130-190424-a51753</guid>
       <pubDate>Mon, 30 Nov 2026 19:04:24 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>FNN introduce o semnătură RSS automată. Redacția o repetă de 3.000 de ori pentru a se asigura că Andrei Știri a înțeles unde a apărut articolul</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261130-153403-86842c.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -2351,7 +2447,8 @@ Microsoft Andrei a solicitat o explicație. […]
       <pubDate>Mon, 30 Nov 2026 15:34:03 +0200</pubDate>
       <dcterms:modified>2026-11-30T16:00:17.864384+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>România intră în mini-vacanța de 30 noiembrie – 1 decembrie. Milioane de cetățeni încearcă să afle dacă mai este luni, în timp ce alarma de dimineață solicită concediu</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261130-124151-434713.html</link>
       <description>Autoritățile fictive recomandă populației să evite deschiderea accidentală a documentelor de serviciu, să verifice programul instituțiilor înainte de deplasare și să nu confunde cele patru zile libere cu pensionarea anticipată. Microsoft Excel rămâne, din nefericire, disponibil.
@@ -3506,7 +3603,8 @@ Notă editorială: Acest articol este o creație satirică FNN. Instituțiile fi
       <guid isPermaLink="false">fnn-20261130-124151-434713</guid>
       <pubDate>Mon, 30 Nov 2026 12:41:51 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Alertă financiară în Popești-Leordeni: 150 de lei au dispărut misterios dintr-un tabel Excel. Celula B7, principalul suspect</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261130-113137-507f6a.html</link>
       <description>Un incident informatic de proporții a avut loc în dimineața zilei de 30 noiembrie 2026, în timpul unei sesiuni de pregătire individuală pentru meseria de operator introducere, validare și prelucrare date.
@@ -3557,7 +3655,8 @@ Articol satiric inspirat de un incident real din cadrul unui exercițiu educativ
       <guid isPermaLink="false">fnn-20261130-113137-507f6a</guid>
       <pubDate>Mon, 30 Nov 2026 11:31:37 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Premieră informatică: Microsoft Andrei își sărbătorește onomastica pe 30 noiembrie. Vocea sintetică solicită o zi liberă</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261130-055405-fb741a.html</link>
       <description>Zi de sărbătoare în calculatoarele din România! Alături de milioanele de persoane care poartă numele Andrei și Andreea, astăzi își sărbătorește onomastica și Microsoft Andrei, cunoscuta voce sintetică românească disponibilă în Windows.
@@ -3600,7 +3699,8 @@ Acest articol este satiric. Declarațiile și evenimentele descrise sunt fictive
       <guid isPermaLink="false">fnn-20261130-055405-fb741a</guid>
       <pubDate>Mon, 30 Nov 2026 05:54:05 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Epidemie de alergie la Excel în România. Autoritățile nu pot centraliza cazurile deoarece pacienții refuză să completeze tabelele</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261129-181354-7f7095.html</link>
       <description>Situație fără precedent în România, după ce Institutul Național de Alergologie Informatică a semnalat o creștere alarmantă a cazurilor de alergie la Microsoft Excel, afecțiune cunoscută în literatura medicală fictivă sub denumirea de Excelită alergică acută.
@@ -3637,7 +3737,8 @@ Acest articol este satiric. Evenimentele, instituțiile și afecțiunile descris
       <guid isPermaLink="false">fnn-20261129-181354-7f7095</guid>
       <pubDate>Sun, 29 Nov 2026 18:13:54 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Facebook introduce examen obligatoriu pentru utilizatorii care publică imagini generate de AI</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261128-065152-e4fc70.html</link>
       <description>În urma creșterii alarmante a numărului de imagini generate de inteligența artificială, Facebook ar urma să introducă un examen obligatoriu de memorie pentru utilizatorii care doresc să publice asemenea materiale.
@@ -3684,7 +3785,8 @@ FNN – Inteligență artificială, birocrație cât se poate de naturală.
       <guid isPermaLink="false">fnn-20261128-065152-e4fc70</guid>
       <pubDate>Sat, 28 Nov 2026 06:51:52 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Apare o nouă meserie în România: Operator Introducere și Distrugere Date (OIDD)</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261127-152110-d56fc1.html</link>
       <description>Absolvenții vor fi capabili să transforme o bază de date perfect funcțională într-un dezastru informațional ireversibil.
@@ -3741,7 +3843,8 @@ FNN – Satiră. Acest articol prezintă o situație fictivă.
       <guid isPermaLink="false">fnn-20261127-152110-d56fc1</guid>
       <pubDate>Fri, 27 Nov 2026 15:21:10 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Cum să descoperi RSS-ul în 2026: alții instalează o aplicație, fondatoarea FNN își construiește propria redacție</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261126-044046-54b590.html</link>
       <description>În mod obișnuit, o persoană care descoperă tehnologia RSS își instalează un cititor, adaugă câteva publicații și începe să citească știrile.
@@ -3806,7 +3909,8 @@ Răspunsul său: „Fără îndoială.”
       <guid isPermaLink="false">fnn-20261126-044046-54b590</guid>
       <pubDate>Thu, 26 Nov 2026 04:40:46 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>FNN împlinește o lună de existență! Redacția sărbătorește 31 de zile de activitate fără niciun angajat real</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261125-042128-e1ef23.html</link>
       <description>Astăzi, 25 noiembrie 2026, Florentina's National Network (FNN) sărbătorește prima lună de existență, spre surprinderea departamentelor sale imaginare, care nu se așteptau ca publicația să supraviețuiască atât de mult.
@@ -3845,7 +3949,8 @@ La mulți ani, FNN! Ne revedem la următoarea aniversare, dacă serverele nu sol
       <guid isPermaLink="false">fnn-20261125-042128-e1ef23</guid>
       <pubDate>Wed, 25 Nov 2026 04:21:28 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Premieră medicală în România: cursantă OIVPD diagnosticată cu alergie severă la Microsoft Excel</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261124-184346-afdc44.html</link>
       <description>Comunitatea medicală este uluită după descoperirea unei afecțiuni extrem de rare, denumită provizoriu „Excelită acută”, manifestată prin confuzie, transpirații și dorința inexplicabilă de a reveni în Microsoft Word.
@@ -3896,7 +4001,8 @@ Acest articol este satiric. Afecțiunea, medicamentele și declarațiile prezent
       <guid isPermaLink="false">fnn-20261124-184346-afdc44</guid>
       <pubDate>Tue, 24 Nov 2026 18:43:46 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Cursantă OIVPD surprinsă utilizând un monitor de gaming la 240 Hz pentru numerotarea paginilor în Word</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261124-184212-1c367b.html</link>
       <description>Industria mondială a gamingului este în stare de șoc după ce o cursantă din județul Ilfov a descoperit că utilizează un monitor Samsung Odyssey G40B, proiectat pentru competiții eSports, pentru activități practice în Microsoft Word.
@@ -3945,7 +4051,8 @@ Acest articol este satiric. Evenimentele și declarațiile prezentate sunt ficti
       <guid isPermaLink="false">fnn-20261124-184212-1c367b</guid>
       <pubDate>Tue, 24 Nov 2026 18:42:12 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>PANICĂ NAȚIONALĂ: Cercetătorii suspectați că programează creierul voluntarilor, după ce le-au cerut să apese două taste</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261124-064158-a3e1b0.html</link>
       <description>O nouă teorie a conspirației zguduie comunitatea specialiștilor în științe absolvite pe Facebook. Potrivit acestora, studiile privind activitatea cerebrală ar avea drept scop implantarea de cipuri, controlarea populației și transformarea voluntarilor în roboți telecomandați.
@@ -3988,7 +4095,8 @@ FNN – Știri inventate, întrebări cât se poate de reale.
       <guid isPermaLink="false">fnn-20261124-064158-a3e1b0</guid>
       <pubDate>Tue, 24 Nov 2026 06:41:58 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>ALERTĂ FNN: Un calculator și-a amenințat proprietarul cu „consecințe” după ce acesta a copiat o comandă de pe Internet!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261123-063334-42c4b7.html</link>
       <description>Un incident informatic de o gravitate imaginară fără precedent a fost raportat după ce un calculator cu Windows a început să-și certe proprietarul în limba engleză.
@@ -4058,7 +4166,8 @@ $v=New-Object -ComObject SAPI.SpVoice; $e=$v.GetVoices("Language=409"); if($e.Co
       <guid isPermaLink="false">fnn-20261123-063334-42c4b7</guid>
       <pubDate>Mon, 23 Nov 2026 06:33:34 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Agenție de informații inutile, la un pas de dezastru informatic după ce a încercat să investigheze niște păsări</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261122-161403-613692.html</link>
       <description>Un incident fără precedent a zguduit Agenția Informațiilor Inutile, după ce un program AutoHotkey, însărcinat să investigheze rațe, vulpi, pisici și alte mistere ale Internetului, a încercat să obțină fotografii cu păsări.
@@ -4099,7 +4208,8 @@ FNN precizează că articolul este o satiră inspirată dintr-un incident real. 
       <guid isPermaLink="false">fnn-20261122-161403-613692</guid>
       <pubDate>Sun, 22 Nov 2026 16:14:03 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>FNN INAUGUREAZĂ MINISTERUL LUCRURILOR CARE NU NECESITĂ APROBARE: ROMÂNII POT OBȚINE, ÎN SFÂRȘIT, AUTORIZAȚII PENTRU ACTIVITĂȚI PERFECT LEGALE!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261122-075534-64f6cc.html</link>
       <description>FNN – Florentina's National Network anunță lansarea Ministerului Lucrurilor Care Nu Necesită Aprobare (MLCNA), prima instituție fictivă a redacției care poate aproba, respinge sau amâna activități pentru care nimeni nu avea nevoie de aprobare.
@@ -4150,7 +4260,8 @@ FNN – Știri. Satiră. Realitate... aproape.
       <guid isPermaLink="false">fnn-20261122-075534-64f6cc</guid>
       <pubDate>Sun, 22 Nov 2026 07:55:34 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>HAOS LA UN CURS DE CALCULATOARE! Formatoarea le-a permis cursanților să folosească un calculator pentru exercițiile din Word, iar o femeie a început să caute prin casă un calculator vechi! „L-AM GĂSIT! DAR UNDE ÎL CONECTEZ LA WORD?!”</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261121-184133-ca359b.html</link>
       <description>Un curs online complet fictiv de competențe digitale s-a transformat într-un spectacol de comedie după ce formatoarea le-a cerut participanților să rezolve un exercițiu în Microsoft Word, care presupunea câteva conversii între unități de stocare.
@@ -4231,7 +4342,8 @@ Notă FNN: Actualizarea este inspirată de experiențe reale, prezentate într-o
       <guid isPermaLink="false">fnn-20261121-184133-ca359b</guid>
       <pubDate>Sat, 21 Nov 2026 18:41:33 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>FNN | Facebook declară război securității cibernetice: utilizatorii care distribuie informații riscă să fie confundați cu hackerii</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261121-050420-38c15a.html</link>
       <description>O companie fictivă de socializare, MetaMatic, a introdus un sistem revoluționar de moderare care identifică amenințările informatice înainte ca acestea să existe. Potrivit reprezentanților companiei, noua tehnologie poate transforma orice distribuire nevinovată într-un incident de securitate națională în mai puțin de trei secunde.
@@ -4275,7 +4387,8 @@ FNN precizează: Articolul este o satiră. Compania MetaMatic, declarațiile și
       <guid isPermaLink="false">fnn-20261121-050420-38c15a</guid>
       <pubDate>Sat, 21 Nov 2026 05:04:20 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>FNN | Cursant promovat accidental la conducerea Google Meet: „Eu venisem să învăț Word, nu să administrez o instituție!”</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261120-151440-a878a7.html</link>
       <description>O simplă participare la un curs online s-a transformat într-o criză administrativă după ce o cursantă a descoperit că fusese desemnată gazdă în Google Meet, fără să primească manualul de supraviețuire.
@@ -4326,7 +4439,8 @@ FNN precizează: articolul este o satiră. Google Meet nu transformă automat ga
       <guid isPermaLink="false">fnn-20261120-151440-a878a7</guid>
       <pubDate>Fri, 20 Nov 2026 15:14:40 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>COMUNICAT FNN: Facebook a suspendat un cont pentru distribuirea unei știri despre Facebook. Redacția FNN a decis să părăsească platforma!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261120-143627-586f2d.html</link>
       <description>O situație demnă de un pamflet, dar cât se poate de reală, a determinat conducerea Florentina's National Network (FNN) să renunțe definitiv la pagina oficială de Facebook.
@@ -4367,7 +4481,8 @@ Notă editorială: Incidentul relatat este real, iar pasajul despre departamentu
       <guid isPermaLink="false">fnn-20261120-143627-586f2d</guid>
       <pubDate>Fri, 20 Nov 2026 14:36:27 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>BREAKING NEWS FNN! Redacția care publică știri din anul 2099 a primit nota B pentru propriul flux RSS. Două publicații serioase au reușit performanțe mult mai bizare!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261119-182155-c6886d.html</link>
       <description>Bucurie fără precedent în redacția Florentina's National Network! FNN, publicația satirică independentă construită manual de o tânără fără pregătire în programare, cu ajutorul unui asistent bazat pe inteligență artificială, a primit nota B la evaluarea tehnică a propriului flux RSS, realizată de un serviciu important de agregare și verificare a știrilor online.
@@ -4408,7 +4523,8 @@ Acest articol este satiric. Rezultatul evaluării RSS și problemele tehnice men
       <guid isPermaLink="false">fnn-20261119-182155-c6886d</guid>
       <pubDate>Thu, 19 Nov 2026 18:21:55 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>SPRIJIN FINANCIAR ISTORIC! Guvernul fictiv oferă tinerilor fără loc de muncă și fără venituri un ajutor de 1 LEU PE LUNĂ! „În 36 de luni puteți strânge o avere de 36 de lei!”</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261119-151907-7676a4.html</link>
       <description>Guvernul complet fictiv al României a adoptat Ordonanța de Urgență nr. 999/2026 privind sprijinirea persoanelor cu vârste între 18 și 35 de ani care nu au loc de muncă și nu realizează niciun venit.
@@ -4461,7 +4577,8 @@ Notă FNN: Articolul este un pamflet. Ordonanța, programul, condițiile și dec
       <guid isPermaLink="false">fnn-20261119-151907-7676a4</guid>
       <pubDate>Thu, 19 Nov 2026 15:19:07 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>CUTREMUR DE 5,7 ÎN ROMÂNIA! O FEMEIE DIN ILFOV A DORMIT ATÂT DE PROFUND ÎNCÂT A AFLAT DE SEISM ABIA PE FACEBOOK! „De ce nu m-a anunțat nimeni că se mișcă Pământul?”</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261118-155408-d50946.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -4484,7 +4601,8 @@ Potrivit anchetei imaginare, femeia dormea atât de profund încât nici măcar 
       <guid isPermaLink="false">fnn-20261118-155408-d50946</guid>
       <pubDate>Wed, 18 Nov 2026 15:54:08 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>SCANDAL INFORMATIC! Un angajat și-a protejat contul de serviciu cu parola „123456”, hackerii au spart-o în câteva secunde și au comandat doar cafea! „Nu ne interesa compania, eram obosiți!”</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261118-080824-6e2777.html</link>
       <description>O companie complet fictivă din România, denumită BirouMax Solutions, a fost protagonista celui mai inutil atac informatic din istorie, după ce un angajat de 32 de ani a ales pentru contul profesional parola extrem de sigură, în opinia sa, „123456”.
@@ -4547,7 +4665,8 @@ Notă FNN: Articolul este un pamflet. Compania, personajele și incidentul sunt 
       <guid isPermaLink="false">fnn-20261118-080824-6e2777</guid>
       <pubDate>Wed, 18 Nov 2026 08:08:24 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>HAOS INFORMATIC! Un calculator din România a decis că Microsoft Excel este Notepad. Windows investighează dacă documentele Word sunt, de fapt, melodii MP3</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261118-035712-21386f.html</link>
       <description>Un incident informatic de o absurditate rar întâlnită a fost descoperit accidental de o utilizatoare din România, după ce calculatorul său a hotărât, fără consultarea proprietarei, că toate fișierele Microsoft Excel trebuie deschise cu Notepad.
@@ -4586,7 +4705,8 @@ FNN – Știri atât de absurde încât nici Windows nu știe cu ce aplicație s
       <guid isPermaLink="false">fnn-20261118-035712-21386f</guid>
       <pubDate>Wed, 18 Nov 2026 03:57:12 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>DEZASTRU LA EXAMEN! Un candidat a prezentat cel mai inutil PowerPoint din istorie și a cerut nota 10! „Am demonstrat științific că prezentarea este o prezentare!”</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261117-144722-51e03a.html</link>
       <description>Un examen fictiv de competențe digitale s-a transformat într-un spectacol absurd după ce un candidat de 29 de ani a venit în fața comisiei cu o prezentare PowerPoint pe care o considera demnă de Premiul Nobel.
@@ -4649,7 +4769,8 @@ Notă FNN: Articolul este un pamflet. Examenul, candidatul și declarațiile sun
       <guid isPermaLink="false">fnn-20261117-144722-51e03a</guid>
       <pubDate>Tue, 17 Nov 2026 14:47:22 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Tânără cu genunchi rebel își caută serviciu la birou: „Rotula mea a decis că depozitele nu mai sunt compatibile cu sistemul!”</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261117-061705-689d49.html</link>
       <description>O tânără din Ilfov a luat o decizie radicală după ce un examen RMN a confirmat că rotula genunchiului drept are propriile opinii despre poziția în care ar trebui să stea: își caută un loc de muncă la birou, preferabil în fața unui calculator care nu încearcă să-i deplaseze articulațiile.
@@ -4692,7 +4813,8 @@ FNN concluzionează: uneori, cea mai mare aventură profesională nu este să al
       <guid isPermaLink="false">fnn-20261117-061705-689d49</guid>
       <pubDate>Tue, 17 Nov 2026 06:17:05 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>PANICĂ ÎN CABINETELE DE FIZIOTERAPIE! Românii au descoperit aparatul TENS și cred că este un electroșoc, un încărcător de oameni sau un dispozitiv care repară genunchii în 10 minute!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261117-051311-2ded53.html</link>
       <description>Un aparat medical cu electrozi adezivi a provocat confuzie națională după ce mai mulți pacienți fictivi au descoperit că fizioterapeuții folosesc curent electric pentru ameliorarea durerii.
@@ -4747,7 +4869,8 @@ Notă FNN: Articolul este un pamflet. TENS este o metodă reală de electroterap
       <guid isPermaLink="false">fnn-20261117-051311-2ded53</guid>
       <pubDate>Tue, 17 Nov 2026 05:13:11 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>O tânără a înființat un site de știri absurde și a ajuns să învețe pentru școală fără să știe! „Am vrut să public articole, nu să mă pregătesc pentru examen!”</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261116-144554-f1991c.html</link>
       <description>O situație neobișnuită a fost semnalată în România, după ce o tânără care a creat o publicație online de știri absurde a descoperit că propriul proiect o pregătise, fără să-și dea seama, pentru un curs de calificare profesională.
@@ -4790,7 +4913,8 @@ Acesta a refuzat să comenteze, motivând că se află în mijlocul unei operaț
       <guid isPermaLink="false">fnn-20261116-144554-f1991c</guid>
       <pubDate>Mon, 16 Nov 2026 14:45:54 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>REVOLUȚIE ÎN SECURITATEA INFORMATICĂ! O firmă din România a lansat primul antivirus care nu detectează, nu blochează și nu elimină absolut nimic! „Important este să pară că lucrează!”</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261116-065618-8afc5b.html</link>
       <description>O companie complet fictivă, denumită NimicSoft România, a provocat un scandal imaginar după lansarea antivirusului său revoluționar, ZeroVirus Protector 2026, un program care promite protecție maximă fără să efectueze absolut nicio operațiune de securitate.
@@ -4851,7 +4975,8 @@ Notă FNN: Articolul este un pamflet. Compania, produsul și declarațiile sunt 
       <guid isPermaLink="false">fnn-20261116-065618-8afc5b</guid>
       <pubDate>Mon, 16 Nov 2026 06:56:18 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>PANICĂ ÎN BIROURI! Microsoft Excel a fost acuzat că transformă oamenii în celule și îi obligă să trăiască între coloanele A și Z</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261115-194349-8d05bb.html</link>
       <description />
@@ -4866,7 +4991,8 @@ Notă FNN: Articolul este un pamflet. Compania, produsul și declarațiile sunt 
       <pubDate>Sun, 15 Nov 2026 19:43:49 +0200</pubDate>
       <dcterms:modified>2026-11-15T19:44:17.483503+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>DRAGOSTE FĂRĂ LIMITE! O femeie din București iubește atât de mult carnea de porc încât și-a cerut iubitul în căsătorie cu un inel din cârnați! „Dacă nu accepți, mă mărit cu o friptură!”</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261115-155303-032e18.html</link>
       <description>O femeie fictivă de 34 de ani a provocat un scandal gastronomic după ce a declarat că iubirea pentru carnea de porc este mai puternică decât orice relație sentimentală.
@@ -4923,7 +5049,8 @@ Notă FNN: Articolul este un pamflet. Personajele și întâmplările sunt inven
       <guid isPermaLink="false">fnn-20261115-155303-032e18</guid>
       <pubDate>Sun, 15 Nov 2026 15:53:03 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>FNN împlinește 3 săptămâni! Prima redacție a fost readusă la viață, dar propriul cititor RSS o consideră suspectă!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261115-093610-b7a4f4.html</link>
       <description>Astăzi, Florentina's National Network (FNN) sărbătorește trei săptămâni de existență! Pe 25 octombrie 2026, o tânără fără cunoștințe de programare, ajutată de un chatbot AI, a pus bazele unei publicații satirice care avea să provoace numeroase situații absurde, inclusiv în propria infrastructură informatică.
@@ -4964,7 +5091,8 @@ Web Fetch Guard nu a aprobat încă acest mesaj aniversar. Motivul oficial: publ
       <guid isPermaLink="false">fnn-20261115-093610-b7a4f4</guid>
       <pubDate>Sun, 15 Nov 2026 09:36:10 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>STUDIU ȘOCANT! Cercetătorii au descoperit că unele persoane pot rezista peste 200 de ore fără somn! Rezultatele ar putea revoluționa programul de muncă!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261115-045125-220d52.html</link>
       <description>O cercetare prezentată de specialiștii fictivi FNN a provocat agitație în rândul angajatorilor după ce s-a descoperit că anumite organisme pot rămâne active peste 200 de ore fără să manifeste semne evidente de oboseală.
@@ -5009,7 +5137,8 @@ Notă FNN: Articolul este un pamflet. Studiul, rezultatele și declarațiile sun
       <guid isPermaLink="false">fnn-20261115-045125-220d52</guid>
       <pubDate>Sun, 15 Nov 2026 04:51:25 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>PANICĂ ÎN SISTEMUL BANCAR! Un bucureștean a confundat Banca Transilvania cu banca lui Dracula și BT Pay cu Apple Pay! A cerut să-și retragă economiile înainte de apus!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261114-185946-43b1ec.html</link>
       <description />
@@ -5023,7 +5152,8 @@ Notă FNN: Articolul este un pamflet. Studiul, rezultatele și declarațiile sun
       <guid isPermaLink="false">fnn-20261114-185946-43b1ec</guid>
       <pubDate>Sat, 14 Nov 2026 18:59:46 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>SCANDAL INFORMATIC! Un magazin online de ciocolată le trimite clienților parolele uitate prin e-mail și îi invită să depună reclamații la autorități!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261114-152321-b69fc1.html</link>
       <description>Un magazin online complet fictiv, denumit ChocoParola, a revoluționat securitatea informatică printr-o metodă considerată de specialiști drept „cel mai sincer dezastru cibernetic din istorie”.
@@ -5094,7 +5224,8 @@ Notă FNN: Articolul este un pamflet. Magazinul și întâmplările sunt fictive
       <guid isPermaLink="false">fnn-20261114-152321-b69fc1</guid>
       <pubDate>Sat, 14 Nov 2026 15:23:21 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>SCANDAL ÎN INDUSTRIA GAMING! GTA 6 ar putea necesita un supercomputer NASA pentru a rula la 30 FPS! Calculatoarele din 2026, declarate oficial „calculatoare de buzunar”!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261114-103633-259e2d.html</link>
       <description>Panică imaginară printre pasionații de jocuri video după ce pe internet a apărut o listă complet fictivă cu presupusele cerințe de sistem pentru versiunea Windows a jocului GTA 6.
@@ -5143,7 +5274,8 @@ Notă FNN: Articolul este un pamflet. Toate configurațiile și declarațiile su
       <guid isPermaLink="false">fnn-20261114-103633-259e2d</guid>
       <pubDate>Sat, 14 Nov 2026 10:36:33 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>SCANDAL FARMACEUTIC! Medicamentele de răceală care provoacă somnolență ar fi fost inventate pentru a obliga bolnavii să stea acasă și să nu mai îmbolnăvească populația!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261114-063228-05efd0.html</link>
       <description>O conspirație medicală absolut fictivă zguduie România după ce cercetătorii FNN au descoperit că unele medicamente pentru răceală conțin antihistaminice de generație veche care pot provoca somnolență, aparent nu doar pentru ameliorarea simptomelor, ci și pentru a împiedica pacienții să răspândească virusurile prin oraș.
@@ -5186,7 +5318,8 @@ Notă FNN: Articolul este satiric. În realitate, antihistaminicele sedative sun
       <guid isPermaLink="false">fnn-20261114-063228-05efd0</guid>
       <pubDate>Sat, 14 Nov 2026 06:32:28 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Pepsi cucerește Bucureștiul și Popești-Leordeni într-o invazie spectaculoasă a bulelor. Capitala României se transformă într-un uriaș regat al băuturilor carbogazoase, iar FNN descoperă o coincidență aniversară extraordinară!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261114-045610-4e176e.html</link>
       <description />
@@ -5200,7 +5333,8 @@ Notă FNN: Articolul este satiric. În realitate, antihistaminicele sedative sun
       <guid isPermaLink="false">fnn-20261114-045610-4e176e</guid>
       <pubDate>Sat, 14 Nov 2026 04:56:10 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>FNN, publicația născută dintr-o idee, zero cunoștințe de programare și un chatbot care n-a cerut salariu</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261113-182039-264bad.html</link>
       <description>O tânără din România a demonstrat că pentru a înființa o publicație online nu ai neapărat nevoie de un departament IT, un programator angajat sau un buget impresionant. Uneori sunt suficiente o idee, multă răbdare și un chatbot AI care știe să scrie cod.
@@ -5247,7 +5381,8 @@ Concluzia FNN: Uneori, cea mai importantă investiție într-un proiect nu este 
       <guid isPermaLink="false">fnn-20261113-182039-264bad</guid>
       <pubDate>Fri, 13 Nov 2026 18:20:39 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Criză mondială provocată de ciocolata prea delicioasă după ce oamenii au uitat să se mai oprească din mâncat</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261113-150619-f52244.html</link>
       <description>O situație absolut incredibilă a fost raportată în această dimineață după ce cercetătorii unui institut internațional fictiv au descoperit că ciocolata este atât de delicioasă încât oamenii care încep să o mănânce riscă să uite complet ce aveau de făcut iar descoperirea a provocat panică în întreaga lume după ce un angajat al unei fabrici de ciocolată a fost surprins consumând produsele destinate vânzării în timp ce […]
@@ -5266,7 +5401,8 @@ Concluzia FNN: Uneori, cea mai importantă investiție într-un proiect nu este 
       <guid isPermaLink="false">fnn-20261113-150619-f52244</guid>
       <pubDate>Fri, 13 Nov 2026 15:06:19 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>PANICĂ NAȚIONALĂ! O cursantă participă pentru prima dată la un curs online pe Google Meet. Profesorul cere intervenția specialiștilor după ce 30 de microfoane pornesc simultan!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261113-124928-691cb4.html</link>
       <description>Un curs online desfășurat pe platforma Google Meet s-a transformat într-un eveniment de proporții naționale după ce o tânără de 29 de ani a anunțat că participă pentru prima dată în viață la o asemenea activitate.
@@ -5308,7 +5444,8 @@ FNN precizează că articolul este fictiv. Google Meet nu a solicitat intervenț
       <pubDate>Fri, 13 Nov 2026 12:49:28 +0200</pubDate>
       <dcterms:modified>2026-11-13T12:53:00.084755+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>FNN are o știre extrem de importantă pentru toți cititorii! Citiți cu mare atenție!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261113-080937-53b7dd.html</link>
       <description>FNN are o știre extrem de importantă pentru toți cititorii! Citiți cu mare atenție!</description>
@@ -5318,7 +5455,8 @@ FNN precizează că articolul este fictiv. Google Meet nu a solicitat intervenț
       <guid isPermaLink="false">fnn-20261113-080937-53b7dd</guid>
       <pubDate>Fri, 13 Nov 2026 08:09:37 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Criză națională în România: cartofii prăjiți sunt atât de delicioși încât cetățenii refuză să-i mai împartă cu familia!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261113-072431-cc8368.html</link>
       <description>România se confruntă cu o situație gastronomică fără precedent după ce cercetătorii unui institut fictiv au descoperit că deliciosul gust al cartofilor prăjiți poate provoca certuri familiale, întârzieri la serviciu și dispariția misterioasă a dietelor.
@@ -5365,7 +5503,8 @@ FNN precizează că articolul este integral fictiv. Singurul lucru care nu poate
       <guid isPermaLink="false">fnn-20261113-072431-cc8368</guid>
       <pubDate>Fri, 13 Nov 2026 07:24:31 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>PANICĂ LA FNN: redacția a codificat știrile în Base64 și caută o cheie API pentru alfabet</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261112-131341-1b4bb9.html</link>
       <description>QlVDVVJFyJhUSSDigJQgUmVkYWPIm2lhIEZOTiBhIGFudW7Im2F0IGFzdMSDemkgbyByZXZvbHXIm2llIHRlaG5vbG9naWPEgzogyJl0aXJpbGUgdm9yIGZpIHB1YmxpY2F0ZSDDrm4gQmFzZTY0LCBwZW50cnUgY8SDLCBwb3RyaXZpdCBkaXJlY3RvcnVsdWksIOKAnmRhY8SDIG9hbWVuaWkgbnUgcG90IGNpdGkgdGl0bHVsLCDDrm5zZWFtbsSDIGPEgyBpbmZvcm1hyJtpYSBlc3RlIGZvYXJ0ZSBiaW5lIHByb3RlamF0xIPigJ0uCgpDcml6YSBhIMOubmNlcHV0IGPDom5kIHVuIHJlZGFjdG9yIGEgYXDEg3NhdCBkaW4gZ3JlyJllYWzEgyBwZSB1biBidXRvbiBudW1pdCDigJ5FbmNvZGXigJ0uIER1cMSDIHRyZWkgbWludXRlLCBkaXJlY3RvcnVsIGEgY29udm9jYXQgbyDImWVkaW7Im8SDIGRlIHVyZ2VuyJvEgyDImWkgYSDDrm50cmViYXQgY8OidCBjb3N0xIMgbyBjaGVpZSBBUEkgcGVudHJ1IGRlY29kYXJlYSBhbGZhYmV0dWx1aS4KCkRlcGFydGFtZW50dWwgSVQgYSBleHBsaWNhdCBjxIMgQmFzZTY0IG51IGVzdGUgY3JpcHRhcmUsIG51IGNlcmUgYWJvbmFtZW50IMiZaSBwb2F0ZSBmaSBkZWNvZGF0IGxvY2FsLiBDb25kdWNlcmVhIGEgY2VydXQgaW1lZGlhdCBkb3ZlemkgY8SDIGxpdGVyYSBBIG51IGVzdGUgcHJvcHJpZXRhdGVhIHVuZWkgY29tcGFuaWkgYW1lcmljYW5lLgoKw45udHJlIHRpbXAsIHVuIGNpdGl0b3IgYSByZWNsYW1hdCBjxIMgYXJ0aWNvbHVsIHNlYW3Eg27EgyBjdSBwYXJvbGEgZGUgbGEgV2ktRmksIGlhciBhbHR1bCBhIMOubnRyZWJhdCBkYWPEgyDImXRpcmVhIHBvYXRlIGZpIHBsxIN0aXTEgyDDrm4gcmF0ZSwgY8OidGUgcGF0cnUgY2FyYWN0ZXJlIG9kYXTEgy4KClNpdHVhyJtpYSBhIGZvc3Qgc2FsdmF0xIMgZGUgQW5kcmVpIMiYdGlyaSwgY2FyZSBhIGlkZW50aWZpY2F0IG1hcmNhanVsIEJhc2U2NCwgYSBkZWNvZGF0IHRleHR1bCBVVEYtOCDImWkgYSBpbmZvcm1hdCBwdWJsaWN1bCBjxIMgbnUgZXN0ZSBuZWNlc2FyxIMgbmljaW8gY2hlaWUgQVBJLiBQYXVsIGEgY29uZmlybWF0IGPEgyBkaWFjcml0aWNlbGUgc3VudCDDrm4gc2lndXJhbsibxIMgyJlpIGPEgyByZWRhY8ibaWEgbnUgYSBkZXNjb3Blcml0LCBkZSBmYXB0LCBjcmlwdG9ncmFmaWEuCgpMYSDDrm5jaGlkZXJlYSBlZGnIm2llaSwgZGlyZWN0b3J1bCBGTk4gYSBhbnVuyJthdCBvIG5vdcSDIGlub3ZhyJtpZTogcHVibGljYXJlYSBwcm9nbm96ZWkgbWV0ZW8gw65uIGNvZCBNb3JzZS4gTWV0ZW9yb2xvZ2lpIGF1IHJlZnV6YXQgc8SDIGNvbWVudGV6ZSwgaW52b2PDom5kIGxpcHNhIHB1bmN0ZWxvciDImWkgYSBsaW5paWxvci4KCkFjZXN0IGFydGljb2wgZXN0ZSBvIHNhdGlyxIMgZmljdGl2xIMgRk5OLg==
@@ -5382,7 +5521,8 @@ FNN precizează că articolul este integral fictiv. Singurul lucru care nu poate
       <pubDate>Thu, 12 Nov 2026 13:13:41 +0200</pubDate>
       <dcterms:modified>2026-11-12T13:14:16.585406+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>🚨 BREAKING NEWS DIN ANUL 2099! România a inaugurat primul Minister al Inteligenței Artificiale, dar ministrul-robot a intrat în concediu medical după ce a citit un formular ANAF!🚨 BREAKING NEWS DIN ANUL 2099! România a inaugurat primul Minister al Inteligenței Artificiale, dar ministrul-robot a intrat în concediu medical după ce a citit un formular ANAF!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261112-101748-0cb0fa.html</link>
       <description>România a făcut un pas istoric către viitor, inaugurând primul Minister al Inteligenței Artificiale, instituție condusă integral de roboți, algoritmi și trei calculatoare care încă funcționează cu Windows 10.
@@ -5416,7 +5556,8 @@ FNN — Știri. Satiră. Realitate... aproape. Chiar și în 2099!</description>
       <guid isPermaLink="false">fnn-20261112-101748-0cb0fa</guid>
       <pubDate>Thu, 12 Nov 2099 10:17:48 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>REVOLUȚIE VIZUALĂ LA FNN! După 70 de articole, redacția descoperă că imaginile pot avea descrieri diferite!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261112-081054-db61fb.html</link>
       <description>Florentina's National Network (FNN) anunță o schimbare importantă în politica sa editorială: începând chiar cu acest articol, publicația introduce imagini individuale, descrieri alternative personalizate și legende adaptate subiectului fiecărei știri.
@@ -5449,7 +5590,8 @@ FNN — Știri. Satiră. Realitate... aproape.
       <guid isPermaLink="false">fnn-20261112-081054-db61fb</guid>
       <pubDate>Thu, 12 Nov 2026 08:10:54 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Un prezentator de știri care nu doarme niciodată? Andrei Știri, programul românesc care transformă calculatorul într-o redacție!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261112-063901-090cb9.html</link>
       <description>Un proiect software dezvoltat în AutoHotkey v2 demonstrează că un calculator obișnuit poate deveni o adevărată redacție digitală. Numele său este Andrei Știri, iar misiunea programului este să descopere, să organizeze și să prezinte vocal știri din numeroase publicații online.
@@ -5524,7 +5666,8 @@ Iar dacă într-o zi calculatorul va solicita legitimație de presă, probabil v
       <guid isPermaLink="false">fnn-20261112-063901-090cb9</guid>
       <pubDate>Thu, 12 Nov 2026 06:39:01 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>🚨 ALERTĂ LA FNN! Creatoarea publicației și asistentul său AI au descoperit un posibil risc: „Nu vrem să oprim roboții, vrem doar să înțeleagă glumele!” 🤖🤣</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261112-052609-2851b0.html</link>
       <description>O situație neobișnuită a pus pe jar micuța redacție FNN! Creatoarea publicației și asistentul său AI au descoperit un posibil risc pentru articolele satirice: unele sisteme automate de știri, care utilizează inteligența artificială pentru a analiza și compara informații din mai multe publicații, ar putea interpreta accidental o glumă drept un eveniment real.
@@ -5569,7 +5712,8 @@ Notă editorială: Acest articol prezintă, într-un stil umoristic, o preocupar
       <guid isPermaLink="false">fnn-20261112-052609-2851b0</guid>
       <pubDate>Thu, 12 Nov 2026 05:26:09 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>HAOS NAȚIONAL! O angajată cu internet de 1 Gbps, declarată dispărută de sistemul CRM după ce furnizorul i-a schimbat adresa IP! Patronul, disperat: „DE CE NAIBA NU TRECI LA IP FIX?!”</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261112-041233-e9615b.html</link>
       <media:content url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261112-041233-e9615b.png" medium="image" type="image/png">
@@ -5582,7 +5726,8 @@ Notă editorială: Acest articol prezintă, într-un stil umoristic, o preocupar
       <guid isPermaLink="false">fnn-20261112-041233-e9615b</guid>
       <pubDate>Thu, 12 Nov 2026 04:12:33 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>PANICĂ NAȚIONALĂ: Românii au început sezonul răcelilor. Antibioticele cer protecția martorilor, iar usturoiul se vinde cu escortă!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261111-163510-55faec.html</link>
       <description>Odată cu venirea temperaturilor scăzute, România a intrat oficial în sezonul nasurilor înfundate, al strănuturilor spectaculoase și al persoanelor care tușesc în autobuz de parcă încearcă să pornească un tractor din 1973.
@@ -5701,7 +5846,8 @@ FNN – Florentina News Network. Știrile sunt fictive. Nasurile înfundate, din
       <guid isPermaLink="false">fnn-20261111-163510-55faec</guid>
       <pubDate>Wed, 11 Nov 2026 16:35:10 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>SCANDAL ÎN PRESA ONLINE! O PUBLICAȚIE AR FI ÎNCEPUT SĂ FACĂ ECONOMIE LA LITERE: PUBLICĂ ȘTIRI ÎN RSS, DAR UITĂ SĂ LE PUNĂ ȘI DESCRIEREA</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261111-122323-48de9b.html</link>
       <description />
@@ -5716,7 +5862,8 @@ FNN – Florentina News Network. Știrile sunt fictive. Nasurile înfundate, din
       <pubDate>Wed, 11 Nov 2026 12:23:23 +0200</pubDate>
       <dcterms:modified>2026-11-11T12:29:28.158886+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>SCANDAL ˆ LA FNN! CIRCUL ORLANDO — ACUZAT CĂ A INVADAT FLUXUL RSS CU ENTITĂȚI HTML! …</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261111-065813-e800c1.html</link>
       <description>Redacția FNN a intrat într-o stare de alertă fictivă după ce mai multe entități HTML au început să apară în titlurile și conținutul articolelor publicate.
@@ -5779,7 +5926,8 @@ NOTĂ FNN: Acest articol este o satiră și un experiment tehnic. Entitățile H
       <guid isPermaLink="false">fnn-20261111-065813-e800c1</guid>
       <pubDate>Wed, 11 Nov 2026 06:58:13 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>🚨 REVOLUȚIE TEHNOLOGICĂ LA FNN: REDACȚIA A INSTALAT UN CEAS ÎN FOOTER, IAR ANDREI ȘTIRI A FOST AVERTIZAT OFICIAL SĂ NU-L CITEASCĂ!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261111-061444-6d39c0.html</link>
       <description>Un eveniment considerat de specialiștii fictivi drept „cea mai importantă modernizare a subsolurilor digitale din ultimii 400 de ani” a avut loc la FNN, după ce publicația satirică a anunțat lansarea unui footer complet modernizat, dotat cu ceas în timp real, calendar românesc, comunicate absurde și avertismente adresate cititoarelor automate de știri.
@@ -5876,7 +6024,8 @@ NOTĂ FNN: Acest articol este o satiră. Modernizarea FNN Publisher și existen�
       <guid isPermaLink="false">fnn-20261111-061444-6d39c0</guid>
       <pubDate>Wed, 11 Nov 2026 06:14:44 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>STUDIU FNN: Românii care nu pot adormi noaptea, sfătuiți să numere facturile, să negocieze cu perna și să solicite audiență la Moș Ene</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261110-190952-604b0c.html</link>
       <description>Redacția FNN le recomandă cititorilor să nu depună reclamații împotriva pernelor și să nu solicite codul fiscal al oilor.
@@ -6034,7 +6183,8 @@ Notă editorială: Studiul, instituțiile, participanții și declarațiile din 
       <pubDate>Tue, 10 Nov 2026 19:09:52 +0200</pubDate>
       <dcterms:modified>2026-11-10T19:10:51.069461+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title />
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261110-173900-17cc66.html</link>
       <description>După succesul primului experiment, în care redacția FNN a eliminat intenționat rezumatul unui articol din fluxul RSS, provocând cititoarele automate să caute informațiile lipsă pe pagina web, a venit momentul unei noi provocări.
@@ -6098,7 +6248,8 @@ FNN – Florentina's National Network. Știrile sunt fictive și satirice, dar e
       <guid isPermaLink="false">fnn-20261110-173900-17cc66</guid>
       <pubDate>Tue, 10 Nov 2026 17:39:00 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>EXPERIMENT FNN: Cititoarele automate de știri sunt invitate să participe la un test neobișnuit al redacției</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261110-075237-b892df.html</link>
       <description />
@@ -6112,7 +6263,8 @@ FNN – Florentina's National Network. Știrile sunt fictive și satirice, dar e
       <guid isPermaLink="false">fnn-20261110-075237-b892df</guid>
       <pubDate>Tue, 10 Nov 2026 07:52:37 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>📡 FNN își modernizează fluxul RSS! Articolele vor putea fi citite integral, fără vizitarea site-ului</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261110-061855-da5946.html</link>
       <description>Redacția FNN anunță o nouă etapă în dezvoltarea publicației: modernizarea fluxului RSS, astfel încât cititorii și programele automate să beneficieze de mai multă flexibilitate în accesarea articolelor.
@@ -6163,7 +6315,8 @@ FNN rămâne deschisă atât oamenilor, cât și cititoarelor automate. Iar dac�
       <guid isPermaLink="false">fnn-20261110-061855-da5946</guid>
       <pubDate>Tue, 10 Nov 2026 06:18:55 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>🚨 HAOS SUPRANATURAL ÎNTR-O PAROHIE: UN LECTOR A LIPSIT O SINGURĂ DUMINICĂ, IAR AUTORITĂȚILE AU DECLANȘAT OPERAȚIUNEA „LECTURA A DOUA”!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261109-080544-28b46f.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6182,7 +6335,8 @@ O localitate fictivă din România a fost zguduită duminică de un eveniment f�
       <guid isPermaLink="false">fnn-20261109-080544-28b46f</guid>
       <pubDate>Mon, 09 Nov 2026 08:05:44 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>REFERENDUM ISTORIC LA BUȘTENI: 99,87% dintre alegători au votat ca urșii să plătească taxă de turist. Un urs a încercat să voteze, dar nu avea buletin</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261109-031517-c8d65d.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6201,7 +6355,8 @@ După referendumul organizat la Rășinari, unde locuitorii […]
       <guid isPermaLink="false">fnn-20261109-031517-c8d65d</guid>
       <pubDate>Mon, 09 Nov 2026 03:15:17 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>România, invadată de extratereștri care au distrus diacriticele! Autoritățile nu știu dacă țara mai poate fi citită corect</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261109-014420-381576.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6218,7 +6373,8 @@ După referendumul organizat la Rășinari, unde locuitorii […]
       <guid isPermaLink="false">fnn-20261109-014420-381576</guid>
       <pubDate>Mon, 09 Nov 2026 01:44:20 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Utilizatoare din România, terorizată de clopoțeii unui program care trebuia doar să vorbească: „Am cerut o voce, nu un concert de grădiniță!”</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261107-144943-918839.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6238,7 +6394,8 @@ Potrivit informațiilor obținute de […]
       <pubDate>Sat, 07 Nov 2026 14:49:43 +0200</pubDate>
       <dcterms:modified>2026-11-07T14:50:02.103798+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Româncă participă patru zile la un studiu dermatologic, stă aproape două ore și jumătate sub radiații UV, apoi decide că săptămâna viitoare merge la solar</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261106-143214-6d91e8.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6259,7 +6416,8 @@ Studiul, cu o durată de patru zile, […]
       <guid isPermaLink="false">fnn-20261106-143214-6d91e8</guid>
       <pubDate>Fri, 06 Nov 2026 14:32:14 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Atac cibernetic fără precedent asupra unui lanț de supermarketuri din România. Hackerii au făcut casele de marcat să miaune, cântarele să ofere complimente și ușile automate să ceară parola de Wi-Fi</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261105-170540-a77fdf.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6281,7 +6439,8 @@ Victima este lanțul imaginar de supermarketuri SUPERMEGAMARKET 3000, care opere
       <pubDate>Thu, 05 Nov 2026 17:05:40 +0200</pubDate>
       <dcterms:modified>2026-11-05T17:05:59.847879+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Un român a folosit ChatGPT timp de opt ore pentru a afla cât este ceasul, dacă astăzi este marți și dacă Facebook se închide între 29 și 31 februarie 2027. Inteligența artificială solicită concediu</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261105-130806-b1e947.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6300,7 +6459,8 @@ Protagonistul, un bucureștean fictiv pe nume Andrei, a decis să testeze limite
       <guid isPermaLink="false">fnn-20261105-130806-b1e947</guid>
       <pubDate>Thu, 05 Nov 2026 13:08:06 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>ALERTĂ GLOBALĂ: A fost creat primul vaccin împotriva Procrastivirusului PV-2025. Autoritățile oferă bani, concedii și premii la loterie pentru cei care promit că se vaccinează mâine</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261104-182947-071a00.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6321,7 +6481,8 @@ Spre deosebire de virusurile obișnuite, PV-2025 nu provoacă febră, tuse, dure
       <guid isPermaLink="false">fnn-20261104-182947-071a00</guid>
       <pubDate>Wed, 04 Nov 2026 18:29:47 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Pisicile confirmă că oamenii sunt animale de companie destul de utile, dar extrem de greu de dresat</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261104-173548-d9a2cb.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6340,7 +6501,8 @@ Cercetătorii au intervievat fictiv 500 de pisici, dintre care 497 au refuzat s�
       <guid isPermaLink="false">fnn-20261104-173548-d9a2cb</guid>
       <pubDate>Wed, 04 Nov 2026 17:35:48 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Bucureștenii, șocați că după aproape două săptămâni de vreme ploioasă ar putea apărea soarele. Umbrelele se pregătesc de șomaj</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261104-060736-d0ebea.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6362,7 +6524,8 @@ Vineri, 6 noiembrie, […]
       <pubDate>Wed, 04 Nov 2026 06:07:36 +0200</pubDate>
       <dcterms:modified>2026-11-04T17:35:00.181276+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>A venit frigul. Farmaciile confirmă că românii au început să cumpere medicamente de răceală de parcă urmează să fie interzise</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261103-142310-e80288.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6393,7 +6556,8 @@ Farmacistul:
       <guid isPermaLink="false">fnn-20261103-142310-e80288</guid>
       <pubDate>Tue, 03 Nov 2026 14:23:10 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Românul care a mers prima dată la 4DX credea că a cumpărat bilet la film. A descoperit că filmul îl vede și pe el</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261103-142049-94673e.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6412,7 +6576,8 @@ Bărbatul, pe care îl vom numi Mihai, a ales 4DX după ce a observat că biletu
       <guid isPermaLink="false">fnn-20261103-142049-94673e</guid>
       <pubDate>Tue, 03 Nov 2026 14:20:49 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Trei oferte de telecom pentru românul din 2026: una excelentă, una „merge și-așa” și una care te face să apreciezi porumbeii voiajori</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261103-064634-f3242a.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6433,7 +6598,8 @@ Cele trei pachete sunt complet […]
       <guid isPermaLink="false">fnn-20261103-064634-f3242a</guid>
       <pubDate>Tue, 03 Nov 2026 06:46:34 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Românii au aflat ce se întâmplă la studiile dermatologice: „Te dau cu cremă pe spate și te închid într-o cameră 8 ore”</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261102-143618-2c017a.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6454,7 +6620,8 @@ Potrivit unor informații obținute de FNN din surse inexistente, românii sunt 
       <guid isPermaLink="false">fnn-20261102-143618-2c017a</guid>
       <pubDate>Mon, 02 Nov 2026 14:36:18 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Internetul a fost reparat până n-a mai mers deloc. Un calculator supraviețuiește cu Internet importat din Germania</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261102-105807-387274.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6475,7 +6642,8 @@ Google mergea. Wikipedia mergea. […]
       <guid isPermaLink="false">fnn-20261102-105807-387274</guid>
       <pubDate>Mon, 02 Nov 2026 10:58:07 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Reducerile dispărute</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261101-141041-9ec03a.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6492,7 +6660,8 @@ Google mergea. Wikipedia mergea. […]
       <guid isPermaLink="false">fnn-20261101-141041-9ec03a</guid>
       <pubDate>Sun, 01 Nov 2026 14:10:41 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Bugs Bunny a fost găsit la Piața Romană în București, căuta un morcov</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261101-084442-bc4815.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6509,7 +6678,8 @@ Google mergea. Wikipedia mergea. […]
       <guid isPermaLink="false">fnn-20261101-084442-bc4815</guid>
       <pubDate>Sun, 01 Nov 2026 08:44:42 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Munca remote: ce cred oamenii că faci, ce crezi tu că vei face și ce faci de fapt</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261031-185629-a60b22.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6534,7 +6704,8 @@ Te […]
       <guid isPermaLink="false">fnn-20261031-185629-a60b22</guid>
       <pubDate>Sat, 31 Oct 2026 18:56:29 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>🎂 FNN ÎMPLINEȘTE O SĂPTĂMÂNĂ! 🎉</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261031-164101-300875.html</link>
       <description>Mâine, 1 noiembrie, se împlinește exact o săptămână de când a apărut FNN! 😄
@@ -6585,7 +6756,8 @@ Este doar începutul. FNN are oficial 7 zile. Să vedem ce prostii — pardon, n
       <pubDate>Sat, 31 Oct 2026 16:41:01 +0200</pubDate>
       <dcterms:modified>2026-10-31T18:55:23.995571+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Româncă își găsește în sfârșit loc de muncă. Primul pas: să-i dea ea bani angajatorului</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261031-140636-de4f07.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6610,7 +6782,8 @@ Din fericire, suntem în 2026.
       <guid isPermaLink="false">fnn-20261031-140636-de4f07</guid>
       <pubDate>Sat, 31 Oct 2026 14:06:36 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Femeia care a fost salvată de ChatGPT</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261031-105958-be376f.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6627,7 +6800,8 @@ Din fericire, suntem în 2026.
       <guid isPermaLink="false">fnn-20261031-105958-be376f</guid>
       <pubDate>Sat, 31 Oct 2026 10:59:58 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Ce naiba se întâmplă cu ziua asta?! (Halloween special)</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261031-044302-a83dd2.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6645,7 +6819,8 @@ Din fericire, suntem în 2026.
       <pubDate>Sat, 31 Oct 2026 04:43:02 +0200</pubDate>
       <dcterms:modified>2026-10-31T10:43:42.333760+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>11 ani de la #Colectiv</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261030-043219-36056f.html</link>
       <description>Astăzi, vineri, 30 octombrie 2026 se împlinesc 11 ani de la tragicul eveniment din Clubul Colectiv unde și-au pierdut viața 64 persoane nevinovate. Acest incident a dus la numeroase demisii și arestări precum și la revolta oamenilor, mulți ieșind pe stradă în primele zile după incident apoi, în fiecare an, pe 30 octombrie se organizează diverse evenimente care ne amintesc de cei 64 români pierduți în noaptea incidentului din 30 octombrie 2015. Ca respect pentru această zi specială, redacția FNN își va lua o pauză astăzi însă, Florentina și pisica prezentatoare FNN se vor întoarce mâine, 31 octombrie 2026 și vom sărbători împreună Halloween! Zi bună tuturor!
@@ -6661,7 +6836,8 @@ Din fericire, suntem în 2026.
       <guid isPermaLink="false">fnn-20261030-043219-36056f</guid>
       <pubDate>Fri, 30 Oct 2026 04:32:19 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Tehnician IT revoluționar: „În 99% dintre probleme, soluția este reinstalarea Windows. În restul de 1%, îl reinstalăm de două ori”</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261029-145640-30869f.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6683,7 +6859,8 @@ Metoda este recomandată în special clienților care nu au suficientă experien
       <pubDate>Thu, 29 Oct 2026 14:56:40 +0200</pubDate>
       <dcterms:modified>2026-10-29T14:56:52.476717+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Fâ mai tare masaju', te rog!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261029-144042-552150.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6700,7 +6877,8 @@ Metoda este recomandată în special clienților care nu au suficientă experien
       <guid isPermaLink="false">fnn-20261029-144042-552150</guid>
       <pubDate>Thu, 29 Oct 2026 14:40:42 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Petru și pensia mărită</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261029-093217-7df3fd.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6717,7 +6895,8 @@ Metoda este recomandată în special clienților care nu au suficientă experien
       <guid isPermaLink="false">fnn-20261029-093217-7df3fd</guid>
       <pubDate>Thu, 29 Oct 2026 09:32:17 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Monopoly: omul vs AI</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261029-043707-3e6b2f.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6740,7 +6919,8 @@ AI-ul a cumpărat trei străzi ieftine, una lângă alta. […]
       <guid isPermaLink="false">fnn-20261029-043707-3e6b2f</guid>
       <pubDate>Thu, 29 Oct 2026 04:37:07 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Când adormi la filmul "Istoria peretelui galben"</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261028-161746-09685c.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6758,7 +6938,8 @@ AI-ul a cumpărat trei străzi ieftine, una lângă alta. […]
       <pubDate>Wed, 28 Oct 2026 16:17:46 +0200</pubDate>
       <dcterms:modified>2026-10-28T16:19:49.601613+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Șocant! O femeie a găsit o pisică abandonată în tomberon</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261028-111504-349e94.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6784,7 +6965,8 @@ O pisică!
       <pubDate>Wed, 28 Oct 2026 11:15:04 +0200</pubDate>
       <dcterms:modified>2026-10-28T11:50:32.020135+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Iarăși trebuie să îmi pun plombă (Avertisment pentru dentofobie!)</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261028-090109-6d6799.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6801,7 +6983,8 @@ O pisică!
       <guid isPermaLink="false">fnn-20261028-090109-6d6799</guid>
       <pubDate>Wed, 28 Oct 2026 09:01:09 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>ALERTĂ GLOBALĂ: Pandemia mondială de Procrastivirus (PV-2025) se extinde. Oamenii sunt sfătuiți să nu intre în panică. Pot intra mâine.</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261028-063500-f24ebe.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6822,7 +7005,8 @@ Primele cazuri au fost raportate în urmă cu câteva zile în Republica fictiv�
       <guid isPermaLink="false">fnn-20261028-063500-f24ebe</guid>
       <pubDate>Wed, 28 Oct 2026 06:35:00 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Ah, analizele</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261028-040753-eb9dc4.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6839,7 +7023,8 @@ Primele cazuri au fost raportate în urmă cu câteva zile în Republica fictiv�
       <guid isPermaLink="false">fnn-20261028-040753-eb9dc4</guid>
       <pubDate>Wed, 28 Oct 2026 04:07:53 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Când te duci la farmacie</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261027-180549-a80355.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6856,7 +7041,8 @@ Primele cazuri au fost raportate în urmă cu câteva zile în Republica fictiv�
       <guid isPermaLink="false">fnn-20261027-180549-a80355</guid>
       <pubDate>Tue, 27 Oct 2026 18:05:49 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>FNN este încă foarte tânăr, dar primele sale zile au fost surprinzător de aglomerate.</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261027-154913-651767.html</link>
       <description>Totul a început pe 25 octombrie 2026, când s-a născut FNN — Florentina's National Network. Proiectul a pornit ca o mică publicație independentă în limba română, construită de Florentina cu ajutorul inteligenței artificiale și cu propriul sistem de publicare și distribuție RSS.
@@ -6906,7 +7092,8 @@ FNN — Florentina's National Network
       <pubDate>Tue, 27 Oct 2026 15:49:13 +0200</pubDate>
       <dcterms:modified>2026-10-28T08:42:03.774537+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>60 minute de nimic (Continuă pe site)</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261027-122218-dc7a20.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6923,7 +7110,8 @@ FNN — Florentina's National Network
       <guid isPermaLink="false">fnn-20261027-122218-dc7a20</guid>
       <pubDate>Tue, 27 Oct 2026 12:22:18 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Nu o să doară, îți promit! (Continuă pe site)</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261027-090834-392237.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6940,7 +7128,8 @@ FNN — Florentina's National Network
       <guid isPermaLink="false">fnn-20261027-090834-392237</guid>
       <pubDate>Tue, 27 Oct 2026 09:08:34 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Colecționarul de puncte de penalizare (Continuă pe site)</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261027-085718-76946a.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6957,7 +7146,8 @@ FNN — Florentina's National Network
       <guid isPermaLink="false">fnn-20261027-085718-76946a</guid>
       <pubDate>Tue, 27 Oct 2026 08:57:18 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Povestea FNN – un proiect construit cu ajutorul inteligenței artificiale</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261027-060707-ba5d36.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6979,7 +7169,8 @@ FNN a devenit posibil prin colaborarea dintre om și inteligența artificială. 
       <pubDate>Tue, 27 Oct 2026 06:07:07 +0200</pubDate>
       <dcterms:modified>2026-10-28T08:42:16.084282+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>O zi de muncă pentru românul adevărat (Continuarea pe site)</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261027-044402-7e9f8b.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -6996,7 +7187,8 @@ FNN a devenit posibil prin colaborarea dintre om și inteligența artificială. 
       <guid isPermaLink="false">fnn-20261027-044402-7e9f8b</guid>
       <pubDate>Tue, 27 Oct 2026 04:44:02 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Nu trebuie să dovedești că ești om (Continuarea pe site)</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261027-015724-384827.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -7022,7 +7214,8 @@ Alte site-uri, pe care le vom păstra anonime pentru protejarea nevinovaților, 
       <pubDate>Tue, 27 Oct 2026 01:57:24 +0200</pubDate>
       <dcterms:modified>2026-10-28T08:42:44.691513+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>BREAKING NEWS: FNN a evadat din calculator după numai 24 de ore. Autoritățile încearcă să afle cum a ajuns pe Internet</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261026-194300-02145a.html</link>
       <description>Un incident fără precedent a avut loc în redacția FNN, după ce publicația, lansată în urmă cu doar o zi și ținută până acum în condiții aparent sigure într-un calculator din România, a reușit să evadeze și a fost găsită pe Internet.
@@ -7083,7 +7276,8 @@ FNN va rămâne online. XD
       <pubDate>Mon, 26 Oct 2026 19:43:00 +0200</pubDate>
       <dcterms:modified>2026-10-28T08:42:25.936374+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Rex, căinele minune (Continuă pe site)</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261026-173109-80235d.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -7100,7 +7294,8 @@ FNN va rămâne online. XD
       <guid isPermaLink="false">fnn-20261026-173109-80235d</guid>
       <pubDate>Mon, 26 Oct 2026 17:31:09 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Examenu' auto de coșmar (continuă pe site)</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261026-144342-881a54.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -7118,7 +7313,8 @@ FNN va rămâne online. XD
       <pubDate>Mon, 26 Oct 2026 14:43:42 +0200</pubDate>
       <dcterms:modified>2026-10-26T16:53:47.485532+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Bună ziua! (Continuă pe site)</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261026-141652-3fe3f8.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -7131,7 +7327,8 @@ FNN va rămâne online. XD
       <guid isPermaLink="false">fnn-20261026-141652-3fe3f8</guid>
       <pubDate>Mon, 26 Oct 2026 14:16:52 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Cum am adormit în autobuzul STB (Continuă pe site)</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261026-114457-4c6b52.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -7149,7 +7346,8 @@ FNN va rămâne online. XD
       <pubDate>Mon, 26 Oct 2026 11:44:57 +0200</pubDate>
       <dcterms:modified>2026-10-26T16:54:26.774609+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Oferim salariu motivant, condiții bune de muncă, bonusuri, colectiv tânăr (Continua citirea pe site)</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261026-090540-df848e.html</link>
       <fnn:lab>editorial-teaser-auto</fnn:lab>
@@ -7167,7 +7365,8 @@ FNN va rămâne online. XD
       <pubDate>Mon, 26 Oct 2026 09:05:40 +0200</pubDate>
       <dcterms:modified>2026-10-26T16:54:37.919653+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Cea mai bună parolă este... (Citește articolul complet pe site)</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261026-064932-550a95.html</link>
       <fnn:lab>truncated-rss</fnn:lab>
@@ -7183,7 +7382,8 @@ FNN va rămâne online. XD
       <pubDate>Mon, 26 Oct 2026 06:49:32 +0200</pubDate>
       <dcterms:modified>2026-10-26T16:54:51.862602+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Vara care a devenit toamnă (Citește articolul complet pe site)</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261026-062434-f5e15c.html</link>
       <fnn:lab>truncated-rss</fnn:lab>
@@ -7199,7 +7399,8 @@ FNN va rămâne online. XD
       <pubDate>Mon, 26 Oct 2026 06:24:34 +0200</pubDate>
       <dcterms:modified>2026-10-26T16:55:07.850606+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Viața unui GeForce 210 (Citește articolul complet pe site)</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261026-051109-898a49.html</link>
       <fnn:lab>truncated-rss</fnn:lab>
@@ -7215,7 +7416,8 @@ FNN va rămâne online. XD
       <pubDate>Mon, 26 Oct 2026 05:11:09 +0200</pubDate>
       <dcterms:modified>2026-10-26T16:55:21.744704+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Ce faci? Mă uitam la televizor!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261026-042408-d6d327.html</link>
       <description>Cel puțin o dată în viață ni s-a întâmplat să adormim în timp ce ne uităm la televizor. Și românii știu asta foarte bine, mai ales când avem impresia că, indiferent cât de obosiți suntem după o zi foarte epuizantă, tot putem să ne relaxăm la televizor, numai că, din păcate, relaxarea aceasta se manifestă cum nu ne așteptam noi. Raul a avut o zi obositoare lucrând în construcții, Denisa a avut o zi stresantă la birou și așa mai departe. Imaginați-vă doar, ajungeți acasă înspre seară, mancați, vă spălați, apoi cănd teriminați toate treburile pentru această zi, în sfârșit, relaxare la televizor, mai ales unul smart cu Netflix-ul care de multe ori ne întreabă "Are you still watching"?. De exemplu, un om oarecare se poate așeza la televizor, mai ales dacă este în pat, îl pornește și începe să se uite pe Netflix la un film sau două, simțindu-se în sfârșit relaxat după o zi lungă și obositoare. Jumătate de oră mai tarziu, când cineva vine în cameră, te găsește sforăind în timp ce Netflix încă rulează. Persoana oprește televizorul pentru tine ca să nu te trezească și, imediat ce o face, tresari brusc întrebănd confuz și chiar puțin nervos: "Ce faci? Mă uitam la televizor! De ce l-ai oprit???". Evident, asta este logica oamenilor care adorm cu televizorul pornit. Apoi râd toți iar persoana care te-a găsit adormit la televizor notează în Notepad a 100-a oară în ultimele 6 luni când povestea se repetă, fiind chiar un fel de ritual al românilor obosiți de la serviciu când vin acasă și vor doar să se relaxeze! XD Acesta este un pamflet DAR, de data aceasta, povestea este 100% reală! XD.
@@ -7232,7 +7434,8 @@ FNN va rămâne online. XD
       <pubDate>Mon, 26 Oct 2026 04:24:08 +0200</pubDate>
       <dcterms:modified>2026-10-26T16:55:31.865629+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Articolul a apărut pentru prima dată la FNN</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261025-193135-91f941.html</link>
       <description>Articolul a apărut pentru prima dată la FNN. Normal. Românii văd o asemenea formulare atât de des pe Internet și în alte publicații încât că deja știu inclusiv când urmează să li se reamintească că acest articol a apărut pentru prima dată la FNN. Aoleu, am repetat accidental informația că articolul a apărut pentru prima dată la FNN. Adică, nu e ca și cum articolul acesta nu a apărut pentru prima dată la FNN. Pentru ca altfel aș minți. Decizi să te uiți la știri pe Internet sau să le asculți cu ajutorul unui cititor de RSS? Pregătește-te, articolul a apărut pentru prima dată la FNN. Nu uita! Cănd o perioadă scurtă nu mai auzi acel enunț și brusc te bucuri că ai scăpat, BOOM, îți apare din nou informația care NU trebuie să o uiți: articolul a apărut pentru prima dată in la FNN. Aoleu, iarăși? Am înțeles că articolul a apărut pentru prima dată la FNN, nu trebuie să îmi repeți, mai ales de 8 ori! Gata, s-a terminat tortura! Acesta este un pamflet. XD.
@@ -7249,7 +7452,8 @@ FNN va rămâne online. XD
       <pubDate>Sun, 25 Oct 2026 19:31:35 +0200</pubDate>
       <dcterms:modified>2026-10-26T16:55:41.085604+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Secția de votare dintr-o...</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261025-185913-a520fc.html</link>
       <description>Anul 2025 a fost un an cu alegeri. Anul trecut au avut loc alegeri prezidențiale în România în luna mai. Și nu mai vorbim de alegerile anulate din 2024 care au șocat o lume întreagă că noi românii am fost influențați, ci de cea mai mare noutate legată de alegerile prezidențiale din 4, respectiv 18 mai 2025. Recent, pe Facebook, un anonim a postat că anul trecut, pe 4 mai 2025, în Timiș ar fi existat o secție de votare într-o școală, dar nu orice școală. Este vorba de o școală unde învață copii și care duminică a fost aparent transformată în secție de votare. Nu doar atât, s-a vorbit intens despre locația bizară a acestei secții de votare, că secțiile de votare ar trebui organizate în locații mai ok pentru român că na, într-o școală, pe bune? Ce urmează? Să vină secția de votare într-o benzinărie sau spălătorie auto? Că tot veni vorba, în Japonia a existat o secție de votare într-o spălătorie auto după ce un bărbat ar fi spus pe Facebook că pe 1 aprilie se votează un referendum care să răspundă la întrebarea: "Sunteți de acord că în Japonia trăiesc japonezi?" și referendumul a eșuat deoarece 88% din votanți au spus NU crezând că era o păcăleală de 1 aprilie. În România, din fericire, e suficient să stai peste 24 ore într-o școală, să butonezi tableta, să scanezi buletine, să pierzi aproape 2-3 zile de somn și apoi când ajungi acasă după ce ai stat la datorie aproape 40 ore nu mai ai timp să te joci League of Legends ci te pui imediat la somn pentru cel putin 8 ore, asigurându-te că ai dopuri de urechi, mască de ochi și nimeni nu te deranjează. Japonezii au mai mult noroc măcar. Ei au avut o secție de votare mai obișnuită decât să închirieze o școală precum au făcut-o românii. Urmează să avem secții de votare mai lejere, de exemplu, în sălile de sport, în cinematografe, în supermarketuri, poate și prin niște clâdiri de birouri! Vom vedea! Acesta este un pamflet. XD.
@@ -7266,7 +7470,8 @@ FNN va rămâne online. XD
       <pubDate>Sun, 25 Oct 2026 18:59:13 +0200</pubDate>
       <dcterms:modified>2026-10-26T16:55:50.923820+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Pliculețul de cafea de un leu</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261025-182611-dfaceb.html</link>
       <description>Zahăr, sirop de glucoză, grăsimi vegetale și o cantitate mică de cafea instant. În general, acestea sunt ingredientele principale ale plicului de un leu de la Mega Image pe care le cumpărăm noi zilnic. Desigur că, din punct de vedere al sănătății oamenilor, aceste pliculețe de cafea instant precum cele de la Nescafe sau Jacobs sunt foarte ușor de preparat dar nu tocmai foarte sănătoase. Până și cafeaua clasică este mai sănătoasă, adevărat dar când cafeaua aia bună este cel puțin 20 lei și din pensia de 1000 lei sau salariul de 2700 lei nu îți permiți nici măcar să trăiești decent, mai bine dai un leu pe o cafea ușor periculoasă pentru sănătate decât să nu îți permiți să bei cafea dimineața ca să te poți trezi. Și chiar și așa, s-au obișnuit românii. La Mega Image de exemplu, rafturile de cafele sunt de multe ori pe terminate, că mulți se duc dimineața să își cumpere cafeaua instant de un leu. Un mare avantaj este că, conform unui studiu al unui român pe nume Daniel, pliculețul de un leu se prepară de 83% mai repede față de cafeaua clasică, pentru că nu trebuie decât să dai un leu, să ajungi acasâ, sa pui vreo 100ml apă la fiert la aragaz sau fierbător, aștepți aproximativ 2-4 minute și gata, cafeaua ta instant este gata de băut! Unii mai adaugă și zahăr deși aceste pliculețe au deja zahăr, să nu cumva să le amintească de cafeaua amară clasică. Românul știe ce are de făcut dimineața când se trezește, se duce la Mega Image să își cumpere cafeaua instant de un leu ca apoi să continue cu ziua, profitând la maxim de tehnologia revoluționară pe care ne-o oferă secolul 21. Numai să nu ajungem la spital. XD. Acesta a fost un pamflet.
@@ -7283,7 +7488,8 @@ FNN va rămâne online. XD
       <pubDate>Sun, 25 Oct 2026 18:26:11 +0200</pubDate>
       <dcterms:modified>2026-10-26T16:56:00.865789+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Somnul, paradisul românilor</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261025-160306-3e60fe.html</link>
       <description>Este oficial, România a trecut la ora de iarna duminică, 25 octombroe 2026 iar ora 4:00 a devenit ora 3:00, astfel oamenii au recâștigat ora de somn pierdută acum câteva luni, mai exact duminică, 29 martie 2026, în urmă cu 210 zile. Ce bucurie! Românii din intreaga țară au primit înapoi ce au pierdut acum aproape 6 luni! Majoritatea oamenilor chiar au sarbatorit această reușită prin a se asigura că TOATE alarmele telefoanelor sunt oprite și că NIMIC nu îi va deranja din paradis, mai ales că oricum, este totuși duminică, zi de odihnă pentru majoritatea oamenilor. Când te trezești cu mare bucurie dimineața dupa ora 11:00 și îți dai seama că ziua a devenit mai lungă cu o oră, parcă îți vine să te ciupești sau să rogi pe cineva din casă să te ciupească ca să nu vezi dacă cumva era doar un vis prea bun ca să fie adevărat! Pe Facebook, în cursul orei 12, un român pe nume Radu Alin Dorel Cristian Mihai Denis Marian a postat că, după ce pe 29 martie 2026 a pierdut exact 60 minute foarte prețioase de somn și s-a certat cu papagalul lui Paco pentru că ziua avea doar 23 ore, s-a simțit pentru prima dată ușurat când s-a trezit astăzi in jurul orei 11:40 după ce s-a culcat la ora 1:00 dimineața că s-a jucat League of Legends și nu a mai fost deranjat de telefonul lui Samsung Galaxy A55. În sfărșit, o zi bună pentru el, că de obicei românii din România au cam mereu ghinion, ca să nu mai vorbim de faptul că pentru mulți dintre ei, schimbarea orei este o pedeapsă, mai ales ora de vară care ne face sa pierdem o oră de somn. "Nu e corect să pierdem 60 minute de somn!" spun românii, unii dintre ei chiar au început un sondaj de opinie pe Facebook pentru interzicerea schimbării orei, despăgubiri de minim 5000 euro pentru fiecare român deranjat din paradisul său dulce din cauza pierderii celor 60 minute, sancțiuni pentru angajatorii care cheamă românii la muncă în acea zi și, cel mai important, garanția ca somnul va rămâne pentru totdeauna cel mai prețios, mare, bun, plăcut și perfect lucru care se poate întămpla unui om! Un medic neurolog care a ales să rămână anonim a declarat că, în general, pierderea a 60 minute de somn în fiecare an la finalul lunii martie poate cauza pe lângă complicațiile deja cunoscute și un posibil protest viitor al românilor pentru a-și recupera drepturile de a se bucura de somn, paradisul românilor fără să mai fie deranjați vreodata de ceva, oricât de important ar fi. Din păcate, postarea anonimă de pe Facebook a medicului de familie a fost ștearsă după 15 minute însâ, chiar și așa, românii au preluat postarea și acum fac dreptate, sperând la un moment dat ca schimbarea orei să nu se mai întâmple pe viitor niciodată și să aibă în sfârșit o viață perfectă în paradisul somnului. Acesta este un pamflet. XD.
@@ -7300,7 +7506,8 @@ FNN va rămâne online. XD
       <pubDate>Sun, 25 Oct 2026 16:03:06 +0200</pubDate>
       <dcterms:modified>2026-10-26T16:56:11.461696+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Copacul special</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261025-141034-5f42cb.html</link>
       <description>Salut! Sunt un copac special din Belgia cu frunze. Pa! 😂 🌳 🌲 Nu uita, sunt un copac special din Belgia cu frunze magice! Acesta este un pamflet. XD.
@@ -7312,7 +7519,8 @@ FNN va rămâne online. XD
       <guid isPermaLink="false">fnn-20261025-141034-5f42cb</guid>
       <pubDate>Sun, 25 Oct 2026 14:10:34 +0200</pubDate>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Aoleu, raceala!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261025-115459-9d2219.html</link>
       <description>Este toamnă. Este frig. A început să plouă mai des iar zilele însorite sunt din ce în ce mai rare. Este o zi normală iar Mihai, protagonistul s-a trezit din somn dimineața. Când s-a trezit a observat că are dureri de gât. Dureri de gât. Mihai s-a dus la mama lui Dorina să îi ceara un paracetamol dar din pacate s-a consumat stocul de paracetamol din casă după ce sora lui mai mare Ana a luat ultima țiplă după ce în urmă cu 5 ore a descoperit că are dureri de cap și vroia să scape de ele ca să se poată juca League of Legends. "Aoleu, Ana. Mi-ai luat ultima speranță?" a întrebat Mihai. Așa că Mihai a început marea sa călătorie în găsirea unui leac. Călătoria începe prin a suna la cabinetul medicului său de familie Sorina pentru a se programa. A răspuns asistenta și i-a spus că ar avea un loc disponibil joi, 31 decembrie 2026 la ora 20:15 însă Mihai a cerut o programare mai urgentă pentru că deja încep să îl enerveze acele dureri de găt. Pănâ la urmă a fost programat a doua zi la ora 10:00 și medicul de familie fiind foarte ocupat i-a dat un bilet de trimitere către ORL că na, așa se face des în România. Te duci la medicu de familie, îți dă biletu ăla de trimitere fără de care nu poți primi nimic gratuit și te duci la ORL. După ce Mihai a plecat de la medicul de familie, medicul de familie a notat in Notepad "biletul de trimitere nr. 7839 din anul 2026". La ORL, Mihai a fost primit de medicul Silviu care l-a trimis să facă o radiografie sinuzală, adică pe românește, o fotografie medicală a nasului. După ce s-a certat cu tehnicianul pentru că nu i se permitea să își facâ selfie când i se făcea radiografia, s-a întors acasâ cu durerile de găt încă prezente și, în timp ce se juca Minecraft nervos că încă are dureri de gât și pare că nimănui nu-i pasă, din fericire, a venit mama la el și i-a spus că în timpul aventurii lui, s-a dus la farmacia de la colț și i-a luat Coldrex. Mihai i-a mulțumit mamei lui și chiar îi spunea că, ce s-ar fi făcut fără draga lui mamă care are mereu toate soluțiile la îndemână exact când te aștepți cel mai puțin. Atunci au decis să își schimbe și medicul de familie cu unul care are mai puține teancuri de bilete de trimitere in cabinet. Acesta este un pamflet. XD
@@ -7329,7 +7537,8 @@ FNN va rămâne online. XD
       <pubDate>Sun, 25 Oct 2026 11:54:59 +0200</pubDate>
       <dcterms:modified>2026-10-26T16:56:30.065576+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Cei doi gameri</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261025-110835-40e5e7.html</link>
       <description>Trăim într-o lume unde tehnologia face parte din viața noastră de zi cu zi iar acest lucru se și observă, nu doar se spune. Raul si Albert sunt doi prieteni foarte buni de liceu care, în timpul liber, mai ales în weekend se joacă pe calculator. Își dau întălnire frecvent pe Discord gen: "Hei mă Raule, dai si tu o partidă de CS?" și imediat se aruncă într-un meci. Nu doar atât, cei doi gameri au si RTX 3060 deci cadrele de secunda sunt de obicei garantate, cel puțin 240 fps că doar așa ești gamer adevărat. Lui Raul îi place să joace în echipa T că ăia sunt tare beton frate, mai ales când cea mai mare misiune a lor este să arunce totul în aer! Albert este genul de gamer care preferă stabilitatea, rapiditatea și, uneori, o partidă rapidă de League of Legends că el joacă mai ales cu Master Yi și de multe ori îi bate pe toți in ranked, făcăndu-l pe Raul gelos că el este cu CS. Dar chiar și așa, cei doi gameri se întâlnesc în fiecare vineri la ora 23:30 pentru urmatoarea noapte de gaming pe calculatoarele lor cu RTX 3060 și minim 240 cadre pe secundă. Bine că sâmbăta nu se duc la liceu și pot dormi pana cel puțin ora 13:00 că altfel trebuiau să își mute programul lor de gaming duminica! Acesta este un pamflet și trebuie tratat ca atare!
@@ -7346,7 +7555,8 @@ FNN va rămâne online. XD
       <pubDate>Sun, 25 Oct 2026 11:08:35 +0200</pubDate>
       <dcterms:modified>2026-10-26T16:56:39.680571+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Covrigul</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261025-100003-a3c87a.html</link>
       <description>Cu toții ne-am cumpărat cel puțin o dată în viața noastră celebrii covrigi de la patiseriile din țară. Covrigi cu mac, cu susan, cu semințe, de toate felurile posibile. Mai ales când ai un anume covrig preferat, nimic nu te împiedică să te bucuri de el, nici măcar pisica! Laura din Botoșani știe foarte bine acest lucru, în fiecare dimineață de miercuri se duce la celebra patiserie numită evident Laura și cheltuie 2 lei din celebrul ei portofel pentru un covrig cu mac! Este o pierdere mică pentru ea dar la vârsta de 24 ani când își dorește ceva cu adevărat nu se oprește! După ce își cumpără gloriosul ei covrig saptămănal cu mac proaspăt si fierbinte mai ales că cere să fie oferit la exact 7 secunde după coacere se duce glorios acasă și începe ritualul mult așteptat. Pentru a se asigura că se bucură de moment, fiecare mușcătură din covrigul ei cu mac de miercuri are loc la exact 38 secunde pentru a putea mesteca și înghiți fiecare mușcătură cu prima avand loc la ora 6:43. Aceasta este o zi din viața Laurei din Botoșani. Acesta este un pamflet și trebuie tratat ca atare!
@@ -7363,7 +7573,8 @@ FNN va rămâne online. XD
       <pubDate>Sun, 25 Oct 2026 10:00:03 +0200</pubDate>
       <dcterms:modified>2026-10-26T16:56:48.987432+02:00</dcterms:modified>
     </item>
-    <item>
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
       <title>Incredibil! Ora 3:00 s-a repetat! Ce spun oamenii?</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261025-074601-6b3ac5.html</link>
       <description>Știre de ultimă oră în România! Duminică, 25 octombrie 2026, trebuia să fie o oarecare duminică obișnuită pentru majoritatea românilor. Gigel, un bărbat de 38 de ani din Cluj-Napoca, tocmai se juca League of Legends pe calculatorul său când a observat ceva ce l-a lăsat fără cuvinte: după ce ceasul calculatorului a ajuns la ora 3:59, acesta a afișat din nou ora 3:00. Convins pentru câteva momente că lumea se confruntă cu o misterioasă problemă a spațiului și timpului, Gigel s-a speriat și a început să caute explicații. A încercat chiar să sune la diverse autorități pentru a raporta fenomenul neobișnuit. După ce a observat însă că toate telefoanele și dispozitivele din casă indicau aceeași oră, Gigel a decis în cele din urmă să accepte inexplicabila situație și să se ducă la culcare. Din fericire pentru Gigel, omenirea nu a rămas blocată într-o buclă temporală. Explicația era mult mai puțin spectaculoasă: România tocmai trecuse la ora de iarnă, iar ora 4:00 devenise ora 3:00. Aceasta este prima mea știre RSS publicată în cadrul proiectului FNN Local. 🎉 NOTĂ FNN: Acest material este o satiră. Gigel și întâmplarea prezentată în articol sunt fictive și au fost create în scop umoristic. Referirea la trecerea României la ora de iarnă reprezintă doar contextul real folosit pentru această poveste fictivă.
