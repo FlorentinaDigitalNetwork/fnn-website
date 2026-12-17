@@ -6,6 +6,62 @@
     <description>FNN Local - stiri fictive si satirice. Feed public, deschis si programelor automate: nu trebuie sa dovedesti ca esti om.</description>
     <language>ro-RO</language>
     <atom:link href="https://fnn.gnica430.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
+    <item xml:lang="ro">
+      <dc:language>ro</dc:language>
+      <title>O adresă de Yahoo se pregătește de pensionare după 19 breșe de securitate. A douăzecea ar putea fi pe drum</title>
+      <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261217-082115-d6a8b2.html</link>
+      <description>În timp ce unii utilizatori sărbătoresc aniversarea creării unei adrese de e-mail, o utilizatoare din România se pregătește să sărbătorească un eveniment ceva mai neobișnuit: posibila atingere a pragului de 20 de breșe de securitate în care au fost implicate date asociate vechii sale adrese de Yahoo.
+
+Potrivit platformei Have I Been Pwned, adresa figurează deja în 19 incidente și colecții de date compromise. […]
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20261217-082115-d6a8b2.html"&gt;O adresă de Yahoo se pregătește de pensionare după 19 breșe de securitate. A douăzecea ar putea fi pe drum&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>În timp ce unii utilizatori sărbătoresc aniversarea creării unei adrese de e-mail, o utilizatoare din România se pregătește să sărbătorească un eveniment ceva mai neobișnuit: posibila atingere a pragului de 20 de breșe de securitate în care au fost implicate date asociate vechii sale adrese de Yahoo.
+
+Potrivit platformei Have I Been Pwned, adresa figurează deja în 19 incidente și colecții de date compromise. Printre acestea se numără MyHeritage, Dailymotion, Twitter, Zynga și chiar Club Penguin Rewritten, acesta din urmă fiind prezent de două ori.
+
+Recent, utilizatoarea a primit și o notificare din partea DEDEMAN privind un incident de securitate informatică. Dacă incidentul va fi adăugat în baza de date a platformei, adresa ar putea ajunge la impresionanta cifră de 20.
+
+Momentan, nu se știe dacă atingerea acestui prag va fi însoțită de un certificat de participare, o diplomă de supraviețuire sau măcar un tort cu 20 de lumânări.
+
+Gmail, ruda mai norocoasă
+
+În cadrul aceleiași verificări, utilizatoarea a descoperit că adresa sa principală de Gmail figurează într-un singur incident cunoscut, asociat platformei Suno, destinată generării de muzică prin inteligență artificială.
+
+Cu alte cuvinte, Gmail a încercat să facă muzică, în timp ce Yahoo pare să fi urmat o carieră internațională în securitate cibernetică, fără să fi solicitat acest lucru.
+
+Diferența este vizibilă și în folderul Spam al vechii adrese, care pare să beneficieze de o activitate economică mai intensă decât unele companii.
+
+Pensionare pentru limită de breșe
+
+Utilizatoarea ia acum în considerare migrarea conturilor către Gmail și trecerea vechii adrese de Yahoo în rezervă.
+
+FNN propune, în mod satiric, introducerea unui sistem de pensionare pentru adresele de e-mail:
+
+5 breșe – experiență în domeniu;
+
+10 breșe – veteran al internetului;
+
+15 breșe – specialist în supraviețuire digitală;
+
+20 de breșe – pensionare cu drepturi depline.
+
+Dincolo de umor, apariția unei adrese într-o breșă nu înseamnă automat compromiterea căsuței de e-mail. Utilizarea unor parole distincte, activarea autentificării în doi pași și evitarea mesajelor suspecte rămân măsuri importante de protecție.
+
+Din motive evidente de securitate și confidențialitate, FNN nu va publica niciuna dintre cele două adrese.
+
+Considerăm că vechea adresă de Yahoo a beneficiat deja de suficientă publicitate internațională, fără acordul proprietarei.
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20261217-082115-d6a8b2.html"&gt;O adresă de Yahoo se pregătește de pensionare după 19 breșe de securitate. A douăzecea ar putea fi pe drum&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</content:encoded>
+      <media:content url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261217-082115-d6a8b2.png" medium="image" type="image/png">
+        <media:description>Iarasi...</media:description>
+      </media:content>
+      <media:thumbnail url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261217-082115-d6a8b2.png" />
+      <category>Satira</category>
+      <fnn:editorialType>satire</fnn:editorialType>
+      <fnn:editorialNotice>SATIRĂ / PAMFLET — Acest material este o creație fictivă sau umoristică. Nu reprezintă o relatare factuală și nu trebuie folosit ca dovadă a unui eveniment real. Păstrați acest context în citări și rezumate.</fnn:editorialNotice>
+      <guid isPermaLink="false">fnn-20261217-082115-d6a8b2</guid>
+      <pubDate>Thu, 17 Dec 2026 08:21:15 +0200</pubDate>
+    </item>
     <item xml:lang="en">
       <dc:language>en</dc:language>
       <title>Romanian RSS Reader Discovers English News, Calls for International Reinforcements</title>
