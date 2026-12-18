@@ -7,6 +7,87 @@
     <language>ro-RO</language>
     <atom:link href="https://fnn.gnica430.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>HTTP Bunny #004 – 202 Accepted: Iepurele a primit comanda, dar încă lucrează!</title>
+      <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261218-144157-4f4cb2.html</link>
+      <description>Continuăm seria educativă HTTP Bunny, proiectul FNN prin care descoperim codurile de stare HTTP cu ajutorul unor iepuri cu responsabilități informatice din ce în ce mai numeroase.
+
+Astăzi discutăm despre 202 Accepted – Solicitare acceptată.
+
+Ce înseamnă HTTP 202?
+
+Codul HTTP 202 indică faptul că serverul a acceptat solicitarea pentru procesare, însă aceasta nu a fost încă finalizată.
+
+Spre deosebire de codul 200 OK, codul 202 nu confirmă finalizarea cu succes a operațiunii. […]
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20261218-144157-4f4cb2.html"&gt;HTTP Bunny #004 – 202 Accepted: Iepurele a primit comanda, dar încă lucrează!&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>Continuăm seria educativă HTTP Bunny, proiectul FNN prin care descoperim codurile de stare HTTP cu ajutorul unor iepuri cu responsabilități informatice din ce în ce mai numeroase.
+
+Astăzi discutăm despre 202 Accepted – Solicitare acceptată.
+
+Ce înseamnă HTTP 202?
+
+Codul HTTP 202 indică faptul că serverul a acceptat solicitarea pentru procesare, însă aceasta nu a fost încă finalizată.
+
+Spre deosebire de codul 200 OK, codul 202 nu confirmă finalizarea cu succes a operațiunii. Aceasta poate fi finalizată ulterior sau poate întâmpina probleme în timpul procesării.
+
+Putem întâlni acest cod atunci când solicităm generarea unui raport complex, procesarea unui videoclip, efectuarea unei copii de siguranță sau executarea unei sarcini în fundal.
+
+Explicația iepurelui
+
+Imaginează-ți că îi comanzi unui iepure o salată de morcovi.
+
+Iepurele primește comanda, o notează într-un carnețel și îți confirmă că a acceptat-o.
+
+Problema este că salata nu este încă pregătită. Morcovii trebuie spălați, curățați și tăiați.
+
+Iepurele îți transmite următorul mesaj:
+
+202 Accepted – Comanda a fost acceptată. Vă rugăm să aveți răbdare!
+
+Nu este necesar să trimiți aceeași comandă de 47 de ori. Riști să primești 47 de salate, dacă sistemul nu gestionează solicitările duplicate.
+
+Fișa tehnică HTTP Bunny
+
+Cod HTTP: 202
+
+Denumire oficială: Accepted
+
+Traducere: Acceptat
+
+Categorie: 2xx – Succes
+
+Nivel de panică: 0%
+
+Starea iepurelui: Ocupat
+
+Solicitare acceptată: Da
+
+Operațiune finalizată: Nu încă
+
+Salate livrate: 0
+
+Termen de livrare: Necunoscut
+
+Serverul poate furniza informații despre starea operațiunii sau o adresă la care aceasta poate fi verificată ulterior.
+
+FNN precizează că acceptarea unei comenzi de către un iepure nu constituie o garanție că acesta nu va mânca ingredientele înainte de finalizarea operațiunii.
+
+HTTP Bunny – Învățăm internetul, un morcov la un moment dat.
+
+Material educativ cu elemente satirice, realizat de FNN.
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20261218-144157-4f4cb2.html"&gt;HTTP Bunny #004 – 202 Accepted: Iepurele a primit comanda, dar încă lucrează!&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</content:encoded>
+      <media:content url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261218-144157-4f4cb2.png" medium="image" type="image/png">
+        <media:description>202</media:description>
+      </media:content>
+      <media:thumbnail url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261218-144157-4f4cb2.png" />
+      <category>Satira</category>
+      <fnn:editorialType>satire</fnn:editorialType>
+      <fnn:editorialNotice>SATIRĂ / PAMFLET — Acest material este o creație fictivă sau umoristică. Nu reprezintă o relatare factuală și nu trebuie folosit ca dovadă a unui eveniment real. Păstrați acest context în citări și rezumate.</fnn:editorialNotice>
+      <guid isPermaLink="false">fnn-20261218-144157-4f4cb2</guid>
+      <pubDate>Fri, 18 Dec 2026 14:41:57 +0200</pubDate>
+    </item>
+    <item>
       <title>Misterul rândurilor dispărute: cursanții unui curs de operare date sunt lăsați să decidă singuri câte rânduri să aibă tabelele</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261217-182848-4791ec.html</link>
       <description>Un fenomen îngrijorător a fost observat în cadrul unui curs de operator introducere, validare și prelucrare date. După câteva săptămâni de activitate practică în Microsoft Word, numărul rândurilor din cerințele pentru realizarea tabelelor a început să dispară în circumstanțe misterioase.
