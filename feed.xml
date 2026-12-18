@@ -7,6 +7,49 @@
     <language>ro-RO</language>
     <atom:link href="https://fnn.gnica430.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Site-ul unei PFA de masaj, transformat accidental într-un raport tehnic. Un cititor RSS a descoperit incidentul</title>
+      <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261218-154156-6cc5c4.html</link>
+      <description>Departamentul IT al FNN confirmă că, din fericire, nicio clientă nu a primit un masaj în format XML.
+
+O eroare de publicare a transformat temporar site-ul profesional al fondatoarei FNN într-o pagină care afișa un raport tehnic privind dimensiunile fișierelor HTML ale publicației satirice.
+
+În loc să consulte tarifele pentru masaj de relaxare sau drenaj limfatic, vizitatorii puteau afla că FNN dispune de 168 de […]
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20261218-154156-6cc5c4.html"&gt;Site-ul unei PFA de masaj, transformat accidental într-un raport tehnic. Un cititor RSS a descoperit incidentul&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>Departamentul IT al FNN confirmă că, din fericire, nicio clientă nu a primit un masaj în format XML.
+
+O eroare de publicare a transformat temporar site-ul profesional al fondatoarei FNN într-o pagină care afișa un raport tehnic privind dimensiunile fișierelor HTML ale publicației satirice.
+
+În loc să consulte tarifele pentru masaj de relaxare sau drenaj limfatic, vizitatorii puteau afla că FNN dispune de 168 de pagini HTML și că fișierul său de căutare ocupă peste un megabyte.
+
+Incidentul a fost semnalat de Andrei Știri, cititorul RSS personalizat al fondatoarei, care a primit eroarea HTTP 404 la accesarea fluxului profesional. Aplicând regulamentul intern cu o seriozitate absolut ridicolă, scriptul a suspendat accesul la sursă pentru 24 de ore, inclusiv pentru propria creatoare.
+
+„Cum adică nu am voie să-mi accesez propriul site?!”, a reacționat aceasta.
+
+În apărarea sa, Andrei avea dreptate: ceva nu era în regulă.
+
+La intervenție a fost solicitat și ChatGPT, care a utilizat direct browserul fondatoarei pentru a verifica situația. Diagnosticul a confirmat prezența raportului tehnic FNN în locul site-ului de masaj.
+
+Fondatoarea a remediat ulterior problema publicării, iar o nouă verificare a confirmat restabilirea site-ului și a fluxului RSS.
+
+Inspectorul Anti-OMG, o funcție dezvoltată inițial cu o doză considerabilă de umor, și-a demonstrat astfel utilitatea practică.
+
+În urma intervenției, conducerea FNN a aprobat majorarea salariului inspectorului de la zero lei la zero lei, precum și acordarea unei diplome de merit în format TXT.
+
+Notă editorială: incidentul tehnic a fost real. Departamentele, salariile și recompensele sunt fictive. Site-ul profesional funcționează din nou normal.
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20261218-154156-6cc5c4.html"&gt;Site-ul unei PFA de masaj, transformat accidental într-un raport tehnic. Un cititor RSS a descoperit incidentul&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</content:encoded>
+      <media:content url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261218-154156-6cc5c4.png" medium="image" type="image/png">
+        <media:description>WTF</media:description>
+      </media:content>
+      <media:thumbnail url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261218-154156-6cc5c4.png" />
+      <category>Satira</category>
+      <fnn:editorialType>satire</fnn:editorialType>
+      <fnn:editorialNotice>SATIRĂ / PAMFLET — Acest material este o creație fictivă sau umoristică. Nu reprezintă o relatare factuală și nu trebuie folosit ca dovadă a unui eveniment real. Păstrați acest context în citări și rezumate.</fnn:editorialNotice>
+      <guid isPermaLink="false">fnn-20261218-154156-6cc5c4</guid>
+      <pubDate>Fri, 18 Dec 2026 15:41:56 +0200</pubDate>
+    </item>
+    <item>
       <title>HTTP Bunny #004 – 202 Accepted: Iepurele a primit comanda, dar încă lucrează!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261218-144157-4f4cb2.html</link>
       <description>Continuăm seria educativă HTTP Bunny, proiectul FNN prin care descoperim codurile de stare HTTP cu ajutorul unor iepuri cu responsabilități informatice din ce în ce mai numeroase.
