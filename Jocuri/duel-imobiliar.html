@@ -1,0 +1,1469 @@
+<!doctype html>
+<html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Duel imobiliar — Florentina vs. ChatGPT</title><style>:root{color-scheme:light;--bg:#f4f6f7;--card:#fff;--ink:#172a2a;--muted:#607270;--line:#d7e1df;--accent:#176c59;--accentDark:#115344;font-family:Inter,Segoe UI,system-ui,sans-serif;font-size:16px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink)}[hidden]{display:none!important}header.top{background:#173e36;color:#fff;padding:19px max(24px,calc((100vw - 1300px)/2));display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header h1{font-size:23px;margin:0;font-weight:720;letter-spacing:-.4px}header p{font-size:13px;color:#c9e2d9;margin:5px 0 0}.header-actions{display:flex;gap:8px;flex-wrap:wrap}header button{background:#214d43;border-color:#5a8277;color:white}header button:hover{background:#32685a}main{max-width:1340px;margin:22px auto;padding:0 20px 30px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 3px 14px #21372e09;padding:18px}.card h2{margin:0 0 12px;font-size:17px}.ctrl-text{white-space:pre-wrap;line-height:1.55}.bold{font-weight:700}.large{font-size:1.25rem;font-weight:700}.ctrl-group{font-weight:800;color:#33594b}.ctrl-button,button{font:inherit;font-weight:650;cursor:pointer;background:#fff;color:var(--ink);border:1px solid #cbd9d5;border-radius:9px;padding:11px 15px;line-height:1.35;text-align:center;transition:background .1s,border .1s}button:hover:not(:disabled){background:#e8f4ee;border-color:#438d7b}button:disabled{opacity:.42;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #e8aa38;outline-offset:2px}.primary,button.primary{background:var(--accent);border-color:var(--accent);color:white}.primary:hover:not(:disabled){background:var(--accentDark);color:white}textarea,input,select{font:inherit;border:1px solid #b9ccc6;border-radius:8px;background:#fff;color:var(--ink);padding:11px;width:100%}textarea{resize:vertical;line-height:1.5;font-size:14px;background:#f8faf9}select{max-width:100%}.muted{color:var(--muted);font-size:13px}.error{background:#ffe5e5;color:#761d1d;padding:12px;margin:8px 0;border-radius:8px}.overlay{position:fixed;inset:0;background:#0b211ab0;display:grid;place-items:center;z-index:100;padding:20px;overflow:auto}.dialog{width:min(640px,100%);background:#fff;border-radius:16px;box-shadow:0 12px 70px #0005;padding:24px;max-height:92vh;overflow:auto}.dialog h2{font-size:21px;margin:0 0 14px}.dialog-copy{white-space:pre-wrap;line-height:1.55;margin-bottom:16px}.dialog-buttons{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;margin-top:18px}.dialog-buttons button{min-width:94px}.chooser{padding:8px}.chooser option{padding:9px}.bank-dialog{width:min(1150px,100%);padding:20px}.bank-overlay{z-index:80}.bank-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}.bank-dialog .gui{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.bank-dialog .ctrl-text,.bank-dialog .ctrl-table{grid-column:1/-1}.bank-dialog .ctrl-table{overflow:auto;max-height:270px;border:1px solid var(--line);border-radius:8px}table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:left;padding:9px;border-bottom:1px solid var(--line)}th{background:#e6efeb;position:sticky;top:0}tr.selected{background:#d6f1e4}tr:focus{outline:2px solid #176c59}.bank-dialog .ctrl-ddl{grid-column:span 2}.statusline{margin:8px 0;white-space:pre-wrap;color:var(--muted)}.sim-layout{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:16px;align-items:start}.sim-main{display:grid;gap:15px}.sim-side{display:grid;gap:14px;position:sticky;top:16px}.metrics{display:grid;gap:10px}.metrics .ctrl-text{padding:12px;background:#f2f7f5;border:1px solid var(--line);border-radius:10px;font-size:14px}.sim-log textarea{height:320px;min-height:180px}.prompt{font-size:19px;font-weight:700;margin-bottom:12px}.options{display:grid;gap:9px}.options button{text-align:left;padding:12px 16px;min-height:48px}.options button:hover{background:#e5f2eb}.sim-side button{width:100%;margin:5px 0}.sim-side .ctrl-text{margin-top:5px}.duo-layout{display:grid;grid-template-columns:310px minmax(0,1fr);gap:16px;align-items:start}.duo-side{display:grid;gap:14px}.duo-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px}.duo-actions button:first-child{grid-column:1/-1}.duo-status{display:grid;gap:10px;margin-bottom:17px}.duo-status .ctrl-text{line-height:1.5}.duo-status .ctrl-text:nth-child(2){font-weight:750;color:#155f50}.duo-main{display:grid;gap:15px}.board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;max-height:590px;overflow:auto;padding-right:4px}.tile{border:1px solid var(--line);border-radius:9px;min-height:98px;padding:9px 10px 10px;background:#f9fbfa;border-top:5px solid var(--color,#c6d1cf);display:flex;flex-direction:column;justify-content:space-between;gap:5px}.tile.active{box-shadow:inset 0 0 0 2px #249a77;background:#ecf9f0}.tile-name{font-weight:700;font-size:13px;line-height:1.25}.tile-meta{font-size:12px;color:#51645e}.tile-n{font-size:11px;color:#6b8176}.token-row{display:flex;gap:4px;flex-wrap:wrap}.token{font-size:11px;font-weight:700;background:#e6e8f5;border:1px solid #bcc4e6;padding:3px 5px;border-radius:5px}.token.player1{background:#fce7d3;border-color:#e9b982}.duo-log textarea{height:290px}.legend{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 12px}.small{font-size:13px}.header-tag{font-size:12px;font-weight:600;letter-spacing:.1em;color:#bae0d5}.row-flex{display:flex;align-items:center;justify-content:space-between;gap:10px}.report-tools{display:grid;gap:8px}.actions-note{font-size:13px;color:#607270;line-height:1.4;margin-top:12px}
+@media(max-width:850px){.duo-layout,.sim-layout{grid-template-columns:1fr}.sim-side{position:static;grid-template-columns:1fr 1fr}.board{grid-template-columns:repeat(3,minmax(0,1fr));max-height:none}.duo-actions{grid-template-columns:repeat(3,1fr)}.duo-actions button:first-child{grid-column:1/-1}}@media(max-width:480px){main{padding:0 11px}header.top{padding:16px}.sim-side,.bank-dialog .gui{grid-template-columns:1fr}.bank-dialog .ctrl-ddl{grid-column:1}.duo-actions{grid-template-columns:1fr 1fr}.board{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head>
+<body><header class="top"><div><h1>Duel imobiliar — Florentina vs. ChatGPT</h1><p>Joc local pentru doi · ediția personalizată din scriptul tău</p></div><div class="header-actions"><a href="index.html" style="color:inherit;font-weight:650;padding:10px 12px;border:1px solid #5a8277;border-radius:9px;text-decoration:none">← FNN Games</a><button id="speech" onclick="toggleAudio()">Narator: oprit</button><button onclick="dialog('Partidă nouă','Progresul curent va fi pierdut.',[['Da','Yes'],['Nu','No']]).then(v=>{if(v==='Yes')location.reload()})">Reîncepe</button></div></header>
+<noscript><p style="padding:20px">Acest joc are nevoie de JavaScript. <a href="index.html">Înapoi la FNN Games</a>.</p></noscript><main><div id="status" class="statusline" aria-live="polite"></div><div id="errors" aria-live="assertive"></div><div id="app"><div class="card">Se pregătește jocul...</div></div></main>
+<script>/* Browser runtime for the user's AHK2 scripts. Local-only; no external network requests. */
+const $=s=>document.querySelector(s), el=(tag,cls,txt)=>{const x=document.createElement(tag);if(cls)x.className=cls;if(txt!==undefined)x.textContent=txt;return x};
+const raw=Symbol('raw'), kind=Symbol('kind');
+function arr(...a){return new Proxy(a,{get(t,p){if(p===raw)return t;if(p===kind)return 'array';if(p==='length')return t.length;if(p==='clone')return()=>arr(...t);if(p==='removeat')return(i,n=1)=>t.splice(i-1,n)[0];if(p==='insertat')return(i,...x)=>t.splice(i-1,0,...x);if(p==='has')return i=>i>=1&&i<=t.length;if(p==='get')return(i,d='')=>t[i-1]??d;if(typeof p==='string'&&/^-?\d+$/.test(p))return t[+p>0?+p-1:t.length+ +p];const v=t[p];return typeof v==='function'?v.bind(t):v},set(t,p,v){if(typeof p==='string'&&/^-?\d+$/.test(p)){t[+p>0?+p-1:t.length+ +p]=v;return true}t[p]=v;return true}})}
+function obj(o){Object.defineProperty(o,kind,{value:'object'});Object.defineProperty(o,'hasprop',{value:k=>Object.hasOwn(o,String(k).toLowerCase()),enumerable:false});return o}
+function v_map(...x){const m=new Map();for(let i=0;i<x.length;i+=2)m.set(x[i],x[i+1]);return new Proxy({}, {get(t,p){if(p===raw)return m;if(p===kind)return 'map';if(p==='has')return k=>m.has(k);if(p==='get')return(k,d='')=>m.has(k)?m.get(k):d;if(p==='delete')return k=>m.delete(k);if(p==='clear')return()=>m.clear();if(p==='count')return m.size;if(p==='clone')return()=>v_map(...[...m].flat());if(p==='hasprop')return k=>m.has(k);if(p===Symbol.iterator)return m[Symbol.iterator].bind(m);if(p==='toString')return()=> '[Map]';if(m.has(p))return m.get(p);if(typeof p==='string'&&/^\d+$/.test(p)&&m.has(+p))return m.get(+p);return ''},set(t,p,v){if(typeof p==='string'&&/^\d+$/.test(p))m.set(+p,v);else m.set(p,v);return true}})}
+function entries(o,n){if(!o)return[];if(o[kind]==='array')return o[raw].map((v,i)=>n===1?[v]:[i+1,v]);if(o[kind]==='map')return [...o[raw]].map(([k,v])=>n===1?[k]:[k,v]);return Object.entries(o).map(([k,v])=>n===1?[k]:[k,v])}
+function str(x){return x===undefined||x===null?'':typeof x==='boolean'?x?'1':'0':String(x)}
+function cat(a,b){return str(a)+str(b)}
+function eq(a,b,strict=false){if(a===b)return true;if(typeof a==='object'||typeof b==='object')return false;if(a===''||b==='')return (a===''&&b==='');if(typeof a==='boolean'||typeof b==='boolean')return +a===+b;if(!isNaN(a)&&!isNaN(b))return +a===+b;return strict?str(a)===str(b):str(a).toLowerCase()===str(b).toLowerCase()}
+function ref(get,set){return {get,set}}
+function v_random(a=0,b=2147483647){return Math.floor(Math.random()*(b-a+1))+a}
+const v_abs=Math.abs,v_max=Math.max,v_min=Math.min,v_floor=Math.floor,v_ceil=Math.ceil,v_mod=(x,y)=>x%y,v_round=(x,d=0)=>Math.round((+x+Number.EPSILON)*10**d)/10**d;
+const v_string=str,v_strlen=x=>str(x).length,v_strlower=x=>str(x).toLowerCase(),v_strupper=x=>str(x).toUpperCase(),v_chr=x=>String.fromCodePoint(x),v_trim=(x,c=' \t\r\n')=>str(x).replace(new RegExp('^['+escRE(c)+']+|['+escRE(c)+']+$','g'),''),v_rtrim=(x,c=' \t\r\n')=>str(x).replace(new RegExp('['+escRE(c)+']+$'),'');
+function escRE(s){return String(s).replace(/[\\\]^-]/g,'\\$&')}
+function v_integer(x){if(x===''||!Number.isFinite(Number(x)))throw Error('Valoare numerică nevalidă: '+x);return Math.trunc(Number(x))}
+function v_instr(s,q,cs=false,start=1){s=str(s);q=str(q);if(!cs){s=s.toLowerCase();q=q.toLowerCase()}return s.indexOf(q,Math.max(0,start-1))+1}
+function v_substr(s,i,n){s=str(s);let ix=i<0?s.length+i:i===0?0:i-1;return n===undefined?s.slice(ix):n<0?s.slice(ix,s.length+n):s.slice(ix,ix+n)}
+function v_strreplace(s,from,to='',cs=false){s=str(s);if(from==='')return s;return s.replace(new RegExp(String(from).replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),cs?'g':'gi'),()=>str(to))}
+function pcre(p){let flags='';p=str(p);const opt=p.match(/^([imsxUJSAD]+)\)/);if(opt){flags=opt[1].replace(/[^ims]/g,'');p=p.slice(opt[0].length)}p=p.replace(/\\x\{([\da-fA-F]+)\}/g,'\\u{$1}').replace(/\(\?P</g,'(?<');return [p,flags+(p.includes('\\u{')?'u':'')]}
+function v_regexmatch(s,p,out,start=1){try{let [r,f]=pcre(p);let m=new RegExp(r,f).exec(str(s).slice(start-1));if(!m){out?.set('');return 0}if(out){let o={pos:m.index+start,len:m[0].length};m.forEach((v,i)=>o[i]=v);out.set(o)}return m.index+start}catch(e){console.warn('Regex',p,e);return 0}}
+function v_regexreplace(s,p,v='',out,limit=-1,start=1){try{let [r,f]=pcre(p);return str(s).replace(new RegExp(r,f+(limit===1?'':'g')),str(v))}catch(e){return str(s)}}
+const v_isobject=x=>x!==null&&typeof x==='object',v_isset=x=>x!==undefined&&x!=='',v_error=s=>Error(s);
+function pad(x,n=2){return String(x).padStart(n,'0')}
+function stamp(d=new Date()){return ''+d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate())+pad(d.getHours())+pad(d.getMinutes())+pad(d.getSeconds())}
+function parseDate(s){if(s instanceof Date)return s;s=str(s)||stamp();return new Date(+s.slice(0,4),+s.slice(4,6)-1,+s.slice(6,8),+s.slice(8,10),+s.slice(10,12),+s.slice(12,14))}
+function v_formattime(s='',f='yyyyMMdd'){const d=parseDate(s);return f.replace(/yyyy|MM|dd|HH|mm|ss|dddd/g,k=>({yyyy:d.getFullYear(),MM:pad(d.getMonth()+1),dd:pad(d.getDate()),HH:pad(d.getHours()),mm:pad(d.getMinutes()),ss:pad(d.getSeconds()),dddd:d.toLocaleString('ro',{weekday:'long'})}[k]))}
+function v_dateadd(s,n,u){let d=parseDate(s);let ms=({days:864e5,hours:36e5,minutes:6e4,seconds:1000})[str(u).toLowerCase()]||864e5;return stamp(new Date(+d+n*ms))}
+function v_datediff(a,b,u){return Math.floor((parseDate(a)-parseDate(b))/(({days:864e5,hours:36e5,minutes:6e4,seconds:1000})[str(u).toLowerCase()]||864e5))}
+function v_format(s,...args){let i=0;return str(s).replace(/\{(?:(\d+))?(?::([^}]+))?\}/g,(_,ix,spec='')=>{let v=args[ix?+ix-1:i++];if(spec.endsWith('f'))return (+v).toFixed(+(spec.match(/\.(\d+)/)||[])[1]||0);let width=parseInt(spec)||0;return str(v).padStart(width,spec[0]==='0'?'0':' ')})}
+function AHKsys(name){let n=new Date();return ({a_args:arr(),a_now:stamp(n),a_year:n.getFullYear(),a_hour:pad(n.getHours()),a_min:pad(n.getMinutes()),a_wday:n.getDay()+1,a_tickcount:Math.floor(performance.now()),a_scriptdir:'',a_desktop:'',a_temp:'',a_winDir:'',a_screeenwidth:screen.width,a_screenwidth:screen.width,a_screenheight:screen.height,a_timeidlephysical:0,a_iscritical:0})[name]??''}
+const v_setworkingdir=()=>{},v_critical=()=>{},v_getkeystate=()=>false,v_dllcall=()=>0,v_monitorgetcount=()=>1;
+let fast=false, audio=false, activeVoice=null;function say(s){if(!audio||!('speechSynthesis' in window))return;let voice=speechSynthesis.getVoices().find(v=>v.lang.toLowerCase().startsWith('ro'));let u=new SpeechSynthesisUtterance(str(s));u.lang='ro-RO';if(voice)u.voice=voice;u.rate=1.02;speechSynthesis.cancel();speechSynthesis.speak(u)}
+let finishSpeech=null;
+function stopReading(){if(finishSpeech){const f=finishSpeech;finishSpeech=null;f()}if(window.speechSynthesis)speechSynthesis.cancel()}
+function sayWait(s){if(!audio||!('speechSynthesis' in window))return Promise.resolve();stopReading();return new Promise(resolve=>{let done=false;const f=()=>{if(done)return;done=true;clearTimeout(timer);if(finishSpeech===f)finishSpeech=null;resolve()};let timer=setTimeout(f,Math.max(3000,Math.min(120000,str(s).length*100)));let u=new SpeechSynthesisUtterance(str(s));u.lang='ro-RO';let voices=speechSynthesis.getVoices();let voice=voices.find(v=>/andrei/i.test(v.name)&&v.lang.startsWith('ro'))||voices.find(v=>v.lang.toLowerCase().startsWith('ro'));if(voice)u.voice=voice;u.rate=1.02;u.onend=f;u.onerror=f;finishSpeech=f;speechSynthesis.speak(u)})}
+function toggleAudio(){audio=!audio;$('#speech').textContent=audio?'Narator: pornit':'Narator: oprit';if(!audio)stopReading()}
+let v_sleep=ms=>new Promise(r=>setTimeout(r,fast?Math.min(3,ms):Math.min(120,ms)));
+function v_settimer(fn,ms){if(ms<0)setTimeout(()=>Promise.resolve(fn()).catch(fail),-ms)}
+function fail(e){console.error(e);let b=el('div','error','A apărut o eroare în versiunea web: '+(e?.message||e));$('#errors').append(b)}
+function download(name,content){let a=el('a');a.href=URL.createObjectURL(new Blob([content],{type:'text/plain;charset=utf-8'}));a.download=name.replace(/^.*[\\/]/,'');a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+let reports=[];function v_fileappend(content,path){reports.push({name:path,text:content});if(!window.testMode)download(path,content)}
+const v_filedelete=()=>{},v_reload=()=>{location.reload()},v_exitapp=()=>{if(!window.testMode)$('#status').textContent='Sesiune încheiată.'};
+function dialog(title,content,options,extra){return new Promise(resolve=>{let overlay=el('div','overlay'),panel=el('section','dialog');panel.setAttribute('role','dialog');panel.setAttribute('aria-modal','true');panel.append(el('h2','',title||'Mesaj'),el('div','dialog-copy',content));if(extra)panel.append(extra);const row=el('div','dialog-buttons');for(let [label,val] of options){let b=el('button',label==='Da'||label==='OK'||label==='Alege'?'primary':'',label);b.onclick=()=>{overlay.remove();resolve(typeof val==='function'?val():val)};row.append(b)}panel.append(row);overlay.append(panel);document.body.append(overlay);panel.querySelector('input,select,button')?.focus();panel.addEventListener('keydown',e=>{if(e.key==='Escape'){const cancel=options.find(x=>x[1]==='Cancel'||x[1]==='No'||x[1]===0);if(cancel){overlay.remove();resolve(cancel[1])}}});})}
+async function v_msgbox(content,title='Mesaj',opts=''){let o=str(opts).toLowerCase();let buttons=o.includes('yesnocancel')?[['Da','Yes'],['Nu','No'],['Renunță','Cancel']]:o.includes('yesno')?[['Da','Yes'],['Nu','No']]:o.includes('okcancel')?[['OK','OK'],['Renunță','Cancel']]:[['OK','OK']];return dialog(str(title),str(content),buttons)}
+function v_inputbox(content,title,opts,def=''){let input=el('input');input.type='text';input.value=str(def);return dialog(title,content,[['OK',()=>obj({result:'OK',value:input.value})],['Renunță',()=>obj({result:'Cancel',value:''})]],input)}
+async function v_choosefromlist(title,items,callback){let select=el('select','chooser');select.size=Math.min(9,items.length);for(let [i,v] of entries(items,2)){let opt=el('option','',v);opt.value=i;select.append(opt)}select.value='1';let chosen=await dialog(title,'Alege o opțiune din listă.',[['Alege',()=>+select.value],['Renunță',0]],select);if(chosen)await callback(chosen)}
+let seq=0,controlMap=new Map(),guis=[];
+function v_sendmessage(msg,w,l,hwnd){let c=controlMap.get(hwnd);if(c&&c.node.tagName==='TEXTAREA')c.node.scrollTop=c.node.scrollHeight}
+class Ctrl{
+ constructor(type,opts,content){this.hwnd=++seq;this.type=type;this.options=opts||'';this.handlers={};controlMap.set(this.hwnd,this);this.node=el(type==='button'?'button':type==='edit'?(str(opts).includes('ReadOnly')?'textarea':'input'):type==='ddl'?'select':type==='table'?'div':type==='list'?'select':'div','ctrl ctrl-'+type);this.node.dataset.control=String(this.hwnd);if(type==='edit'&&this.node.tagName==='TEXTAREA'){this.node.readOnly=true;this.node.rows=12}if(type==='group'){this.node.classList.add('group-title')}if(type==='ddl'||type==='list'){this.add(content||arr());if(type==='list')this.node.size=8}else if(type==='table'){this.columns=content;this.rows=[];this.selected=0;this.renderTable()}else this.value=content;this.visible=!str(opts).includes('Hidden');}
+ get text(){return this.type==='ddl'||this.type==='list'?this.node.selectedOptions[0]?.textContent||'':this.type==='edit'?this.node.value:this.node.textContent}
+ set text(x){if(this.type==='edit')this.node.value=str(x);else this.node.textContent=str(x)}
+ get value(){return this.type==='ddl'||this.type==='list'?this.node.selectedIndex+1:this.type==='edit'?this.node.value:this.text}
+ set value(x){if(this.type==='ddl'||this.type==='list'){this.choose(x)}else this.text=x}
+ get visible(){return !this.node.hidden}set visible(x){this.node.hidden=!x}
+ get enabled(){return !this.node.disabled}set enabled(x){this.node.disabled=!x}
+ setfont(opts){if(/bold/i.test(opts))this.node.classList.add('bold');if(/s1[56789]|s2\d/i.test(opts))this.node.classList.add('large')}
+ onevent(event,fn){this.handlers[event.toLowerCase()]=fn;const evt=event.toLowerCase()==='doubleclick'?'dblclick':event.toLowerCase();if(this.type==='table')return;this.node.addEventListener(evt,async()=>{try{if(this.type==='button'&&this.node.dataset.running)return;if(this.type==='button')this.node.dataset.running='1';await fn(this);delete this.node.dataset.running}catch(e){delete this.node.dataset.running;fail(e)}})}
+ add(...items){if(this.type==='table'){this.rows.push(items.slice(1));this.renderTable();return this.rows.length}let values=items[0];for(let [v] of entries(values,1)){let o=el('option','',v);this.node.append(o)}}
+ delete(){if(this.type==='table'){this.rows=[];this.selected=0;this.renderTable()}else this.node.replaceChildren()}
+ choose(i){this.node.selectedIndex=+i-1}
+ modifycol(){}
+ getcount(){return this.rows?.length||0}
+ getnext(){return this.selected||0}
+ modify(i,opt){if(str(opt).includes('Select'))this.selected=i;this.renderTable()}
+ renderTable(){let t=el('table');let head=el('tr');for(let [h] of entries(this.columns,1))head.append(el('th','',h));t.append(head);this.rows.forEach((row,i)=>{let r=el('tr',this.selected===i+1?'selected':'');r.tabIndex=0;for(let v of row)r.append(el('td','',str(v)));r.onclick=()=>{this.selected=i+1;for(let row of t.querySelectorAll('tr'))row.classList.remove('selected');r.classList.add('selected')};r.ondblclick=()=>Promise.resolve(this.handlers.doubleclick?.(this,i+1)).catch(fail);t.append(r)});this.node.replaceChildren(t)}
+}
+class GUI{
+ constructor(opts,title){this.hwnd=++seq;this.title=title;this.opts=opts;this.controls=[];this.events={};this.panel=el('div','gui');this.isMain=guis.length===0;guis.push(this)}
+ add(type,o,c){let ctrl=new Ctrl(type,o,c);this.controls.push(ctrl);this.panel.append(ctrl.node);return ctrl}
+ addtext(o,c){return this.add('text',o,c)}
+ addgroupbox(o,c){return this.add('group',o,c)}
+ addbutton(o,c){return this.add('button',o,c)}
+ addedit(o,c){return this.add('edit',o,c)}
+ adddropdownlist(o,c){return this.add('ddl',o,c)}
+ addlistbox(o,c){return this.add('list',o,c)}
+ addlistview(o,c){return this.add('table',o,c)}
+ setfont(){}
+ onevent(n,fn){this.events[n.toLowerCase()]=fn}
+ show(){if(this.isMain){$('#app').replaceChildren(this.panel);mountMain(this)}else{if(!this.overlay){this.overlay=el('div','overlay bank-overlay');let section=el('section','dialog bank-dialog');const top=el('div','bank-top');top.append(el('h2','',this.title));let close=el('button','','Închide');close.onclick=()=>this.events.close?Promise.resolve(this.events.close()).catch(fail):this.destroy();top.append(close);section.append(top,this.panel);this.overlay.append(section);document.body.append(this.overlay)}this.overlay.hidden=false}}
+ destroy(){this.overlay?.remove();this.overlay=null}
+}
+function v_gui(o,t){return new GUI(o,t)}
+function mountMain(gui){/* game-specific layout follows */}
+
+let v_advisorbutton="",v_boardbox="",v_buildbutton="",v_buildingsaleattempts="",v_buildingsalehistory="",v_buybutton="",v_current="",v_doublecount="",v_gameover="",v_hotelsbank="",v_housesbank="",v_lastspeechtick="",v_logbox="",v_logtext="",v_moneytext="",v_mortgagebutton="",v_mygui="",v_negotiationattempts="",v_negotiationhistory="",v_pendingproperty="",v_players="",v_postext="",v_rollbutton="",v_roundno="",v_rulesbutton="",v_sellbuildbutton="",v_skipbutton="",v_spaces="",v_titletext="",v_tradebutton="",v_ttsbusy="",v_turntext="",v_voice="";
+async function v_makeproperty(v_name="",v_price="",v_group="",v_housecost="",v_rents="") {
+
+return obj({"name":v_name,"type":"PROPERTY","price":v_price,"group":v_group,"housecost":v_housecost,"rents":v_rents,"owner":0,"houses":0,"mortgaged":false});
+}
+async function v_makerailroad(v_name="") {
+
+return obj({"name":v_name,"type":"RAIL","price":200,"group":"GARA","owner":0,"houses":0,"mortgaged":false});
+}
+async function v_makeutility(v_name="") {
+
+return obj({"name":v_name,"type":"UTILITY","price":150,"group":"UTILITATI","owner":0,"houses":0,"mortgaged":false});
+}
+async function v_isownable(v_space="") {
+
+return ((eq(v_space.type,"PROPERTY",false)||eq(v_space.type,"RAIL",false))||eq(v_space.type,"UTILITY",false));
+}
+async function v_rollhuman(...unused) {
+
+
+if((((v_gameover||(!v_players[v_current].alive))||v_pendingproperty)||(!v_rollbutton.enabled))){
+return;
+}
+(v_rollbutton.enabled=false);
+(await v_taketurn(v_current));
+}
+async function v_taketurn(v_pi="") {
+let v_p="";
+
+
+if((v_gameover||(!v_players[v_pi].alive))){
+return;
+}
+(v_p=v_players[v_pi]);
+if((!v_p.human)){
+(await v_aistrategy(v_pi));
+}
+if(v_p.jail){
+(await v_jailturn(v_pi));
+return;
+}
+(await v_rollandmove(v_pi));
+}
+async function v_rollandmove(v_pi="") {
+let v_d1="",v_d2="",v_isdouble="";
+
+
+((v_d1=(await v_random(1,6))),(v_d2=(await v_random(1,6))));
+(v_isdouble=eq(v_d1,v_d2,false));
+if(v_isdouble){
+(v_doublecount+=1);
+}else{
+(v_doublecount=0);
+}
+(await v_addlog(cat(cat(cat(cat(cat(cat(cat(cat("🎲 ",v_players[v_pi].name)," aruncă "),v_d1)," + "),v_d2)," = "),(v_d1+v_d2)),(v_isdouble?" — DUBLĂ!":""))));
+if((v_doublecount>=3)){
+(await v_addlog(cat(cat("🚔 Trei duble consecutive! ",v_players[v_pi].name)," merge direct la închisoare.")));
+(await v_sendtojail(v_pi));
+(v_doublecount=0);
+(await v_endturn());
+return;
+}
+(await v_moveplayer(v_pi,(v_d1+v_d2),(v_d1+v_d2)));
+if((v_players[v_pi].human&&v_pendingproperty)){
+return;
+}
+if((v_gameover||(!v_players[v_pi].alive))){
+return;
+}
+if((v_isdouble&&(!v_players[v_pi].jail))){
+(await v_addlog(cat(cat("🎲 ",v_players[v_pi].name)," primește încă o aruncare pentru dublă.")));
+if(v_players[v_pi].human){
+(v_rollbutton.enabled=true);
+(await v_updategui());
+}else{
+(await v_sleep(450));
+(await v_rollandmove(v_pi));
+}
+}else{
+(await v_endturn());
+}
+}
+async function v_jailturn(v_pi="") {
+let v_d1="",v_d2="",v_p="",v_pay="",v_usecard="";
+
+
+(v_p=v_players[v_pi]);
+if((v_p.jailcard>0)){
+(v_usecard=(!v_p.human));
+if(v_p.human){
+(v_usecard=eq((await v_msgbox("Ai o carte «Ieși gratis din închisoare». O folosești?","Închisoare","YesNo Icon?")),"Yes",false));
+}
+if(v_usecard){
+(v_p.jailcard-=1);
+(v_p.jail=false);
+(v_p.jailturns=0);
+(await v_addlog(cat(cat("🎫 ",v_p.name)," folosește cartea și iese din închisoare.")));
+(await v_rollandmove(v_pi));
+return;
+}
+}
+if((v_p.human&&(v_p.money>=50))){
+(v_pay=(await v_msgbox(cat("Poți plăti 50 $ acum pentru a ieși sau poți încerca o dublă.\n\n","DA = plătesc 50 $\nNU = încerc dublă"),"Închisoare","YesNo Icon?")));
+if(eq(v_pay,"Yes",false)){
+if((!(await v_advisorbeforespend(50,"plata pentru ieșirea din închisoare",false)))){
+(v_rollbutton.enabled=true);
+return;
+}
+(((v_p.money-=50),(v_p.jail=false)),(v_p.jailturns=0));
+(await v_addlog(cat(cat("🚔 ",v_players[v_current].name)," plătește 50 $ și iese din închisoare.")));
+(await v_rollandmove(v_pi));
+return;
+}
+}
+(v_p.jailturns+=1);
+((v_d1=(await v_random(1,6))),(v_d2=(await v_random(1,6))));
+(await v_addlog(cat(cat(cat(cat(cat(cat("🚔 ",v_p.name)," încearcă dublă: "),v_d1)," + "),v_d2),".")));
+if(eq(v_d1,v_d2,false)){
+(((v_p.jail=false),(v_p.jailturns=0)),(v_doublecount=0));
+(await v_addlog(cat(cat("🎉 Dublă! ",v_p.name)," iese și se mută CU ACEASTĂ aruncare.")));
+(await v_moveplayer(v_pi,(v_d1+v_d2),(v_d1+v_d2)));
+if((v_players[v_pi].human&&v_pendingproperty)){
+return;
+}
+(await v_endturn());
+return;
+}
+if((v_p.jailturns>=3)){
+if((v_p.money<50)){
+(await v_ensuresolvent(v_pi,50,0,"taxa obligatorie de ieșire din închisoare"));
+}
+if((!v_p.alive)){
+(await v_endturn());
+return;
+}
+(((v_p.money-=50),(v_p.jail=false)),(v_p.jailturns=0));
+(await v_addlog(cat(cat("💸 A treia încercare: ",v_p.name)," plătește 50 $ și se mută cu zarurile deja date.")));
+(await v_moveplayer(v_pi,(v_d1+v_d2),(v_d1+v_d2)));
+if((v_players[v_pi].human&&v_pendingproperty)){
+return;
+}
+(await v_endturn());
+return;
+}
+(await v_addlog(cat(cat(cat(cat("🔒 ",v_p.name)," rămâne în închisoare ("),v_p.jailturns),"/3).")));
+(await v_endturn());
+}
+async function v_moveplayer(v_pi="",v_amount="",v_dicetotal=0) {
+let v_old="",v_p="",v_space="";
+
+(v_p=v_players[v_pi]);
+(v_old=v_p.pos);
+(v_p.pos+=v_amount);
+if((v_p.pos>=v_spaces.length)){
+(v_p.pos=(await v_mod(v_p.pos,v_spaces.length)));
+(v_p.money+=200);
+(await v_addlog(cat(cat("💰 ",v_p.name)," trece de START și primește 200 $.")));
+}
+(v_space=v_spaces[(v_p.pos+1)]);
+(await v_addlog(cat(cat(cat(cat("📍 ",v_p.name)," ajunge la "),v_space.name),".")));
+(await v_handlespace(v_pi,v_space,v_dicetotal));
+(await v_updategui());
+}
+async function v_endturn() {
+let v_foundalive="",v_next="",v_oldcurrent="";
+
+
+if(v_gameover){
+return;
+}
+(v_doublecount=0);
+(v_oldcurrent=v_current);
+(v_next=v_current);
+(v_foundalive=false);
+{let count1=v_players.length;for(let v_a_index=1;v_a_index<=count1;v_a_index++){
+(v_next=((await v_mod(v_next,v_players.length))+1));
+if(v_players[v_next].alive){
+(v_foundalive=true);
+break;
+}
+}}
+if((!v_foundalive)){
+(v_gameover=true);
+return;
+}
+if((v_next<=v_oldcurrent)){
+(v_roundno+=1);
+}
+(v_current=v_next);
+(await v_updategui());
+(v_rollbutton.enabled=true);
+(await v_addlog(cat(cat("👉 La mutare: ",v_players[v_current].name),".")));
+}
+async function v_handlespace(v_pi="",v_space="",v_dicetotal="") {
+let v_rent="";
+
+
+{let sw2=v_space.type;if(eq(sw2,"START")||eq(sw2,"FREE")||eq(sw2,"JAIL")){
+(await v_addlog((eq(v_space.type,"FREE",false)?"🅿️ Free Parking: nu se întâmplă nimic.":"ℹ️ Fără plată.")));
+}else if(eq(sw2,"GOJAIL")){
+(await v_sendtojail(v_pi));
+}else if(eq(sw2,"TAX")){
+(await v_paytobank(v_pi,v_space.amount,v_space.name));
+}else if(eq(sw2,"CHANCE")){
+(await v_drawcard(v_pi,true));
+}else if(eq(sw2,"CHEST")){
+(await v_drawcard(v_pi,false));
+}else if(eq(sw2,"PROPERTY")||eq(sw2,"RAIL")||eq(sw2,"UTILITY")){
+if(eq(v_space.owner,0,false)){
+if(v_players[v_pi].human){
+(v_pendingproperty=(v_players[v_pi].pos+1));
+(v_buybutton.visible=true);
+(v_skipbutton.visible=true);
+(await v_addlog(cat(cat(cat(cat("🏠 ",v_space.name)," este liberă. Preț: "),v_space.price)," $.")));
+(await v_addlog("⏸️ Alege: CUMPĂRĂ sau NU CUMPĂR. Dacă refuzi, proprietatea intră la licitație."));
+(await v_advisorpropertydecision(v_space));
+}else{
+if((await v_aishouldbuy(v_pi,v_space))){
+(v_players[v_pi].money-=v_space.price);
+(v_space.owner=v_pi);
+(await v_addlog(cat(cat(cat(cat(cat(cat("🛒 ",v_players[v_pi].name)," cumpără "),v_space.name)," pentru "),v_space.price)," $.")));
+}else{
+(await v_addlog(cat(cat("🔨 ",v_players[v_pi].name)," refuză cumpărarea. Proprietatea intră la licitație.")));
+(await v_auction(v_space,v_pi));
+}
+}
+}else{
+if((!eq(v_space.owner,v_pi,false)&&(!v_space.mortgaged))){
+(v_rent=(await v_rentfor(v_space,v_dicetotal)));
+(await v_payplayer(v_pi,v_space.owner,v_rent,cat("chirie pentru ",v_space.name)));
+}else{
+if(eq(v_space.owner,v_pi,false)){
+(await v_addlog(cat(cat("😎 Proprietatea îi aparține deja lui ",v_players[v_pi].name),".")));
+}else{
+(await v_addlog("🏦 Proprietatea este ipotecată: chirie 0 $."));
+}
+}
+}
+}}
+}
+async function v_buypending(...unused) {
+let v_idx="",v_p="",v_space="";
+
+
+if((!v_pendingproperty)){
+return;
+}
+(v_space=v_spaces[v_pendingproperty]);
+(v_p=v_players[v_current]);
+if((v_p.money<v_space.price)){
+(await v_msgbox("Nu ai suficient numerar. Proprietatea merge la licitație.","Cumpărare"));
+(v_idx=v_pendingproperty);
+(await v_clearpending());
+(await v_auction(v_spaces[v_idx],v_current));
+(await v_afterpurchase());
+return;
+}
+if((!(await v_advisorbeforespend(v_space.price,cat("cumpărarea ",v_space.name),true)))){
+return;
+}
+(v_p.money-=v_space.price);
+(v_space.owner=v_current);
+(await v_addlog(cat(cat(cat(cat(cat(cat("🏠 ",v_players[v_current].name)," cumpără "),v_space.name)," pentru "),v_space.price)," $.")));
+(await v_clearpending());
+(await v_updategui());
+(await v_afterpurchase());
+}
+async function v_declinepending(...unused) {
+let v_idx="";
+
+
+if((!v_pendingproperty)){
+return;
+}
+(v_idx=v_pendingproperty);
+(await v_clearpending());
+(await v_addlog(cat(cat("❌ ",v_players[v_current].name)," REFUZĂ cumpărarea directă.")));
+(await v_addlog("🔨 Conform regulilor clasice, proprietatea intră acum la licitație."));
+(await v_auction(v_spaces[v_idx],v_current));
+(await v_afterpurchase());
+}
+async function v_afterpurchase() {
+
+if((((v_doublecount>0)&&(!v_players[v_current].jail))&&(!v_gameover))){
+(v_rollbutton.enabled=true);
+(await v_addlog(cat(cat("🎲 Dublă! Aruncă din nou, ",v_players[v_current].name),".")));
+(await v_updategui());
+}else{
+(await v_endturn());
+}
+}
+async function v_clearpending() {
+
+
+(v_pendingproperty=0);
+(v_buybutton.visible=false);
+(v_skipbutton.visible=false);
+}
+async function v_auction(v_space="",v_decliner=0) {
+let v_active="",v_activecount="",v_ans="",v_bidders="",v_changed="",v_currentbid="",v_i="",v_jump="",v_leader="",v_maxbid="",v_minbid="",v_p="",v_v="";
+
+(v_bidders=arr());
+for (let iter3 of entries(v_players,2)) { [v_i,v_p]=iter3;
+if((v_p.alive&&(v_p.money>0))){
+(await v_bidders.push(v_i));
+}
+}
+if((v_bidders.length<1)){
+return;
+}
+(v_currentbid=0);
+(v_leader=0);
+(v_active=(await v_map()));
+for (let iter4 of entries(v_bidders,1)) { [v_i]=iter4;
+(v_active[v_i]=true);
+}
+(await v_addlog(cat(cat("🔨 LICITAȚIE pentru ",v_space.name),". Orice jucător poate licita.")));
+{let count5=Infinity;for(let v_a_index=1;v_a_index<=count5;v_a_index++){
+(v_changed=false);
+for (let iter6 of entries(v_bidders,1)) { [v_i]=iter6;
+if((((!(await v_active.has(v_i)))||(!v_active[v_i]))||eq(v_i,v_leader,false))){
+continue;
+}
+(v_p=v_players[v_i]);
+(v_minbid=(v_currentbid+10));
+if((v_p.money<v_minbid)){
+(v_active[v_i]=false);
+continue;
+}
+if(v_p.human){
+(v_ans=(await v_msgbox(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(v_p.name," • Disponibil: "),v_p.money)," $"),(await v_chr(10))),"🔨 "),v_space.name),"\nOferta curentă: "),v_currentbid)," $"),(v_leader?cat(cat(" (",v_players[v_leader].name),")"):"")),"\n\nLicitezi "),v_minbid)," $?"),cat("Licitație • ",v_p.name),"YesNo Icon?")));
+if(eq(v_ans,"Yes",false)){
+if((await v_advisorbeforespend(v_minbid,cat("licitația pentru ",v_space.name),true,v_i))){
+(((v_currentbid=v_minbid),(v_leader=v_i)),(v_changed=true));
+(await v_addlog(cat(cat(cat(cat("🔨 ",v_p.name)," licitează "),v_currentbid)," $.")));
+}else{
+(v_active[v_i]=false);
+}
+}else{
+(v_active[v_i]=false);
+}
+}else{
+(v_maxbid=(await v_aimaxbid(v_i,v_space)));
+if(((v_minbid<=v_maxbid)&&(v_minbid<=v_p.money))){
+(v_jump=(await v_min(v_maxbid,(v_minbid+((await v_random(0,2))*10)))));
+(((v_currentbid=v_jump),(v_leader=v_i)),(v_changed=true));
+(await v_addlog(cat(cat(cat(cat("🔨 ",v_p.name)," licitează "),v_currentbid)," $.")));
+}else{
+(v_active[v_i]=false);
+}
+}
+}
+(v_activecount=0);
+for (let iter7 of entries(v_active,2)) { [v_i,v_v]=iter7;
+if(v_v){
+(v_activecount+=1);
+}
+}
+if((v_leader&&(v_activecount<=1))){
+break;
+}
+if((!v_changed)){
+break;
+}
+}}
+if(v_leader){
+(v_players[v_leader].money-=v_currentbid);
+(v_space.owner=v_leader);
+(await v_addlog(cat(cat(cat(cat(cat(cat("🏆 ",v_players[v_leader].name)," câștigă "),v_space.name)," cu "),v_currentbid)," $.")));
+}else{
+(await v_addlog("🔨 Nimeni nu a licitat. Proprietatea rămâne liberă."));
+}
+(await v_updategui());
+}
+async function v_aimaxbid(v_pi="",v_space="") {
+let v_factor="",v_p="",v_reserve="",v_strategic="";
+
+(v_p=v_players[v_pi]);
+(v_reserve=(await v_airiskreserve(v_pi)));
+(v_strategic=(await v_wouldcompletegroup(v_pi,v_space)));
+(v_factor=(v_strategic?1.8:(eq(v_pi,3,false)?1.25:(eq(v_pi,4,false)?1.05:1.35))));
+return (await v_max(0,(await v_min((v_p.money-v_reserve),(await v_round((v_space.price*v_factor)))))));
+}
+async function v_aishouldbuy(v_pi="",v_space="") {
+let v_bonus="",v_p="",v_reserve="";
+
+(v_p=v_players[v_pi]);
+(v_reserve=(await v_airiskreserve(v_pi)));
+(v_bonus=((await v_wouldcompletegroup(v_pi,v_space))?200:0));
+return ((v_p.money-v_space.price)>=(await v_max(150,(v_reserve-v_bonus))));
+}
+async function v_rentfor(v_space="",v_dicetotal=0) {
+let v_base="",v_count="",v_mult="";
+
+if(v_space.mortgaged){
+return 0;
+}
+if(eq(v_space.type,"RAIL",false)){
+(v_count=(await v_countownedtype(v_space.owner,"RAIL")));
+return arr(25,50,100,200)[v_count];
+}
+if(eq(v_space.type,"UTILITY",false)){
+(v_count=(await v_countownedtype(v_space.owner,"UTILITY")));
+(v_mult=((v_count>=2)?10:4));
+if((v_dicetotal<=0)){
+(v_dicetotal=((await v_random(1,6))+(await v_random(1,6))));
+}
+return (v_dicetotal*v_mult);
+}
+if((v_space.houses>0)){
+return v_space.rents[(v_space.houses+1)];
+}
+(v_base=v_space.rents[1]);
+if((await v_ownsfullgroup(v_space.owner,v_space.group))){
+return (v_base*2);
+}
+return v_base;
+}
+async function v_countownedtype(v_owner="",v_typ="") {
+let v_n="",v_s="";
+
+(v_n=0);
+for (let iter8 of entries(v_spaces,1)) { [v_s]=iter8;
+if((eq(v_s.type,v_typ,false)&&eq(v_s.owner,v_owner,false))){
+(v_n+=1);
+}
+}
+return v_n;
+}
+async function v_ownsfullgroup(v_owner="",v_group="") {
+let v_found="",v_s="";
+
+if((((!v_owner)||eq(v_group,"GARA",false))||eq(v_group,"UTILITATI",false))){
+return false;
+}
+(v_found=false);
+for (let iter9 of entries(v_spaces,1)) { [v_s]=iter9;
+if((eq(v_s.type,"PROPERTY",false)&&eq(v_s.group,v_group,false))){
+(v_found=true);
+if((!eq(v_s.owner,v_owner,false)||v_s.mortgaged)){
+return false;
+}
+}
+}
+return v_found;
+}
+async function v_ownsfullgroupignoringmortgage(v_owner="",v_group="") {
+let v_found="",v_s="";
+
+if((((!v_owner)||eq(v_group,"GARA",false))||eq(v_group,"UTILITATI",false))){
+return false;
+}
+(v_found=false);
+for (let iter10 of entries(v_spaces,1)) { [v_s]=iter10;
+if((eq(v_s.type,"PROPERTY",false)&&eq(v_s.group,v_group,false))){
+(v_found=true);
+if(!eq(v_s.owner,v_owner,false)){
+return false;
+}
+}
+}
+return v_found;
+}
+async function v_wouldcompletegroup(v_pi="",v_candidate="") {
+let v_s="";
+
+if(!eq(v_candidate.type,"PROPERTY",false)){
+return false;
+}
+for (let iter11 of entries(v_spaces,1)) { [v_s]=iter11;
+if(((eq(v_s.type,"PROPERTY",false)&&eq(v_s.group,v_candidate.group,false))&&!eq(v_s.name,v_candidate.name,false))){
+if(!eq(v_s.owner,v_pi,false)){
+return false;
+}
+}
+}
+return true;
+}
+async function v_buildhuman(...unused) {
+let v_i="",v_idxs="",v_options="",v_s="";
+
+(v_options=arr());
+(v_idxs=arr());
+for (let iter12 of entries(v_spaces,2)) { [v_i,v_s]=iter12;
+if((((((eq(v_s.type,"PROPERTY",false)&&eq(v_s.owner,v_current,false))&&(await v_ownsfullgroup(v_current,v_s.group)))&&(!v_s.mortgaged))&&(v_s.houses<5))&&(await v_canbuildeven(v_i)))){
+(await v_options.push(cat(cat(cat(cat(cat(cat(cat(v_s.name," — "),(await v_buildinglabel(v_s.houses)))," → "),(await v_buildinglabel((v_s.houses+1))))," — "),v_s.housecost)," $")));
+(await v_idxs.push(v_i));
+}
+}
+if((!v_options.length)){
+(await v_msgbox("Nu ai momentan o construcție permisă de regulile uniforme.","Construiește"));
+return;
+}
+(await v_choosefromlist("🏠 Construiește",v_options,(async (v_choice)=>(await v_dobuildhuman(v_idxs[v_choice])))));
+}
+async function v_dobuildhuman(v_idx="") {
+let v_s="";
+
+
+(v_s=v_spaces[v_idx]);
+if((v_players[v_current].money<v_s.housecost)){
+(await v_msgbox("Nu ai suficienți bani.","Construiește"));
+return;
+}
+if(((v_s.houses<4)&&(v_housesbank<=0))){
+(await v_msgbox("Banca nu mai are case disponibile.","Stoc bancă"));
+return;
+}
+if((eq(v_s.houses,4,false)&&(v_hotelsbank<=0))){
+(await v_msgbox("Banca nu mai are hoteluri disponibile.","Stoc bancă"));
+return;
+}
+if((!(await v_advisorbeforespend(v_s.housecost,cat("construcția pe ",v_s.name),true)))){
+return;
+}
+(v_players[v_current].money-=v_s.housecost);
+if(eq(v_s.houses,4,false)){
+(v_hotelsbank-=1);
+(v_housesbank+=4);
+}else{
+(v_housesbank-=1);
+}
+(v_s.houses+=1);
+(await v_addlog(cat(cat(cat(cat(cat(cat("🏗️ ",v_players[v_current].name)," construiește pe "),v_s.name),": "),(await v_buildinglabel(v_s.houses))),".")));
+(await v_updategui());
+}
+async function v_sellbuildinghuman(...unused) {
+let v_i="",v_idxs="",v_options="",v_s="";
+
+
+(v_buildingsaleattempts+=1);
+(v_buildingsalehistory=cat(v_buildingsalehistory,cat(cat(cat(AHKsys("a_now")," | "),v_players[v_current].name)," deschide meniul VINDE CLĂDIRE.\r\n")));
+((v_options=arr()),(v_idxs=arr()));
+for (let iter13 of entries(v_spaces,2)) { [v_i,v_s]=iter13;
+if((((eq(v_s.type,"PROPERTY",false)&&eq(v_s.owner,v_current,false))&&(v_s.houses>0))&&(await v_canselleven(v_i)))){
+(await v_options.push(cat(cat(cat(cat(cat(v_s.name," — "),(await v_buildinglabel(v_s.houses)))," — primești "),(await v_floor((v_s.housecost/2))))," $")));
+(await v_idxs.push(v_i));
+}
+}
+if((!v_options.length)){
+(v_buildingsalehistory=cat(v_buildingsalehistory,cat(AHKsys("a_now")," | Tentativă nereușită: nicio clădire eligibilă pentru vânzare.\r\n")));
+(await v_msgbox("Nu ai clădiri care pot fi vândute acum respectând regula uniformă.","Vinde clădire"));
+return;
+}
+(await v_choosefromlist("🧱 Vinde clădire",v_options,(async (v_choice)=>(await v_dosellbuilding(v_current,v_idxs[v_choice])))));
+}
+async function v_dosellbuilding(v_pi="",v_idx="") {
+let v_oldlevel="",v_s="";
+
+
+(v_s=v_spaces[v_idx]);
+if(((v_s.houses<=0)||(!(await v_canselleven(v_idx))))){
+return false;
+}
+if(eq(v_s.houses,5,false)){
+if((v_housesbank<4)){
+if(v_players[v_pi].human){
+(await v_msgbox("Banca nu are 4 case disponibile pentru a transforma hotelul.","Stoc bancă"));
+}
+return false;
+}
+(v_hotelsbank+=1);
+(v_housesbank-=4);
+}else{
+(v_housesbank+=1);
+}
+(v_oldlevel=v_s.houses);
+(v_s.houses-=1);
+(v_players[v_pi].money+=(await v_floor((v_s.housecost/2))));
+(v_buildingsalehistory=cat(v_buildingsalehistory,cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(AHKsys("a_now")," | REUȘIT: "),v_players[v_pi].name)," vinde pe "),v_s.name)," ("),(await v_buildinglabel(v_oldlevel)))," -> "),(await v_buildinglabel(v_s.houses))),"), primește "),(await v_floor((v_s.housecost/2))))," $.\r\n")));
+(await v_addlog(cat(cat(cat(cat(cat(cat("🧱 ",v_players[v_pi].name)," vinde o clădire de pe "),v_s.name)," și primește "),(await v_floor((v_s.housecost/2))))," $.")));
+return true;
+}
+async function v_canbuildeven(v_idx="") {
+let v_minh="",v_o="",v_s="";
+
+(v_s=v_spaces[v_idx]);
+(v_minh=99);
+for (let iter14 of entries(v_spaces,1)) { [v_o]=iter14;
+if((eq(v_o.type,"PROPERTY",false)&&eq(v_o.group,v_s.group,false))){
+(v_minh=(await v_min(v_minh,v_o.houses)));
+}
+}
+return eq(v_s.houses,v_minh,false);
+}
+async function v_canselleven(v_idx="") {
+let v_maxh="",v_o="",v_s="";
+
+(v_s=v_spaces[v_idx]);
+(v_maxh=(-1));
+for (let iter15 of entries(v_spaces,1)) { [v_o]=iter15;
+if((eq(v_o.type,"PROPERTY",false)&&eq(v_o.group,v_s.group,false))){
+(v_maxh=(await v_max(v_maxh,v_o.houses)));
+}
+}
+return eq(v_s.houses,v_maxh,false);
+}
+async function v_buildinglabel(v_n="") {
+
+return (eq(v_n,0,false)?"teren":(eq(v_n,5,false)?"HOTEL":(eq(v_n,1,false)?"1 casă":cat(v_n," case"))));
+}
+async function v_mortgagevalue(v_s="") {
+
+return (await v_floor((v_s.price/2)));
+}
+async function v_unmortgagecost(v_s="") {
+
+return ((await v_mortgagevalue(v_s))+(await v_ceil(((await v_mortgagevalue(v_s))*0.10))));
+}
+async function v_mortgagemanager(...unused) {
+let v_actions="",v_i="",v_options="",v_s="";
+
+((v_options=arr()),(v_actions=arr()));
+for (let iter16 of entries(v_spaces,2)) { [v_i,v_s]=iter16;
+if(((!(await v_isownable(v_s)))||!eq(v_s.owner,v_current,false))){
+continue;
+}
+if(v_s.mortgaged){
+(await v_options.push(cat(cat(cat(cat("DEZIPOTECHEAZĂ ",v_s.name)," — cost "),(await v_unmortgagecost(v_s)))," $")));
+(await v_actions.push(arr("U",v_i)));
+}else{
+if((await v_canmortgage(v_i))){
+(await v_options.push(cat(cat(cat(cat("IPOTECHEAZĂ ",v_s.name)," — primești "),(await v_mortgagevalue(v_s)))," $")));
+(await v_actions.push(arr("M",v_i)));
+}
+}
+}
+if((!v_options.length)){
+(await v_msgbox("Nu există operațiuni de ipotecă disponibile.","Ipoteci"));
+return;
+}
+(await v_choosefromlist("🏦 Ipoteci",v_options,(async (v_choice)=>(await v_domortgageaction(v_actions[v_choice])))));
+}
+async function v_domortgageaction(v_a="") {
+let v_cost="",v_s="";
+
+(v_s=v_spaces[v_a[2]]);
+if(eq(v_a[1],"M",false)){
+(v_s.mortgaged=true);
+(v_players[v_current].money+=(await v_mortgagevalue(v_s)));
+(await v_addlog(cat(cat(cat(cat(cat(cat("🏦 ",v_players[v_current].name)," ipotechează "),v_s.name)," și primește "),(await v_mortgagevalue(v_s)))," $.")));
+}else{
+(v_cost=(await v_unmortgagecost(v_s)));
+if((v_players[v_current].money<v_cost)){
+(await v_msgbox("Nu ai suficienți bani.","Ipoteci"));
+return;
+}
+if((!(await v_advisorbeforespend(v_cost,cat("dezipotecarea ",v_s.name),true)))){
+return;
+}
+((v_players[v_current].money-=v_cost),(v_s.mortgaged=false));
+(await v_addlog(cat(cat(cat(cat(cat(cat("🏦 ",v_players[v_current].name)," dezipotechează "),v_s.name)," pentru "),v_cost)," $.")));
+}
+(await v_updategui());
+}
+async function v_canmortgage(v_idx="") {
+let v_o="",v_s="";
+
+(v_s=v_spaces[v_idx]);
+if((!(await v_isownable(v_s)))){
+return false;
+}
+if(v_s.mortgaged){
+return false;
+}
+if(!eq(v_s.type,"PROPERTY",false)){
+return true;
+}
+for (let iter17 of entries(v_spaces,1)) { [v_o]=iter17;
+if(((eq(v_o.type,"PROPERTY",false)&&eq(v_o.group,v_s.group,false))&&(v_o.houses>0))){
+return false;
+}
+}
+return true;
+}
+async function v_paytobank(v_pi="",v_amount="",v_reason="") {
+
+if((!(await v_ensuresolvent(v_pi,v_amount,0,v_reason)))){
+return false;
+}
+(v_players[v_pi].money-=v_amount);
+(await v_addlog(cat(cat(cat(cat(cat(cat("💸 ",v_players[v_pi].name)," plătește Băncii "),v_amount)," $ — "),v_reason),".")));
+return true;
+}
+async function v_payplayer(v_debtor="",v_creditor="",v_amount="",v_reason="") {
+
+if((v_amount<=0)){
+return true;
+}
+if((!(await v_ensuresolvent(v_debtor,v_amount,v_creditor,v_reason)))){
+return false;
+}
+(v_players[v_debtor].money-=v_amount);
+(v_players[v_creditor].money+=v_amount);
+(await v_addlog(cat(cat(cat(cat(cat(cat(cat(cat("💸 ",v_players[v_debtor].name)," plătește "),v_players[v_creditor].name)," "),v_amount)," $ — "),v_reason),".")));
+return true;
+}
+async function v_ensuresolvent(v_pi="",v_amount="",v_creditor=0,v_reason="datorie") {
+let v_ans="",v_i="",v_mort="",v_p="",v_s="",v_sold="";
+
+(v_p=v_players[v_pi]);
+if((v_p.money>=v_amount)){
+return true;
+}
+if(v_p.human){
+(await v_advisoremergencyblock(v_amount,v_creditor,v_reason));
+{let count18=Infinity;for(let v_a_index=1;v_a_index<=count18;v_a_index++){
+if((v_p.money>=v_amount)){
+return true;
+}
+(v_ans=(await v_msgbox(cat(cat(cat(cat(cat(cat(cat("Ai ",v_p.money)," $, dar trebuie să plătești "),v_amount)," $.\n\n"),"DA = deschid IPOTECI\n"),"NU = încerc să vând o clădire\n"),"ANULARE = declar faliment"),"🚨 SALVARE ÎNAINTE DE FALIMENT","YesNoCancel Icon!")));
+if(eq(v_ans,"Yes",false)){
+(await v_mortgagemanager());
+}else{
+if(eq(v_ans,"No",false)){
+(await v_sellbuildinghuman());
+}else{
+(await v_bankrupt(v_pi,v_creditor));
+return false;
+}
+}
+if((!v_p.alive)){
+return false;
+}
+}}
+}
+{let count19=100;for(let v_a_index=1;v_a_index<=count19;v_a_index++){
+if((v_p.money>=v_amount)){
+return true;
+}
+(v_sold=false);
+for (let iter20 of entries(v_spaces,2)) { [v_i,v_s]=iter20;
+if((((eq(v_s.type,"PROPERTY",false)&&eq(v_s.owner,v_pi,false))&&(v_s.houses>0))&&(await v_canselleven(v_i)))){
+if((await v_dosellbuilding(v_pi,v_i))){
+(v_sold=true);
+break;
+}
+}
+}
+if(v_sold){
+continue;
+}
+(v_mort=false);
+for (let iter21 of entries(v_spaces,2)) { [v_i,v_s]=iter21;
+if((((await v_isownable(v_s))&&eq(v_s.owner,v_pi,false))&&(await v_canmortgage(v_i)))){
+(v_s.mortgaged=true);
+(v_p.money+=(await v_mortgagevalue(v_s)));
+(await v_addlog(cat(cat(cat(cat(cat(cat("🏦 ",v_p.name)," ipotechează "),v_s.name)," pentru "),(await v_mortgagevalue(v_s)))," $.")));
+(v_mort=true);
+break;
+}
+}
+if((!v_mort)){
+break;
+}
+}}
+if((v_p.money<v_amount)){
+(await v_bankrupt(v_pi,v_creditor));
+return false;
+}
+return true;
+}
+async function v_bankrupt(v_pi="",v_creditor=0) {
+let v_p="",v_s="";
+
+
+(v_p=v_players[v_pi]);
+(await v_addlog(cat(cat("💀 ",v_p.name)," intră în FALIMENT.")));
+if((v_creditor&&(v_p.money>0))){
+(v_players[v_creditor].money+=v_p.money);
+(await v_addlog(cat(cat(cat(cat("💸 Numerarul rămas, ",v_p.money)," $, trece la "),v_players[v_creditor].name),".")));
+}
+(v_p.money=0);
+(v_p.alive=false);
+for (let iter22 of entries(v_spaces,1)) { [v_s]=iter22;
+if(((!(await v_isownable(v_s)))||!eq(v_s.owner,v_pi,false))){
+continue;
+}
+if(eq(v_s.type,"PROPERTY",false)){
+if(eq(v_s.houses,5,false)){
+(v_hotelsbank+=1);
+}else{
+(v_housesbank+=v_s.houses);
+}
+(v_s.houses=0);
+}
+if((v_creditor&&v_players[v_creditor].alive)){
+(v_s.owner=v_creditor);
+}else{
+(v_s.owner=0);
+(v_s.mortgaged=false);
+}
+}
+if(v_creditor){
+(await v_addlog(cat(cat("📜 Activele rămase trec la ",v_players[v_creditor].name),".")));
+}else{
+(await v_addlog("🏦 Activele revin Băncii."));
+}
+if(v_players[v_pi].human){
+(await v_addlog(cat(cat("👀 ",v_players[v_pi].name)," a fost eliminat din joc.")));
+(v_rollbutton.enabled=false);
+(v_buildbutton.enabled=false);
+(v_sellbuildbutton.enabled=false);
+(v_mortgagebutton.enabled=false);
+(v_tradebutton.enabled=false);
+(v_advisorbutton.enabled=false);
+(v_buybutton.visible=false);
+(v_skipbutton.visible=false);
+(v_pendingproperty=0);
+}
+(await v_checkwinner());
+(await v_updategui());
+if(((!v_gameover)&&eq(v_pi,v_current,false))){
+(await v_settimer(v_continueafterbankruptcy,(-50)));
+}
+}
+async function v_continueafterbankruptcy() {
+
+
+if(v_gameover){
+return;
+}
+if((!v_players[v_current].alive)){
+(await v_endturn());
+}
+}
+async function v_checkwinner() {
+let v_alive="",v_i="",v_p="",v_reportpath="",v_winner="";
+
+
+(v_alive=arr());
+for (let iter23 of entries(v_players,2)) { [v_i,v_p]=iter23;
+if(v_p.alive){
+(await v_alive.push(v_i));
+}
+}
+if(eq(v_alive.length,1,false)){
+(v_gameover=true);
+(v_winner=v_players[v_alive[1]]);
+(await v_addlog(cat(cat("🏆 CÂȘTIGĂTOR: ",v_winner.name),"!")));
+(v_reportpath=(await v_savegamereport(v_winner.name)));
+(await v_msgbox(cat(cat(cat("🏆 ",v_winner.name)," câștigă partida!\n\nRaport salvat în:\n"),v_reportpath),"GAME OVER"));
+(v_rollbutton.enabled=false);
+}
+}
+async function v_maxenemyrent(v_pi="") {
+let v_maxrent="",v_r="",v_s="";
+
+(v_maxrent=0);
+for (let iter24 of entries(v_spaces,1)) { [v_s]=iter24;
+if((((((await v_isownable(v_s))&&v_s.owner)&&!eq(v_s.owner,v_pi,false))&&v_players[v_s.owner].alive)&&(!v_s.mortgaged))){
+(v_r=(await v_rentfor(v_s,12)));
+(v_maxrent=(await v_max(v_maxrent,v_r)));
+}
+}
+return v_maxrent;
+}
+async function v_liquidationvalue(v_pi="") {
+let v_s="",v_total="";
+
+(v_total=0);
+for (let iter25 of entries(v_spaces,1)) { [v_s]=iter25;
+if(((!(await v_isownable(v_s)))||!eq(v_s.owner,v_pi,false))){
+continue;
+}
+if((eq(v_s.type,"PROPERTY",false)&&(v_s.houses>0))){
+(v_total+=(v_s.houses*(await v_floor((v_s.housecost/2)))));
+}
+if((!v_s.mortgaged)){
+(v_total+=(await v_mortgagevalue(v_s)));
+}
+}
+return v_total;
+}
+async function v_advisorbeforespend(v_amount="",v_action="",v_serious=true,v_actor=0) {
+let v_after="",v_assets="",v_catastrophic="",v_danger="",v_dangerous="",v_level="",v_msg="",v_p="";
+
+if((!v_actor)){
+(v_actor=v_current);
+}
+(v_p=v_players[v_actor]);
+(v_danger=(await v_maxenemyrent(v_actor)));
+(v_after=(v_p.money-v_amount));
+(v_assets=(await v_liquidationvalue(v_actor)));
+(v_dangerous=((v_after<v_danger)||(v_after<200)));
+(v_catastrophic=((v_after<0)||((v_after+v_assets)<v_danger)));
+if((!v_dangerous)){
+return true;
+}
+(v_level=(v_catastrophic?"🔴 PERICOL EXTREM":"🟠 RISC RIDICAT"));
+(v_msg=cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(v_level,"\n\n"),"Decizia: "),v_action),"\n"),"Cost: "),v_amount)," $\n"),"Cash acum: "),v_p.money)," $\n"),"Cash după: "),v_after)," $\n"),"Cea mai mare chirie adversă estimată: "),v_danger)," $\n"),"Active lichidabile aproximativ: "),v_assets)," $\n\n"));
+if(v_catastrophic){
+(v_msg=cat(v_msg,cat(cat("⚠️ Această decizie te poate lăsa fără o cale realistă de salvare ","dacă urmează o plată mare. Falimentul poate elimina permanent "),"jucătorul din partidă.\n\n")));
+}else{
+(v_msg=cat(v_msg,cat("⚠️ După această decizie nu vei mai putea acoperi din cash ","cea mai mare chirie adversă actuală.\n\n")));
+}
+(v_msg=cat(v_msg,cat("Jocul este blocat până alegi.\n","DA = înțeleg riscul și continui\nNU = anulez decizia")));
+return eq((await v_msgbox(v_msg,cat(v_p.name," • 💡 CONSILIER — CONFIRMARE OBLIGATORIE"),"YesNo Icon!")),"Yes",false);
+}
+async function v_advisoremergencyblock(v_amount="",v_creditor="",v_reason="") {
+let v_p="",v_who="";
+
+(v_p=v_players[v_current]);
+(v_who=(v_creditor?v_players[v_creditor].name:"Banca"));
+(await v_msgbox(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat("🚨 CONSILIER — RISC DE FALIMENT\n\n","Urmează o plată obligatorie către "),v_who),": "),v_amount)," $.\n"),"Motiv: "),v_reason),"\n"),"Cash disponibil: "),v_p.money)," $.\n"),"Îți lipsesc: "),(await v_max(0,(v_amount-v_p.money))))," $.\n\n"),"Jocul nu va continua automat. Mai întâi poți vinde clădiri "),"sau ipoteca proprietăți. Dacă acestea nu ajung, falimentul "),"te elimină din partidă."),"💡 CONSILIER — OPRIRE DE SIGURANȚĂ","Icon!"));
+}
+async function v_advisorpropertydecision(v_space="") {
+
+if((await v_wouldcompletegroupforenemy(v_space))){
+(await v_addlog("💡 Consilier: această proprietate poate avea valoare strategică mare pentru un adversar."));
+}
+}
+async function v_wouldcompletegroupforenemy(v_space="") {
+let v_i="",v_p="";
+
+for (let iter26 of entries(v_players,2)) { [v_i,v_p]=iter26;
+if((eq(v_i,v_current,false)||(!v_p.alive))){
+continue;
+}
+if((await v_wouldcompletegroup(v_i,v_space))){
+return true;
+}
+}
+return false;
+}
+async function v_showadvisor(...unused) {
+let v_assets="",v_danger="",v_msg="",v_p="";
+
+(v_p=v_players[v_current]);
+(v_danger=(await v_maxenemyrent(v_current)));
+(v_assets=(await v_liquidationvalue(v_current)));
+(v_msg=cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat("💡 CONSILIERUL • ",v_p.name),"\n\n"),"Cash: "),v_p.money)," $\n"),"Cea mai mare chirie adversă: "),v_danger)," $\n"),"Active lichidabile aprox.: "),v_assets)," $\n"),"Case la Bancă: "),v_housesbank)," | Hoteluri: "),v_hotelsbank),"\n\n"));
+if(eq(v_danger,0,false)){
+(v_msg=cat(v_msg,"🟢 Momentan nu există chirii adverse active."));
+}else{
+if((v_p.money<v_danger)){
+(v_msg=cat(v_msg,"🔴 Numerarul nu acoperă cea mai mare chirie adversă. Evită cheltuielile mari."));
+}else{
+if((v_p.money<(v_danger*1.5))){
+(v_msg=cat(v_msg,"🟠 Rezerva este fragilă. O investiție mare te poate pune în dificultate."));
+}else{
+(v_msg=cat(v_msg,"🟢 Rezerva este rezonabilă față de pericolul actual."));
+}
+}
+}
+(await v_msgbox(v_msg,"💡 Consilier"));
+}
+async function v_airiskreserve(v_pi="") {
+let v_danger="";
+
+(v_danger=(await v_maxenemyrent(v_pi)));
+if(eq(v_pi,2,false)){
+return (await v_max(350,(await v_round((v_danger*1.25)))));
+}
+if(eq(v_pi,3,false)){
+return (await v_max(250,(await v_round((v_danger*0.85)))));
+}
+return (await v_max(500,(await v_round((v_danger*1.5)))));
+}
+async function v_aistrategy(v_pi="") {
+let v_best="",v_cost="",v_danger="",v_i="",v_p="",v_s="";
+
+
+(v_p=v_players[v_pi]);
+(v_danger=(await v_maxenemyrent(v_pi)));
+for (let iter27 of entries(v_spaces,1)) { [v_s]=iter27;
+if((((await v_isownable(v_s))&&eq(v_s.owner,v_pi,false))&&v_s.mortgaged)){
+(v_cost=(await v_unmortgagecost(v_s)));
+if(((v_p.money-v_cost)>=(await v_airiskreserve(v_pi)))){
+((v_p.money-=v_cost),(v_s.mortgaged=false));
+(await v_addlog(cat(cat(cat(cat("🏦 ",v_p.name)," dezipotechează "),v_s.name),".")));
+}
+}
+}
+(v_best=0);
+for (let iter28 of entries(v_spaces,2)) { [v_i,v_s]=iter28;
+if(((((((eq(v_s.type,"PROPERTY",false)&&eq(v_s.owner,v_pi,false))&&(await v_ownsfullgroup(v_pi,v_s.group)))&&(!v_s.mortgaged))&&(v_s.houses<5))&&(await v_canbuildeven(v_i)))&&((v_p.money-v_s.housecost)>=(await v_airiskreserve(v_pi))))){
+(v_best=v_i);
+break;
+}
+}
+if(v_best){
+(v_s=v_spaces[v_best]);
+if((((v_s.houses<4)&&(v_housesbank>0))||(eq(v_s.houses,4,false)&&(v_hotelsbank>0)))){
+(v_p.money-=v_s.housecost);
+if(eq(v_s.houses,4,false)){
+((v_hotelsbank-=1),(v_housesbank+=4));
+}else{
+(v_housesbank-=1);
+}
+(v_s.houses+=1);
+(await v_addlog(cat(cat(cat(cat(cat(cat("🏗️ ",v_p.name)," construiește pe "),v_s.name),": "),(await v_buildinglabel(v_s.houses))),".")));
+}
+}
+}
+async function v_drawcard(v_pi="",v_chance="") {
+let v_c="",v_cards="",v_old="",v_target="",v_typ="",v_val="";
+
+(v_cards=(v_chance?arr(arr("MOVE",0,"Avansează la START."),arr("MONEY",50,"Banca îți plătește un dividend de 50 $."),arr("MONEY",(-15),"Plătește o taxă de 15 $."),arr("JAIL",0,"Du-te direct la închisoare."),arr("CARD",0,"Ieși gratis din închisoare."),arr("BACK",3,"Mergi înapoi 3 spații."),arr("MONEY",150,"Ai câștigat un premiu: 150 $."),arr("MONEY",(-50),"Plătește 50 $."),arr("MOVE",5,"Avansează la Gara de Nord."),arr("MONEY",100,"Primești 100 $."),arr("MONEY",(-100),"Plătește 100 $."),arr("MONEY",25,"Primești 25 $."),arr("MOVE",20,"Avansează la Parcare Gratuită."),arr("MONEY",(-25),"Taxă de reparații: 25 $."),arr("MONEY",75,"Primești 75 $."),arr("MONEY",(-20),"Plătește 20 $.")):arr(arr("MOVE",0,"Avansează la START."),arr("MONEY",200,"Eroare bancară în favoarea ta: 200 $."),arr("MONEY",(-50),"Taxă medicală: 50 $."),arr("MONEY",50,"Primești 50 $."),arr("JAIL",0,"Du-te direct la închisoare."),arr("CARD",0,"Ieși gratis din închisoare."),arr("MONEY",100,"Moștenești 100 $."),arr("MONEY",20,"Primești 20 $."),arr("MONEY",(-100),"Plătește 100 $."),arr("MONEY",100,"Primești 100 $."),arr("MONEY",(-50),"Plătește 50 $."),arr("MONEY",25,"Primești 25 $."),arr("MONEY",10,"Premiu: 10 $."),arr("MONEY",100,"Primești 100 $."),arr("MONEY",(-40),"Taxă: 40 $."),arr("MONEY",50,"Primești 50 $."))));
+(v_c=v_cards[(await v_random(1,v_cards.length))]);
+(await v_addlog(cat((v_chance?"🎴 ȘANSĂ: ":"📦 CUFĂR: "),v_c[3])));
+((v_typ=v_c[1]),(v_val=v_c[2]));
+if(eq(v_typ,"MONEY",false)){
+if((v_val>=0)){
+(v_players[v_pi].money+=v_val);
+}else{
+(await v_paytobank(v_pi,(-v_val),v_c[3]));
+}
+}else{
+if(eq(v_typ,"JAIL",false)){
+(await v_sendtojail(v_pi));
+}else{
+if(eq(v_typ,"CARD",false)){
+(v_players[v_pi].jailcard+=1);
+(await v_addlog(cat(cat("🎫 ",v_players[v_pi].name)," păstrează cartea.")));
+}else{
+if(eq(v_typ,"BACK",false)){
+(v_players[v_pi].pos=(await v_mod(((v_players[v_pi].pos-v_val)+v_spaces.length),v_spaces.length)));
+(await v_handlespace(v_pi,v_spaces[(v_players[v_pi].pos+1)],0));
+}else{
+if(eq(v_typ,"MOVE",false)){
+(v_target=v_val);
+(v_old=v_players[v_pi].pos);
+if((v_target<v_old)){
+(v_players[v_pi].money+=200);
+}
+(v_players[v_pi].pos=v_target);
+(await v_handlespace(v_pi,v_spaces[(v_target+1)],0));
+}
+}
+}
+}
+}
+}
+async function v_sendtojail(v_pi="") {
+
+(v_players[v_pi].pos=(await v_findjail()));
+(v_players[v_pi].jail=true);
+(v_players[v_pi].jailturns=0);
+(await v_addlog(cat(cat("🚔 ",v_players[v_pi].name)," este trimis(ă) la închisoare.")));
+}
+async function v_findjail() {
+let v_i="",v_s="";
+
+for (let iter29 of entries(v_spaces,2)) { [v_i,v_s]=iter29;
+if(eq(v_s.type,"JAIL",false)){
+return (v_i-1);
+}
+}
+return 10;
+}
+async function v_tradehuman(...unused) {
+let v_ans="";
+
+
+(v_negotiationattempts+=1);
+(v_negotiationhistory=cat(v_negotiationhistory,cat(cat(cat(AHKsys("a_now")," | "),v_players[v_current].name)," deschide NEGOCIAZĂ.\r\n")));
+(v_ans=(await v_msgbox("DA = vreau să CUMPĂR de la adversar\nNU = vreau să VÂND adversarului","🤝 Negociere","YesNoCancel Icon?")));
+if(eq(v_ans,"Cancel",false)){
+(v_negotiationhistory=cat(v_negotiationhistory,cat(AHKsys("a_now")," | Negociere anulată din meniul principal.\r\n")));
+return;
+}
+if(eq(v_ans,"Yes",false)){
+(v_negotiationhistory=cat(v_negotiationhistory,cat(AHKsys("a_now")," | Intenție: cumpărare de la adversar.\r\n")));
+(await v_humanbuytrade());
+}else{
+(v_negotiationhistory=cat(v_negotiationhistory,cat(AHKsys("a_now")," | Intenție: vânzare către adversar.\r\n")));
+(await v_humanselltrade());
+}
+}
+async function v_humanbuytrade() {
+let v_i="",v_opts="",v_refs="",v_s="";
+
+((v_opts=arr()),(v_refs=arr()));
+for (let iter30 of entries(v_spaces,2)) { [v_i,v_s]=iter30;
+if((((((await v_isownable(v_s))&&(v_s.owner>0))&&!eq(v_s.owner,v_current,false))&&eq(v_s.houses,0,false))&&(!v_s.mortgaged))){
+(await v_opts.push(cat(cat(v_s.name," — proprietar "),v_players[v_s.owner].name)));
+(await v_refs.push(v_i));
+}
+}
+if((!v_opts.length)){
+(await v_msgbox("Nicio proprietate adversă eligibilă.","Negociere"));
+return;
+}
+(await v_choosefromlist("🤝 Cumpără de la adversar",v_opts,(async (v_c)=>(await v_offertobuy(v_refs[v_c])))));
+}
+async function v_offertobuy(v_idx="") {
+let v_box="",v_offer="",v_owner="",v_s="";
+
+
+((v_s=v_spaces[v_idx]),(v_owner=v_s.owner));
+(v_box=(await v_inputbox(cat(cat("Cât oferi pentru ",v_s.name),"?"),"Oferta ta","w420 h160",v_s.price)));
+if(!eq(v_box.result,"OK",false)){
+(v_negotiationhistory=cat(v_negotiationhistory,cat(cat(cat(cat(cat(AHKsys("a_now")," | Cumpărare "),v_s.name)," de la "),v_players[v_owner].name),": ofertă anulată înainte de trimitere.\r\n")));
+return;
+}
+(v_offer=(await v_integerorzero(v_box.value)));
+(v_negotiationhistory=cat(v_negotiationhistory,cat(cat(cat(cat(cat(cat(cat(AHKsys("a_now")," | OFERTĂ CUMPĂRARE: "),v_s.name)," de la "),v_players[v_owner].name)," | oferit "),v_offer)," $.\r\n")));
+if(((v_offer<=0)||(v_offer>v_players[v_current].money))){
+(v_negotiationhistory=cat(v_negotiationhistory,cat(AHKsys("a_now")," | RESPINSĂ/INVALIDĂ: ofertă imposibilă financiar.\r\n")));
+return;
+}
+if(eq((await v_msgbox(cat(cat(cat(cat(cat(v_players[v_current].name," îți oferă "),v_offer)," $ pentru "),v_s.name),". Accepți să vinzi?"),cat("Decide ",v_players[v_owner].name),"YesNo Default2")),"Yes",false)){
+if((!(await v_advisorbeforespend(v_offer,cat("cumpărarea prin negociere a ",v_s.name),true)))){
+return;
+}
+(((v_players[v_current].money-=v_offer),(v_players[v_owner].money+=v_offer)),(v_s.owner=v_current));
+(v_negotiationhistory=cat(v_negotiationhistory,cat(cat(cat(cat(cat(AHKsys("a_now")," | ACCEPTATĂ: "),v_s.name)," cumpărată cu "),v_offer)," $.\r\n")));
+(await v_addlog(cat(cat(cat(cat(cat(cat(cat(cat("🤝 ",v_players[v_current].name)," cumpără "),v_s.name)," de la "),v_players[v_owner].name)," cu "),v_offer)," $.")));
+}else{
+(v_negotiationhistory=cat(v_negotiationhistory,cat(cat(cat(cat(cat(AHKsys("a_now")," | REFUZATĂ de "),v_players[v_owner].name),": "),v_offer)," $.\r\n")));
+(await v_msgbox(cat(v_players[v_owner].name," refuză oferta."),"Negociere"));
+}
+(await v_updategui());
+}
+async function v_humanselltrade() {
+let v_i="",v_opts="",v_refs="",v_s="";
+
+((v_opts=arr()),(v_refs=arr()));
+for (let iter31 of entries(v_spaces,2)) { [v_i,v_s]=iter31;
+if(((((await v_isownable(v_s))&&eq(v_s.owner,v_current,false))&&eq(v_s.houses,0,false))&&(!v_s.mortgaged))){
+(await v_opts.push(cat(cat(cat(v_s.name," ["),v_s.group),"]")));
+(await v_refs.push(v_i));
+}
+}
+if((!v_opts.length)){
+(await v_msgbox("Nicio proprietate eligibilă.","Negociere"));
+return;
+}
+(await v_choosefromlist("🤝 Vinde adversarului",v_opts,(async (v_c)=>(await v_choosebuyer(v_refs[v_c])))));
+}
+async function v_choosebuyer(v_idx="") {
+let v_i="",v_opts="",v_p="",v_refs="";
+
+((v_opts=arr()),(v_refs=arr()));
+for (let iter32 of entries(v_players,2)) { [v_i,v_p]=iter32;
+if((!eq(v_i,v_current,false)&&v_p.alive)){
+(await v_opts.push(cat(cat(cat(v_p.name," — cash "),v_p.money)," $")));
+(await v_refs.push(v_i));
+}
+}
+(await v_choosefromlist("Alege cumpărătorul",v_opts,(async (v_c)=>(await v_offersale(v_idx,v_refs[v_c])))));
+}
+async function v_offersale(v_idx="",v_buyer="") {
+let v_box="",v_price="",v_s="",v_strategic="";
+
+
+(v_s=v_spaces[v_idx]);
+(v_box=(await v_inputbox(cat(cat(cat(cat("Ce preț ceri lui ",v_players[v_buyer].name)," pentru "),v_s.name),"?"),"Preț de vânzare","w430 h160",(await v_round((v_s.price*1.4))))));
+if(!eq(v_box.result,"OK",false)){
+(v_negotiationhistory=cat(v_negotiationhistory,cat(cat(cat(cat(cat(AHKsys("a_now")," | Vânzare "),v_s.name)," către "),v_players[v_buyer].name),": prețul nu a fost trimis.\r\n")));
+return;
+}
+(v_price=(await v_integerorzero(v_box.value)));
+(v_negotiationhistory=cat(v_negotiationhistory,cat(cat(cat(cat(cat(cat(cat(AHKsys("a_now")," | OFERTĂ VÂNZARE: "),v_s.name)," către "),v_players[v_buyer].name)," | cerut "),v_price)," $.\r\n")));
+if((v_price<=0)){
+(v_negotiationhistory=cat(v_negotiationhistory,cat(cat(cat(AHKsys("a_now")," | RESPINSĂ/INVALIDĂ: preț "),v_price)," $.\r\n")));
+return;
+}
+(v_strategic=(await v_wouldcompletegroup(v_buyer,v_s)));
+if(v_strategic){
+if(!eq((await v_msgbox(cat(cat(cat(cat(cat(cat(cat(cat("🚨 CONSILIER: ",v_s.name)," îi completează lui "),v_players[v_buyer].name)," un grup! Va putea construi imediat.\n\n"),"Preț cerut: "),v_price)," $.\n"),"Continuăm negocierea?"),"💡 AVERTISMENT STRATEGIC","YesNo Icon!")),"Yes",false)){
+return;
+}
+}
+if(((v_price<=v_players[v_buyer].money)&&eq((await v_msgbox(cat(cat(cat(cat(cat(cat(cat(v_players[v_current].name," îți propune să cumperi "),v_s.name)," pentru "),v_price)," $. Ai "),v_players[v_buyer].money)," $. Accepți?"),cat("Decide ",v_players[v_buyer].name),"YesNo Default2")),"Yes",false))){
+if((!(await v_advisorbeforespend(v_price,cat("achiziția ",v_s.name),true,v_buyer)))){
+return;
+}
+(((v_players[v_buyer].money-=v_price),(v_players[v_current].money+=v_price)),(v_s.owner=v_buyer));
+(v_negotiationhistory=cat(v_negotiationhistory,cat(cat(cat(cat(cat(AHKsys("a_now")," | ACCEPTATĂ de "),v_players[v_buyer].name)," | preț "),v_price)," $.\r\n")));
+(await v_addlog(cat(cat(cat(cat(cat(cat(cat(cat("🤝 ",v_players[v_current].name)," vinde "),v_s.name)," lui "),v_players[v_buyer].name)," pentru "),v_price)," $.")));
+}else{
+(v_negotiationhistory=cat(v_negotiationhistory,cat(cat(cat(cat(cat(AHKsys("a_now")," | REFUZATĂ de "),v_players[v_buyer].name)," | cerut "),v_price)," $.\r\n")));
+(await v_msgbox("Tranzacția a fost refuzată sau fondurile sunt insuficiente.","Negociere"));
+}
+(await v_updategui());
+}
+async function v_wouldbreakimportantgroup(v_owner="",v_s="") {
+
+return (await v_ownsfullgroupignoringmortgage(v_owner,v_s.group));
+}
+async function v_savegamereport(v_winnername="") {
+let v_i="",v_owner="",v_p="",v_path="",v_s="",v_stamp="",v_status="",v_txt="";
+
+
+
+(v_stamp=(await v_formattime("","yyyyMMdd_HHmmss")));
+(v_path=cat(cat(cat(AHKsys("a_scriptdir"),"\\Raport_Monopoly_Duo_"),v_stamp),".txt"));
+(v_txt=cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat("RAPORT MONOPOLY ÎN DOI\r\n","========================================\r\n"),"Câștigător: "),v_winnername),"\r\n"),"Runda finală: "),v_roundno),"\r\n"),"Tentative/meniuri negociere în total: "),v_negotiationattempts),"\r\n"),"Tentative/meniuri vânzare clădiri în total: "),v_buildingsaleattempts),"\r\n\r\n"),"SITUAȚIA FINALĂ A JUCĂTORILOR\r\n"),"----------------------------------------\r\n"));
+for (let iter33 of entries(v_players,2)) { [v_i,v_p]=iter33;
+(v_txt=cat(v_txt,cat(cat(cat(cat(cat(v_p.name,": "),v_p.money)," $ | "),(v_p.alive?"ACTIV":"FALIT")),"\r\n")));
+}
+(v_txt=cat(v_txt,"\r\nPROPRIETĂȚI FINALE\r\n----------------------------------------\r\n"));
+for (let iter34 of entries(v_spaces,1)) { [v_s]=iter34;
+if((await v_isownable(v_s))){
+(v_owner=(v_s.owner?v_players[v_s.owner].name:"BANCA/LIBER"));
+(v_status=(v_s.mortgaged?"IPOTECAT":(await v_buildinglabel(v_s.houses))));
+(v_txt=cat(v_txt,cat(cat(cat(cat(cat(v_s.name," | "),v_owner)," | "),v_status),"\r\n")));
+}
+}
+(v_txt=cat(v_txt,cat(cat("\r\nISTORIC COMPLET NEGOCIERI\r\n","========================================\r\n"),(!eq(v_negotiationhistory,"",false)?v_negotiationhistory:"Nicio tentativă înregistrată.\r\n"))));
+(v_txt=cat(v_txt,cat(cat("\r\nISTORIC VÂNZĂRI / TENTATIVE VÂNZARE CLĂDIRI\r\n","========================================\r\n"),(!eq(v_buildingsalehistory,"",false)?v_buildingsalehistory:"Nicio tentativă înregistrată.\r\n"))));
+(v_txt=cat(v_txt,cat(cat("\r\nJURNAL COMPLET AL PARTIDEI\r\n","========================================\r\n"),v_logtext)));
+try{
+(await v_filedelete(v_path));
+}catch(_caught){
+
+}
+(await v_fileappend(v_txt,v_path,"UTF-8"));
+return v_path;
+}
+async function v_integerorzero(v_v="") {
+
+try{
+return (await v_integer(v_v));
+}catch(_caught){
+return 0;
+}
+}
+async function v_showrules(...unused) {
+
+(await v_msgbox(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(cat("REGULI PENTRU DOI\n\n","• Florentina și ChatGPT joacă pe rând, fără limită de timp.\n"),"• Dublă = încă o aruncare; 3 duble = închisoare.\n"),"• Închisoarea folosește chiar zarurile care te eliberează.\n"),"• Proprietatea refuzată intră la licitație.\n"),"• Gările cresc 25/50/100/200 $.\n"),"• Utilități: 4× sau 10× zarurile.\n"),"• Monopol fără clădiri = chirie de bază dublă.\n"),"• 32 case și 12 hoteluri, construcție/vânzare uniformă.\n"),"• Ipotecare și dezipotecare +10%.\n"),"• Cărți Șansă/Cufăr, inclusiv Ieși gratis din închisoare.\n"),"• Free Parking nu oferă jackpot.\n"),"• Faliment și transfer de active către creditor.\n"),"• Consilierul poate opri deciziile cu risc major până confirmi.\n\n"),"Notă: numele și valorile străzilor sunt ale ediției noastre custom."),"❓ Regulile jocului"));
+}
+async function v_updategui() {
+let v_board="",v_group="",v_groups="",v_i="",v_names="",v_owner="",v_p="",v_pos="",v_rent="",v_s="",v_status="";
+
+(v_names="");
+for (let iter35 of entries(v_players,2)) { [v_i,v_p]=iter35;
+if((v_i>1)){
+(v_names=cat(v_names,"    "));
+}
+(v_names=cat(v_names,cat(cat(cat(cat(cat(cat(v_p.icon," "),v_p.name),": "),v_p.money)," $"),(v_p.alive?"":" [ELIMINAT]"))));
+}
+(v_moneytext.text=v_names);
+(v_turntext.text=cat(cat(cat(cat(cat("👉 TURA: ",v_players[v_current].name),"    |    Runda "),v_roundno),"    |    "),(v_gameover?"Partidă încheiată":"Control manual • fără cronometru")));
+(v_pos="");
+for (let iter36 of entries(v_players,2)) { [v_i,v_p]=iter36;
+if((v_i>1)){
+(v_pos=cat(v_pos,"   |   "));
+}
+(v_pos=cat(v_pos,cat(cat(cat(v_p.name,": "),v_spaces[(v_p.pos+1)].name),(v_p.jail?" 🔒":""))));
+}
+(v_postext.text=v_pos);
+(v_board=cat(cat(cat(cat(cat(cat("TABLĂ / PROPRIETĂȚI\r\n","Banca: "),v_housesbank)," case | "),v_hotelsbank)," hoteluri\r\n"),"============================================================\r\n"));
+(v_groups=arr("MARO","BLEU","ROZ","PORTOCALIU","ROSU","GALBEN","VERDE","ALBASTRU","GARA","UTILITATI"));
+for (let iter37 of entries(v_groups,1)) { [v_group]=iter37;
+(v_board=cat(v_board,cat(cat("\r\n[",v_group),"]\r\n")));
+for (let iter38 of entries(v_spaces,1)) { [v_s]=iter38;
+if((((eq(v_s.type,"PROPERTY",false)||eq(v_s.type,"RAIL",false))||eq(v_s.type,"UTILITY",false))&&eq(v_s.group,v_group,false))){
+(v_owner=(v_s.owner?v_players[v_s.owner].name:"LIBER"));
+(v_status=(v_s.mortgaged?"IPOTECAT":(await v_buildinglabel(v_s.houses))));
+(v_rent=((v_s.owner&&(!v_s.mortgaged))?(await v_rentfor(v_s,7)):(eq(v_s.type,"PROPERTY",false)?v_s.rents[1]:0)));
+(v_board=cat(v_board,cat(cat(cat(cat(cat(cat(cat(cat(cat(cat(" • ",v_s.name)," | "),v_owner)," | "),v_status)," | preț "),v_s.price)," $"),(v_s.owner?cat(cat(" | chirie ",v_rent)," $"):"")),"\r\n")));
+}
+}
+}
+(v_boardbox.value=v_board);
+(v_logbox.value=v_logtext);
+(await v_sendmessage(0x115,7,0,v_logbox.hwnd));
+}
+async function v_addlog(v_text="") {
+
+
+(v_logtext=cat(v_logtext,cat(v_text,"\r\n")));
+if(((await v_strlen(v_logtext))>30000)){
+(v_logtext=(await v_substr(v_logtext,(-25000))));
+}
+if((await v_isset(v_logbox))){
+(v_logbox.value=v_logtext);
+(await v_sendmessage(0x115,7,0,v_logbox.hwnd));
+}
+if((await v_shouldnarrate(v_text))){
+(await v_narrateimportant((await v_cleanspeechtext(v_text))));
+}
+}
+async function v_shouldnarrate(v_text="") {
+let v_important="",v_prefix="";
+
+(v_important=arr("🎲 ","📍 ","🏠 ","🛒 ","💸 ","🏆 ","💀 ","🚔 ","🎉 ","🔨 ","🏗️ ","🏦 ","🤝 ","🎴 ","📦 ","🎫 ","🚨 ","⏸️ ","❌ "));
+for (let iter39 of entries(v_important,1)) { [v_prefix]=iter39;
+if(eq((await v_instr(v_text,v_prefix)),1,false)){
+return true;
+}
+}
+return false;
+}
+async function v_cleanspeechtext(v_text="") {
+let v_s="",v_symbols="";
+
+(v_symbols=arr("🎲","📍","🏠","🛒","💸","🏆","💀","🚔","🎉","🔨","🏗️","🏦","🤝","🎴","📦","🎫","🚨","👉","ℹ️","😎","🅿️","⏸️","❌"));
+for (let iter40 of entries(v_symbols,1)) { [v_s]=iter40;
+(v_text=(await v_strreplace(v_text,v_s,"")));
+}
+(v_text=(await v_strreplace(v_text,"$"," dolari")));
+(v_text=(await v_strreplace(v_text,"AI","inteligența artificială")));
+return (await v_trim(v_text));
+}
+async function v_speak(v_text="") {
+
+(await v_narrateimportant(v_text));
+}
+async function start(){
+(await v_setworkingdir(AHKsys("a_scriptdir")));
+(v_gameover=false);
+(v_current=1);
+(v_pendingproperty=0);
+(v_doublecount=0);
+(v_housesbank=32);
+(v_hotelsbank=12);
+(v_roundno=1);
+(v_logtext="");
+(v_negotiationhistory="");
+(v_buildingsalehistory="");
+(v_negotiationattempts=0);
+(v_buildingsaleattempts=0);
+(v_voice=0);
+(v_lastspeechtick=0);
+(v_ttsbusy=false);
+(v_players=arr(obj({"name":"Florentina","human":true,"money":1500,"pos":0,"jail":false,"jailturns":0,"jailcard":0,"alive":true,"icon":"👩"}),obj({"name":"ChatGPT","human":true,"money":1500,"pos":0,"jail":false,"jailturns":0,"jailcard":0,"alive":true,"icon":"🤖"})));
+(v_spaces=arr(obj({"name":"START","type":"START"}),(await v_makeproperty("Strada Castanilor",60,"MARO",50,arr(8,40,120,300,450,650))),obj({"name":"Cufărul Comunității","type":"CHEST"}),(await v_makeproperty("Strada Teiului",60,"MARO",50,arr(10,50,150,350,500,700))),obj({"name":"Taxă pe venit","type":"TAX","amount":200}),(await v_makerailroad("Gara de Nord")),(await v_makeproperty("Strada Lalelelor",100,"BLEU",80,arr(16,80,220,400,650,900))),obj({"name":"ȘANSĂ","type":"CHANCE"}),(await v_makeproperty("Strada Viorelelor",110,"BLEU",80,arr(18,90,240,430,680,950))),(await v_makeproperty("Bulevardul Primăverii",120,"BLEU",80,arr(20,100,260,460,720,1000))),obj({"name":"Închisoare / În vizită","type":"JAIL"}),(await v_makeproperty("Strada Pisicii Misty",140,"ROZ",100,arr(24,120,320,500,750,1050))),(await v_makeutility("Compania Electrică")),(await v_makeproperty("Aleea Trandafirilor",150,"ROZ",100,arr(26,130,340,530,780,1080))),(await v_makeproperty("Bulevardul Andrei",160,"ROZ",100,arr(28,140,360,560,820,1120))),(await v_makerailroad("Gara Obor")),(await v_makeproperty("Strada Portocalelor",180,"PORTOCALIU",120,arr(32,160,400,620,900,1200))),obj({"name":"Cufărul Comunității","type":"CHEST"}),(await v_makeproperty("Aleea Soarelui",190,"PORTOCALIU",120,arr(34,170,420,650,930,1230))),(await v_makeproperty("Piața Florilor",200,"PORTOCALIU",120,arr(36,180,450,680,960,1260))),obj({"name":"Parcare Gratuită","type":"FREE"}),(await v_makeproperty("Bulevardul Florentina",220,"ROSU",150,arr(40,200,500,750,1050,1350))),obj({"name":"ȘANSĂ","type":"CHANCE"}),(await v_makeproperty("Aleea Victoriei",230,"ROSU",150,arr(42,210,520,780,1080,1380))),(await v_makeproperty("Strada Libertății",240,"ROSU",150,arr(44,220,550,800,1100,1400))),(await v_makerailroad("Gara Basarab")),(await v_makeproperty("Bulevardul Unirii",260,"GALBEN",170,arr(48,240,600,850,1150,1450))),(await v_makeproperty("Strada Republicii",270,"GALBEN",170,arr(50,250,620,880,1180,1480))),(await v_makeutility("Compania de Apă")),(await v_makeproperty("Piața Centrală",280,"GALBEN",170,arr(52,260,650,900,1200,1500))),obj({"name":"Du-te la Închisoare","type":"GOJAIL"}),(await v_makeproperty("Strada Parcului",300,"VERDE",200,arr(56,280,700,950,1250,1600))),(await v_makeproperty("Bulevardul Carol",310,"VERDE",200,arr(58,290,720,980,1280,1650))),obj({"name":"Cufărul Comunității","type":"CHEST"}),(await v_makeproperty("Aleea Grădinii",320,"VERDE",200,arr(60,300,750,1000,1300,1700))),(await v_makerailroad("Gara Progresul")),obj({"name":"ȘANSĂ","type":"CHANCE"}),(await v_makeproperty("Bulevardul Regal",350,"ALBASTRU",220,arr(70,350,850,1150,1500,1900))),obj({"name":"Taxă de lux","type":"TAX","amount":100}),(await v_makeproperty("Piața de Smarald",400,"ALBASTRU",220,arr(80,400,900,1200,1600,2000)))));
+(v_mygui=(await v_gui("","Monopoly • Florentina și ChatGPT")));
+(await v_mygui.setfont("s10","Segoe UI"));
+(v_titletext=(await v_mygui.addtext("x20 y12 w1160 Center","🎲 FLORENTINA  vs.  CHATGPT 🎲")));
+(await v_titletext.setfont("s17 Bold"));
+(v_moneytext=(await v_mygui.addtext("x20 y50 w1160 Center","")));
+(v_turntext=(await v_mygui.addtext("x20 y82 w1160 Center","")));
+(await v_turntext.setfont("s11 Bold"));
+(v_postext=(await v_mygui.addtext("x20 y112 w1160 Center","")));
+(await v_mygui.addgroupbox("x20 y145 w300 h330","ACȚIUNI"));
+(v_rollbutton=(await v_mygui.addbutton("x40 y175 w260 h48","🎲 ARUNCĂ ZARURILE")));
+(await v_rollbutton.onevent("Click",v_rollhuman));
+(v_buybutton=(await v_mygui.addbutton("x40 y235 w125 h40 Hidden","🏠 CUMPĂRĂ")));
+(await v_buybutton.onevent("Click",v_buypending));
+(v_skipbutton=(await v_mygui.addbutton("x175 y235 w125 h40 Hidden","❌ NU CUMPĂR")));
+(await v_skipbutton.onevent("Click",v_declinepending));
+(v_buildbutton=(await v_mygui.addbutton("x40 y290 w125 h40","🏠 CONSTRUIEȘTE")));
+(await v_buildbutton.onevent("Click",v_buildhuman));
+(v_sellbuildbutton=(await v_mygui.addbutton("x175 y290 w125 h40","🧱 VINDE CLĂDIRE")));
+(await v_sellbuildbutton.onevent("Click",v_sellbuildinghuman));
+(v_mortgagebutton=(await v_mygui.addbutton("x40 y340 w125 h40","🏦 IPOTECI")));
+(await v_mortgagebutton.onevent("Click",v_mortgagemanager));
+(v_tradebutton=(await v_mygui.addbutton("x175 y340 w125 h40","🤝 NEGOCIAZĂ")));
+(await v_tradebutton.onevent("Click",v_tradehuman));
+(v_advisorbutton=(await v_mygui.addbutton("x40 y390 w125 h40","💡 CONSILIER")));
+(await v_advisorbutton.onevent("Click",v_showadvisor));
+(v_rulesbutton=(await v_mygui.addbutton("x175 y390 w125 h40","❓ REGULI")));
+(await v_rulesbutton.onevent("Click",v_showrules));
+(v_boardbox=(await v_mygui.addedit("x340 y145 w840 h330 ReadOnly VScroll -Wrap","")));
+(await v_boardbox.setfont("s9","Consolas"));
+(v_logbox=(await v_mygui.addedit("x20 y490 w1160 h260 ReadOnly VScroll","")));
+(await v_logbox.setfont("s9","Consolas"));
+(await v_mygui.onevent("Close",(async (...unused)=>(await v_exitapp()))));
+(await v_mygui.show("w1200 h775"));
+(await v_initvoice());
+(await v_addlog("🎲 Partidă locală în doi. Florentina începe. Fiecare joacă manual, fără cronometru."));
+(await v_addlog("La licitații și negocieri răspunde jucătorul indicat în fereastră."));
+(await v_addlog("🏦 Banca pornește cu 32 case și 12 hoteluri."));
+(await v_updategui());
+}
+
+function v_initvoice(){}
+function v_narrateimportant(s){say(s)}
+function mountMain(gui){
+ const wrap=el('div','duo-layout'),side=el('aside','duo-side'),body=el('section','duo-main'),status=el('div','card duo-status');status.append(el('h2','','Starea partidei'),v_moneytext.node,v_turntext.node,v_postext.node);side.append(status);
+ const actions=el('div','card');actions.append(el('h2','','Acțiuni'));const buttons=el('div','duo-actions');for(let c of [v_rollbutton,v_buybutton,v_skipbutton,v_buildbutton,v_sellbuildbutton,v_mortgagebutton,v_tradebutton,v_advisorbutton,v_rulesbutton])buttons.append(c.node);v_rollbutton.node.classList.add('primary');actions.append(buttons,el('div','actions-note','Ambii jucători sunt controlați manual. La licitații și negocieri, răspunde jucătorul indicat.'));side.append(actions);
+ const report=el('div','card report-tools');report.append(el('h2','','Jurnal și partidă'));let b=el('button','','Descarcă raportul actual');b.onclick=()=>v_savegamereport(v_gameover?'Partidă încheiată':'Partidă în curs').catch(fail);report.append(b);side.append(report);
+ const board=el('div','card'),head=el('div','row-flex');head.append(el('h2','','Harta proprietăților'),el('span','muted','40 de spații · în ordinea deplasării'));board.append(head,el('div','legend',''),el('div','board'));board.querySelector('.board').id='board';board.querySelector('.legend').id='bank';body.append(board);
+ const log=el('div','card duo-log');log.append(el('h2','','Jurnalul partidei'),v_logbox.node);body.append(log);wrap.append(side,body);gui.panel.replaceChildren(wrap);
+}
+const originalUpdate=v_updategui;
+v_updategui=async function(){await originalUpdate();const board=$('#board');if(!board)return;const colors={MARO:'#895e49',BLEU:'#7aa9cd',ROZ:'#d680b5',PORTOCALIU:'#e28e51',ROSU:'#c94a50',GALBEN:'#d1a329',VERDE:'#4c996b',ALBASTRU:'#4268ac',GARA:'#61727c',UTILITATI:'#688a8b'};board.replaceChildren();$('#bank').textContent='Banca: '+v_housesbank+' case · '+v_hotelsbank+' hoteluri';for(let [i,s] of entries(v_spaces,2)){let tile=el('div','tile');tile.style.setProperty('--color',colors[s.group]||'#c8d3cd');let top=el('div');top.append(el('div','tile-n',String(i-1).padStart(2,'0')+' · '+(s.group||({'START':'START','CHANCE':'Șansă','CHEST':'Cufăr','TAX':'Taxă','JAIL':'Vizită','FREE':'Parcare','GOJAIL':'Închisoare'})[s.type]||s.type)),el('div','tile-name',s.name));tile.append(top);let status='';if(s.price)status=s.price+' $ · '+(s.owner?v_players[s.owner].name:'Liberă');else if(s.amount)status=s.amount+' $';if(s.owner){status+=' · '+(s.mortgaged?'Ipotecată':s.houses===5?'Hotel':s.houses?s.houses+' case':'Teren');if(!s.mortgaged)status+=' · chirie '+await v_rentfor(s,7)+' $'}tile.append(el('div','tile-meta',status));let tokens=el('div','token-row');for(let [pi,p] of entries(v_players,2))if(p.pos===i-1&&p.alive){let token=el('span','token player'+pi,p.icon+' '+p.name+(p.jail?' 🔒':''));tokens.append(token);tile.classList.add('active')}tile.append(tokens);board.append(tile)}
+};
+window.gameTest={get players(){return v_players},get spaces(){return v_spaces},get current(){return v_current},get pending(){return v_pendingproperty},get state(){return {round:v_roundno,houses:v_housesbank,hotels:v_hotelsbank}},roll:v_rollhuman,buy:v_buypending,trade:v_tradehuman,update:v_updategui};
+
+start().catch(fail);</script></body></html>
