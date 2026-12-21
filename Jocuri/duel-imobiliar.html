@@ -2,10 +2,12 @@
 <html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Duel imobiliar — Orașul FNN</title><style>:root{color-scheme:light;--bg:#f4f6f7;--card:#fff;--ink:#172a2a;--muted:#607270;--line:#d7e1df;--accent:#176c59;--accentDark:#115344;font-family:Inter,Segoe UI,system-ui,sans-serif;font-size:16px}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink)}[hidden]{display:none!important}header.top{background:#173e36;color:#fff;padding:19px max(24px,calc((100vw - 1300px)/2));display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header h1{font-size:23px;margin:0;font-weight:720;letter-spacing:-.4px}header p{font-size:13px;color:#c9e2d9;margin:5px 0 0}.header-actions{display:flex;gap:8px;flex-wrap:wrap}header button{background:#214d43;border-color:#5a8277;color:white}header button:hover{background:#32685a}main{max-width:1340px;margin:22px auto;padding:0 20px 30px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 3px 14px #21372e09;padding:18px}.card h2{margin:0 0 12px;font-size:17px}.ctrl-text{white-space:pre-wrap;line-height:1.55}.bold{font-weight:700}.large{font-size:1.25rem;font-weight:700}.ctrl-group{font-weight:800;color:#33594b}.ctrl-button,button{font:inherit;font-weight:650;cursor:pointer;background:#fff;color:var(--ink);border:1px solid #cbd9d5;border-radius:9px;padding:11px 15px;line-height:1.35;text-align:center;transition:background .1s,border .1s}button:hover:not(:disabled){background:#e8f4ee;border-color:#438d7b}button:disabled{opacity:.42;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #e8aa38;outline-offset:2px}.primary,button.primary{background:var(--accent);border-color:var(--accent);color:white}.primary:hover:not(:disabled){background:var(--accentDark);color:white}textarea,input,select{font:inherit;border:1px solid #b9ccc6;border-radius:8px;background:#fff;color:var(--ink);padding:11px;width:100%}textarea{resize:vertical;line-height:1.5;font-size:14px;background:#f8faf9}select{max-width:100%}.muted{color:var(--muted);font-size:13px}.error{background:#ffe5e5;color:#761d1d;padding:12px;margin:8px 0;border-radius:8px}.overlay{position:fixed;inset:0;background:#0b211ab0;display:grid;place-items:center;z-index:100;padding:20px;overflow:auto}.dialog{width:min(640px,100%);background:#fff;border-radius:16px;box-shadow:0 12px 70px #0005;padding:24px;max-height:92vh;overflow:auto}.dialog h2{font-size:21px;margin:0 0 14px}.dialog-copy{white-space:pre-wrap;line-height:1.55;margin-bottom:16px}.dialog-buttons{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;margin-top:18px}.dialog-buttons button{min-width:94px}.chooser{padding:8px}.chooser option{padding:9px}.bank-dialog{width:min(1150px,100%);padding:20px}.bank-overlay{z-index:80}.bank-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}.bank-dialog .gui{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.bank-dialog .ctrl-text,.bank-dialog .ctrl-table{grid-column:1/-1}.bank-dialog .ctrl-table{overflow:auto;max-height:270px;border:1px solid var(--line);border-radius:8px}table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:left;padding:9px;border-bottom:1px solid var(--line)}th{background:#e6efeb;position:sticky;top:0}tr.selected{background:#d6f1e4}tr:focus{outline:2px solid #176c59}.bank-dialog .ctrl-ddl{grid-column:span 2}.statusline{margin:8px 0;white-space:pre-wrap;color:var(--muted)}.sim-layout{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:16px;align-items:start}.sim-main{display:grid;gap:15px}.sim-side{display:grid;gap:14px;position:sticky;top:16px}.metrics{display:grid;gap:10px}.metrics .ctrl-text{padding:12px;background:#f2f7f5;border:1px solid var(--line);border-radius:10px;font-size:14px}.sim-log textarea{height:320px;min-height:180px}.prompt{font-size:19px;font-weight:700;margin-bottom:12px}.options{display:grid;gap:9px}.options button{text-align:left;padding:12px 16px;min-height:48px}.options button:hover{background:#e5f2eb}.sim-side button{width:100%;margin:5px 0}.sim-side .ctrl-text{margin-top:5px}.duo-layout{display:grid;grid-template-columns:310px minmax(0,1fr);gap:16px;align-items:start}.duo-side{display:grid;gap:14px}.duo-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px}.duo-actions button:first-child{grid-column:1/-1}.duo-status{display:grid;gap:10px;margin-bottom:17px}.duo-status .ctrl-text{line-height:1.5}.duo-status .ctrl-text:nth-child(2){font-weight:750;color:#155f50}.duo-main{display:grid;gap:15px}.board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;max-height:590px;overflow:auto;padding-right:4px}.tile{border:1px solid var(--line);border-radius:9px;min-height:98px;padding:9px 10px 10px;background:#f9fbfa;border-top:5px solid var(--color,#c6d1cf);display:flex;flex-direction:column;justify-content:space-between;gap:5px}.tile.active{box-shadow:inset 0 0 0 2px #249a77;background:#ecf9f0}.tile-name{font-weight:700;font-size:13px;line-height:1.25}.tile-meta{font-size:12px;color:#51645e}.tile-n{font-size:11px;color:#6b8176}.token-row{display:flex;gap:4px;flex-wrap:wrap}.token{font-size:11px;font-weight:700;background:#e6e8f5;border:1px solid #bcc4e6;padding:3px 5px;border-radius:5px}.token.player1{background:#fce7d3;border-color:#e9b982}.duo-log textarea{height:290px}.legend{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 12px}.small{font-size:13px}.header-tag{font-size:12px;font-weight:600;letter-spacing:.1em;color:#bae0d5}.row-flex{display:flex;align-items:center;justify-content:space-between;gap:10px}.report-tools{display:grid;gap:8px}.actions-note{font-size:13px;color:#607270;line-height:1.4;margin-top:12px}
 @media(max-width:850px){.duo-layout,.sim-layout{grid-template-columns:1fr}.sim-side{position:static;grid-template-columns:1fr 1fr}.board{grid-template-columns:repeat(3,minmax(0,1fr));max-height:none}.duo-actions{grid-template-columns:repeat(3,1fr)}.duo-actions button:first-child{grid-column:1/-1}}@media(max-width:480px){main{padding:0 11px}header.top{padding:16px}.sim-side,.bank-dialog .gui{grid-template-columns:1fr}.bank-dialog .ctrl-ddl{grid-column:1}.duo-actions{grid-template-columns:1fr 1fr}.board{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.setup{max-width:640px;margin:12px auto;padding:24px}.setup label{display:block;font-weight:650;margin:15px 0 5px}.setup input,.setup select{width:100%;font:inherit;padding:12px;border:1px solid #8da49a;border-radius:8px;color:var(--ink);background:white}.setup fieldset{border:0;padding:0;margin:18px 0}.setup .primary{width:100%;margin-top:16px}.setup h2{font-size:24px}.setup p{line-height:1.55}.setup input:focus-visible,.setup select:focus-visible{outline:3px solid #176c59;outline-offset:2px}.duo-actions button:disabled{opacity:.55;cursor:not-allowed}</style><link rel="canonical" href="https://fnn.gnica430.workers.dev/Jocuri/duel-imobiliar">
+.setup{max-width:640px;margin:12px auto;padding:24px}.setup label{display:block;font-weight:650;margin:15px 0 5px}.setup input,.setup select{width:100%;font:inherit;padding:12px;border:1px solid #8da49a;border-radius:8px;color:var(--ink);background:white}.setup fieldset{border:0;padding:0;margin:18px 0}.setup .primary{width:100%;margin-top:16px}.setup h2{font-size:24px}.setup p{line-height:1.55}.setup input:focus-visible,.setup select:focus-visible{outline:3px solid #176c59;outline-offset:2px}.duo-actions button:disabled{opacity:.55;cursor:not-allowed}
+.voice-info{margin:0 0 16px;padding:12px 16px;background:#fff;border:1px solid var(--line);border-radius:12px;color:var(--ink);font-size:.92rem;line-height:1.55}.voice-info summary{cursor:pointer;font-weight:650;overflow-wrap:anywhere}.voice-info dl{display:grid;grid-template-columns:minmax(100px,auto) minmax(0,1fr);gap:5px 14px;margin:12px 0}.voice-info dt{font-weight:650}.voice-info dd{margin:0;overflow-wrap:anywhere}.voice-info p{margin:8px 0}.voice-info .voice-buttons{display:flex;flex-wrap:wrap;gap:8px}.voice-info button{font:inherit;padding:8px 12px}.voice-info summary:focus-visible,.voice-info button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}@media(max-width:480px){.voice-info{padding:10px 12px}.voice-info dl{grid-template-columns:1fr;gap:3px}.voice-info dd{margin-bottom:7px}}
+</style><link rel="canonical" href="https://fnn.gnica430.workers.dev/Jocuri/duel-imobiliar">
 </head>
 <body><header class="top"><div><h1>Duel imobiliar — Orașul FNN</h1><p>Solo cu Alex Imobiliar sau doi jucători locali · nu implică bani reali</p></div><div class="header-actions"><a href="/Jocuri/" style="color:inherit;font-weight:650;padding:10px 12px;border:1px solid #5a8277;border-radius:9px;text-decoration:none">← FNN Games</a><button id="speech" onclick="toggleAudio()">Narator: oprit</button><button onclick="dialog('Partidă nouă','Progresul curent va fi pierdut.',[['Da','Yes'],['Nu','No']]).then(v=>{if(v==='Yes')location.reload()})">Reîncepe</button></div></header>
-<noscript><p style="padding:20px">Acest joc are nevoie de JavaScript. <a href="/Jocuri/">Înapoi la FNN Games</a>.</p></noscript><main><div id="status" class="statusline" aria-live="polite"></div><div id="errors" aria-live="assertive"></div><div id="app"><div class="card">Alege modul de joc.</div></div></main>
+<noscript><p style="padding:20px">Acest joc are nevoie de JavaScript. <a href="/Jocuri/">Înapoi la FNN Games</a>.</p></noscript><main><details class="voice-info" id="voiceInfo"><summary id="voiceSummary">🔊 Vocea naratorului — se verifică…</summary><dl><dt>Nume voce</dt><dd id="voiceName">—</dd><dt>Limbă</dt><dd id="voiceLang">—</dd><dt>Tip serviciu</dt><dd id="voiceService">—</dd><dt>Furnizor</dt><dd id="voiceProvider">—</dd><dt>Identificator (voiceURI)</dt><dd id="voiceURI">—</dd><dt>Stare</dt><dd id="voiceStatus" role="status">Se verifică disponibilitatea vocilor.</dd></dl><p>Detaliile provin exclusiv din informațiile oferite de browser. Dacă furnizorul nu este declarat în nume sau identificator, nu îl putem stabili cu certitudine.</p><div class="voice-buttons"><button type="button" id="voiceRefresh">Verifică din nou</button><button type="button" id="voiceTest">Testează vocea</button></div></details><div id="status" class="statusline" aria-live="polite"></div><div id="errors" aria-live="assertive"></div><div id="app"><div class="card">Alege modul de joc.</div></div></main>
 <script>/* Browser runtime for the user's AHK2 scripts. Local-only; no external network requests. */
 const $=s=>document.querySelector(s), el=(tag,cls,txt)=>{const x=document.createElement(tag);if(cls)x.className=cls;if(txt!==undefined)x.textContent=txt;return x};
 const raw=Symbol('raw'), kind=Symbol('kind');
@@ -38,11 +40,107 @@ function v_datediff(a,b,u){return Math.floor((parseDate(a)-parseDate(b))/(({days
 function v_format(s,...args){let i=0;return str(s).replace(/\{(?:(\d+))?(?::([^}]+))?\}/g,(_,ix,spec='')=>{let v=args[ix?+ix-1:i++];if(spec.endsWith('f'))return (+v).toFixed(+(spec.match(/\.(\d+)/)||[])[1]||0);let width=parseInt(spec)||0;return str(v).padStart(width,spec[0]==='0'?'0':' ')})}
 function AHKsys(name){let n=new Date();return ({a_args:arr(),a_now:stamp(n),a_year:n.getFullYear(),a_hour:pad(n.getHours()),a_min:pad(n.getMinutes()),a_wday:n.getDay()+1,a_tickcount:Math.floor(performance.now()),a_scriptdir:'',a_desktop:'',a_temp:'',a_winDir:'',a_screeenwidth:screen.width,a_screenwidth:screen.width,a_screenheight:screen.height,a_timeidlephysical:0,a_iscritical:0})[name]??''}
 const v_setworkingdir=()=>{},v_critical=()=>{},v_getkeystate=()=>false,v_dllcall=()=>0,v_monitorgetcount=()=>1;
-let fast=false, audio=false, activeVoice=null;function say(s){if(!audio||!('speechSynthesis' in window))return;let voice=speechSynthesis.getVoices().find(v=>v.lang.toLowerCase().startsWith('ro'));let u=new SpeechSynthesisUtterance(str(s));u.lang='ro-RO';if(voice)u.voice=voice;u.rate=1.02;speechSynthesis.cancel();speechSynthesis.speak(u)}
-let finishSpeech=null;
-function stopReading(){if(finishSpeech){const f=finishSpeech;finishSpeech=null;f()}if(window.speechSynthesis)speechSynthesis.cancel()}
-function sayWait(s){if(!audio||!('speechSynthesis' in window))return Promise.resolve();stopReading();return new Promise(resolve=>{let done=false;const f=()=>{if(done)return;done=true;clearTimeout(timer);if(finishSpeech===f)finishSpeech=null;resolve()};let timer=setTimeout(f,Math.max(3000,Math.min(120000,str(s).length*100)));let u=new SpeechSynthesisUtterance(str(s));u.lang='ro-RO';let voices=speechSynthesis.getVoices();let voice=voices.find(v=>/andrei/i.test(v.name)&&v.lang.startsWith('ro'))||voices.find(v=>v.lang.toLowerCase().startsWith('ro'));if(voice)u.voice=voice;u.rate=1.02;u.onend=f;u.onerror=f;finishSpeech=f;speechSynthesis.speak(u)})}
-function toggleAudio(){audio=!audio;$('#speech').textContent=audio?'Narator: pornit':'Narator: oprit';if(!audio)stopReading()}
+
+let fast=false, audio=false, activeVoice=null;
+let finishSpeech=null, voiceRequest=0, voiceState='', voiceAttempted=false; 
+const voiceApi=()=>('speechSynthesis' in window && typeof SpeechSynthesisUtterance!=='undefined')?window.speechSynthesis:null;
+function listVoices(){
+ const api=voiceApi();
+ try{return api?Array.from(api.getVoices()||[]):[]}catch(e){return []}
+}
+function isRomanianVoice(v){return /^ro(?:[-_]|$)/i.test(String(v?.lang||''))}
+function chooseRomanianVoice(voices=listVoices()){
+ const ro=voices.filter(isRomanianVoice);
+ return ro.find(v=>/\bandrei\b/i.test(v.name))||ro.find(v=>v.default)||ro.find(v=>/^ro[-_]RO$/i.test(v.lang))||ro[0]||null;
+}
+function voiceProvider(v){
+ if(!v)return 'Nedeclarat de browser';
+ const text=String(v.name||'')+' '+String(v.voiceURI||'');
+ const candidates=[['Google',/\bgoogle\b/i],['Samsung',/\bsamsung\b/i],['Microsoft',/\bmicrosoft\b/i],['Apple',/\bapple\b/i],['Mozilla',/\bmozilla\b/i],['eSpeak',/\bespeak(?:[- ]ng)?\b/i],['Vocalizer',/\bvocalizer\b/i],['Amazon',/\bamazon\b/i],['Nuance',/\bnuance\b/i]].filter(([,re])=>re.test(text)).map(([name])=>name);
+ return candidates.length===1?candidates[0]+' (indiciu din nume/identificator, nu verificare independentă)':candidates.length>1?'Ambiguu: '+candidates.join(', '):'Necunoscut — browserul nu declară furnizorul';
+}
+function voiceText(id,value){const node=document.getElementById(id);if(node)node.textContent=value}
+function renderVoiceInfo(){
+ const api=voiceApi(), voices=listVoices(), planned=chooseRomanianVoice(voices);
+ const v=voiceAttempted?activeVoice:planned;
+ const status=voiceState||(api?(planned?'Vocea care va fi solicitată la următoarea narațiune.':voices.length?'Nu este listată nicio voce română; browserul poate încerca vocea implicită.':'Lista vocilor nu este încă disponibilă. Reîncearcă sau testează vocea.'):'Browserul nu oferă sinteză vocală.');
+ voiceText('voiceSummary','🔊 Vocea naratorului — '+(v?(v.name||'Fără nume')+' ('+(v.lang||'limbă nespecificată')+')':'neidentificată'));
+ voiceText('voiceName',v?v.name||'Nedeclarat':'Nedeclarat / voce implicită');
+ voiceText('voiceLang',v?v.lang||'Nedeclarată':'ro-RO solicitată; limba efectivă nu este confirmată');
+ voiceText('voiceService',v?v.localService===true?'Local, conform browserului':v.localService===false?'Serviciu la distanță, conform browserului':'Nedeclarat':'Necunoscut');
+ voiceText('voiceProvider',voiceProvider(v));
+ voiceText('voiceURI',v?v.voiceURI||'Nedeclarat':'Nedeclarat');
+ voiceText('voiceStatus',status);
+ const test=document.getElementById('voiceTest');if(test)test.disabled=!api||Boolean(api.speaking||api.pending);
+}
+function prepareUtterance(s,token){
+ const api=voiceApi();
+ const u=new SpeechSynthesisUtterance(str(s));
+ const selected=chooseRomanianVoice();
+ u.lang='ro-RO';if(selected)u.voice=selected;
+ u.rate=1.02; activeVoice=selected;voiceAttempted=true;
+ voiceState=selected?'Voce solicitată explicit browserului.':'Vocea română nu este listată; browserul decide vocea implicită (identitatea nu este disponibilă).';
+ renderVoiceInfo();
+ u.onstart=()=>{
+  if(token!==voiceRequest)return;
+  // Browser may expose voice after start; otherwise do not guess actual fallback.
+  activeVoice=u.voice||selected||null;
+  voiceState=activeVoice?'Narațiune pornită cu vocea declarată de browser.':'Narațiune pornită; vocea efectivă nu este declarată de browser.';
+  renderVoiceInfo();
+ };
+ return u;
+}
+function voiceResult(token,error){
+ if(token!==voiceRequest)return;
+ voiceState=error?'Redarea vocii a raportat o eroare: '+String(error):activeVoice?'Ultima voce solicitată pentru narațiune.':'Ultima narațiune a folosit vocea implicită neidentificată.';
+ renderVoiceInfo();setTimeout(renderVoiceInfo,0);
+}
+function say(s,preview=false){
+ const api=voiceApi();if((!audio&&!preview)||!api)return;
+ stopReading();
+ const token=++voiceRequest;
+ try{
+  const u=prepareUtterance(s,token);
+  u.onend=()=>voiceResult(token,null);
+  u.onerror=e=>voiceResult(token,e.error||'necunoscută');
+  api.speak(u);
+  renderVoiceInfo();
+ }catch(e){voiceResult(token,e.message||'eroare')}
+}
+function stopReading(){
+ ++voiceRequest;
+ if(finishSpeech){const f=finishSpeech;finishSpeech=null;f()}
+ const api=voiceApi();if(api)api.cancel();
+ activeVoice=null;voiceAttempted=false;voiceState='';renderVoiceInfo();
+}
+function sayWait(s){
+ const api=voiceApi();if(!audio||!api)return Promise.resolve();
+ stopReading();
+ const token=++voiceRequest;
+ return new Promise(resolve=>{
+  let done=false;
+  const f=(error=null)=>{if(done)return;done=true;clearTimeout(timer);if(finishSpeech===f)finishSpeech=null;voiceResult(token,error);resolve()};
+  let timer=setTimeout(()=>f('timpul de așteptare a expirat'),Math.max(3000,Math.min(120000,str(s).length*100)));
+  finishSpeech=f;
+  try{const u=prepareUtterance(s,token);u.onend=()=>f();u.onerror=e=>f(e.error||'necunoscută');api.speak(u);renderVoiceInfo()}catch(e){f(e.message||'eroare')}
+ });
+}
+function toggleAudio(){
+ audio=!audio;$('#speech').textContent=audio?'Narator: pornit':'Narator: oprit';
+ if(!audio)stopReading();else renderVoiceInfo();
+}
+function initVoiceInfo(){
+ const api=voiceApi();
+ const refresh=document.getElementById('voiceRefresh'),test=document.getElementById('voiceTest');
+ if(refresh)refresh.addEventListener('click',()=>{if(!api?.speaking&&!api?.pending){activeVoice=null;voiceAttempted=false;voiceState=''}renderVoiceInfo()});
+ if(test)test.addEventListener('click',()=>{if(!api?.speaking&&!api?.pending)say('Salut! Sunt naratorul jocurilor FNN. Aceasta este vocea mea în limba română.',true)});
+ if(api?.addEventListener)api.addEventListener('voiceschanged',()=>{if(!api.speaking&&!api.pending){activeVoice=null;voiceAttempted=false;voiceState=''}renderVoiceInfo()});
+ renderVoiceInfo();
+ // Unele browsere mobile furnizează lista cu întârziere.
+ if(api){setTimeout(renderVoiceInfo,500);setTimeout(renderVoiceInfo,2000)}
+}
+initVoiceInfo();
+
 let v_sleep=ms=>new Promise(r=>setTimeout(r,fast?Math.min(3,ms):Math.min(120,ms)));
 function v_settimer(fn,ms){if(ms<0)setTimeout(()=>Promise.resolve(fn()).catch(fail),-ms)}
 function fail(e){console.error(e);let b=el('div','error','A apărut o eroare în versiunea web: '+(e?.message||e));$('#errors').append(b)}
