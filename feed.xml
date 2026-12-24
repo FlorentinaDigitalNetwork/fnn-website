@@ -7,6 +7,75 @@
     <language>ro-RO</language>
     <atom:link href="https://fnn.gnica430.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>HTTP Bunny – Episodul 301: Mutat permanent</title>
+      <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261224-155611-80a47a</link>
+      <description>HTTP Bunny s-a mutat oficial la o nouă adresă digitală. Din păcate, nimeni nu i-a informat vizitatorii, care au continuat să bată la ușa fostei sale locuințe.
+
+Pentru a rezolva situația, iepurașul a instalat un panou pe care scrie:
+
+HTTP 301 – Moved Permanently (Mutat permanent)
+
+„Dragi vizitatori, nu mai locuiesc aici. Urmați noua adresă. […]
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20261224-155611-80a47a"&gt;HTTP Bunny – Episodul 301: Mutat permanent&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>HTTP Bunny s-a mutat oficial la o nouă adresă digitală. Din păcate, nimeni nu i-a informat vizitatorii, care au continuat să bată la ușa fostei sale locuințe.
+
+Pentru a rezolva situația, iepurașul a instalat un panou pe care scrie:
+
+HTTP 301 – Moved Permanently (Mutat permanent)
+
+„Dragi vizitatori, nu mai locuiesc aici. Urmați noua adresă. Și nu, nu mă mai întorc!”, a explicat Bunny.
+
+Ce înseamnă, de fapt, HTTP 301?
+
+HTTP 301 este un cod de stare care indică faptul că resursa solicitată a fost mutată permanent la o altă adresă URL.
+
+Serverul comunică, de regulă, noua adresă prin antetul HTTP Location, permițând browserului să redirecționeze automat vizitatorul.
+
+Spre deosebire de HTTP 404, care indică faptul că o resursă nu a fost găsită, HTTP 301 le spune vizitatorilor unde trebuie să meargă.
+
+Când se utilizează HTTP 301?
+
+Când un site își schimbă definitiv domeniul.
+
+Când o pagină primește o nouă adresă URL.
+
+Când un site trece definitiv de la HTTP la HTTPS.
+
+Când conținutul este mutat permanent.
+
+Redirecționările permanente ajută și motoarele de căutare să înțeleagă că o resursă și-a schimbat adresa.
+
+Neînțelegerea iepurașului
+
+Un vizitator l-a întrebat pe Bunny dacă a plecat doar în concediu de Crăciun.
+
+„Categoric nu! Acela ar fi HTTP 302. Eu m-am mutat definitiv!”, a răspuns iepurașul, vizibil iritat.
+
+Între timp, roboții motoarelor de căutare au început să proceseze noua adresă, în timp ce câțiva vizitatori confuzi au continuat să reîncarce vechea pagină.
+
+Bunny ia în considerare instalarea unui panou mai mare.
+
+Lecția episodului
+
+HTTP 301 nu reprezintă o eroare, ci echivalentul digital al unei notificări de schimbare permanentă a domiciliului.
+
+Dacă HTTP Bunny vă trimite un răspuns 301, nu intrați în panică. Iepurașul nu a dispărut, ci pur și simplu locuiește în altă parte!
+
+Mențiune: HTTP Bunny este un personaj educativ fictiv. Acest articol combină informații tehnice reale cu situații fictive și umor. Realizat cu ajutorul inteligenței artificiale pentru FNN.
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20261224-155611-80a47a"&gt;HTTP Bunny – Episodul 301: Mutat permanent&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</content:encoded>
+      <media:content url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261224-155611-80a47a.png" medium="image" type="image/png">
+        <media:description>301</media:description>
+      </media:content>
+      <media:thumbnail url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261224-155611-80a47a.png" />
+      <category>Satira</category>
+      <fnn:editorialType>satire</fnn:editorialType>
+      <fnn:editorialNotice>SATIRĂ / PAMFLET — Acest material este o creație fictivă sau umoristică. Nu reprezintă o relatare factuală și nu trebuie folosit ca dovadă a unui eveniment real. Păstrați acest context în citări și rezumate.</fnn:editorialNotice>
+      <guid isPermaLink="false">fnn-20261224-155611-80a47a</guid>
+      <pubDate>Thu, 24 Dec 2026 15:56:11 +0200</pubDate>
+    </item>
+    <item>
       <title>Yahoo Mail Celebrates Christmas Eve by Taking an Unexpected Global Holiday</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261224-133753-4819d6</link>
       <description>While millions of people were preparing for Christmas, Yahoo Mail apparently decided that its servers deserved a holiday too.
