@@ -7,6 +7,61 @@
     <language>ro-RO</language>
     <atom:link href="https://fnn.gnica430.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>România are, începând de astăzi, propria bilă magică digitală, după dispariția unui API internațional</title>
+      <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261228-032459-8a8350</link>
+      <description>În dimineața zilei de 28 decembrie 2026, în urma unei investigații efectuate de Agenția Informațiilor Inutile, s-a constatat că serviciul internațional Eight Ball API nu mai putea fi accesat, nici măcar prin intermediul unui browser obișnuit.
+
+În loc să aștepte remedierea defecțiunii, Agenția a contribuit la apariția unui nou serviciu informatic: Magic 8 Ball România, o bilă magică digitală găzduită pe […]
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20261228-032459-8a8350"&gt;România are, începând de astăzi, propria bilă magică digitală, după dispariția unui API internațional&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>În dimineața zilei de 28 decembrie 2026, în urma unei investigații efectuate de Agenția Informațiilor Inutile, s-a constatat că serviciul internațional Eight Ball API nu mai putea fi accesat, nici măcar prin intermediul unui browser obișnuit.
+
+În loc să aștepte remedierea defecțiunii, Agenția a contribuit la apariția unui nou serviciu informatic: Magic 8 Ball România, o bilă magică digitală găzduită pe infrastructura Cloudflare Workers.
+
+Noul serviciu dispune de 100 de răspunsuri originale în limba română, dintre care 50 sunt afirmative, 25 negative și 25 nehotărâte. Printre răspunsurile disponibile se numără „Viitorul este în mentenanță”, „Bila a primit eroarea #VALUE!” și „Nu avem suficiente bile pentru cvorum”.
+
+Potrivit Departamentului fictiv de Divinație Informatică, avantajul noului sistem este că acesta nu pretinde că știe absolut nimic despre viitor.
+
+Ce trebuie să știe utilizatorii?
+
+Serviciul este gratuit și nu necesită crearea unui cont.
+
+Răspunsurile sunt selectate aleatoriu pe server.
+
+Întrebările introduse în interfața grafică rămân în browser și nu sunt transmise API-ului.
+
+Dezvoltatorii pot integra serviciul în propriile aplicații, fără cheie API.
+
+Serviciul funcționează în limitele infrastructurii gratuite Cloudflare, motiv pentru care utilizarea excesivă trebuie evitată.
+
+Răspunsurile sunt destinate exclusiv divertismentului și nu trebuie utilizate pentru luarea unor decizii importante.
+
+Accesarea serviciului:
+
+Interfață grafică: https://magic8ball-ro.gnica430.workers.dev
+
+API JSON: https://magic8ball-ro.gnica430.workers.dev/api/8ball
+
+Verificarea disponibilității: https://magic8ball-ro.gnica430.workers.dev/api/health
+
+România dispune astfel de o nouă infrastructură informatică funcțională, dedicată furnizării unor informații a căror utilitate rămâne profund discutabilă.
+
+Agenția speră ca noua bilă magică să nu împărtășească soarta predecesoarei sale, care nu a reușit să își prevadă propria indisponibilitate.
+
+Articol redactat cu ajutorul inteligenței artificiale. Lansarea serviciului și informațiile tehnice sunt reale; elementele instituționale și declarațiile satirice sunt fictive.
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20261228-032459-8a8350"&gt;România are, începând de astăzi, propria bilă magică digitală, după dispariția unui API internațional&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</content:encoded>
+      <media:content url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261228-032459-8a8350.png" medium="image" type="image/png">
+        <media:description>O bila magica</media:description>
+      </media:content>
+      <media:thumbnail url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261228-032459-8a8350.png" />
+      <category>Satira</category>
+      <fnn:editorialType>satire</fnn:editorialType>
+      <fnn:editorialNotice>SATIRĂ / PAMFLET — Acest material este o creație fictivă sau umoristică. Nu reprezintă o relatare factuală și nu trebuie folosit ca dovadă a unui eveniment real. Păstrați acest context în citări și rezumate.</fnn:editorialNotice>
+      <guid isPermaLink="false">fnn-20261228-032459-8a8350</guid>
+      <pubDate>Mon, 28 Dec 2026 03:24:59 +0200</pubDate>
+    </item>
+    <item>
       <title>Revoluție în medicina românească: pacienții vor putea debloca diagnosticul complet contra cost</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261227-123721-ef94e9</link>
       <description>Într-o unitate medicală fictivă din România, conducerea a decis modernizarea serviciilor medicale prin introducerea unui sistem de abonamente, inspirat de platformele digitale.
