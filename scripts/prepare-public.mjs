@@ -10,7 +10,7 @@ const required = [
   'rss.html', 'feed.xml', 'robots.txt', 'sitemap.xml', 'search-index.json',
   'BingSiteAuth.xml', 'googledc3f9f1bb90e47ae.html',
   'Jocuri/index.html', 'Jocuri/duel-imobiliar.html', 'Jocuri/simulator-piata-muncii.html',
-  'Muzeu/primul-excel-2015.xls'
+  'Muzeu/primul-excel-2015.xls', 'fnn-party.js', 'fnn-party.mp3'
 ];
 const optional = ['FNN Logo.png', 'FNN coperta.png', '404.html'];
 const publicPath = p => required.includes(p) || optional.includes(p) ||
@@ -45,5 +45,17 @@ for (const p of selected) {
   if (!fs.lstatSync(src).isFile()) throw new Error('Not a regular asset: ' + p);
   fs.mkdirSync(path.dirname(dst), { recursive: true });
   fs.copyFileSync(src, dst);
+}
+// Temporary celebration is injected into public page copies, never the editorial sources.
+const partyPages = p => /^(?:index|arhiva|despre|muzeu|api-uri|rss)\.html$/.test(p) ||
+  /^Articole\/[A-Za-z0-9_-]+\.html$/.test(p);
+for (const p of selected) {
+  if (!partyPages(p)) continue;
+  const target = path.join(out, p);
+  const html = fs.readFileSync(target, 'utf8');
+  if (!/<\/body\s*>/i.test(html)) throw new Error('Missing closing body: ' + p);
+  if (!html.includes('/fnn-party.js')) {
+    fs.writeFileSync(target, html.replace(/<\/body\s*>/i, '<script src="/fnn-party.js" defer></script>\n</body>'));
+  }
 }
 console.log('FNN: ' + selected.size + ' public assets; ' + urls.length + ' sitemap pages validated.');
