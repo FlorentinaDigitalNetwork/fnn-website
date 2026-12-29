@@ -7,6 +7,43 @@
     <language>ro-RO</language>
     <atom:link href="https://fnn.gnica430.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>FNN intră în era vizibilității digitale: indexat de Bing, primul la căutarea propriului nume și citat de inteligența artificială</title>
+      <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261229-182729-5f1d68</link>
+      <description>EDIȚIE SPECIALĂ — 29 decembrie 2026. Astăzi nu este satiră. Florentina's National Network sărbătorește prima confirmare oficială de indexare în Bing, la doar două luni și patru zile de la lansare.
+
+După zile de verificări tehnice, configurarea sitemap-ului și implementarea IndexNow, Bing Webmaster Tools a confirmat pentru pagina principală: „Indexed successfully — URL can appear on Bing”. […]
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20261229-182729-5f1d68"&gt;FNN intră în era vizibilității digitale: indexat de Bing, primul la căutarea propriului nume și citat de inteligența artificială&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>EDIȚIE SPECIALĂ — 29 decembrie 2026. Astăzi nu este satiră. Florentina's National Network sărbătorește prima confirmare oficială de indexare în Bing, la doar două luni și patru zile de la lansare.
+
+După zile de verificări tehnice, configurarea sitemap-ului și implementarea IndexNow, Bing Webmaster Tools a confirmat pentru pagina principală: „Indexed successfully — URL can appear on Bing”. Raportul indică descoperirea la 28 decembrie 2026 și accesarea cu succes a paginii.
+
+În seara de 29 decembrie, o căutare după numele publicației a afișat FNN pe primul loc în rezultatele Bing, înaintea celorlalte rezultate vizibile. Acest clasament este cel observat la momentul verificării și poate varia.
+
+Surpriza a continuat în modul de inteligență artificială al Bing: răspunsul generat despre FNN a descris caracterul satiric al publicației, arhiva, fluxul RSS, API-urile, jocurile și Muzeul minunilor FNN. Printre subiectele menționate se numără chiar recuperarea primului proiect Excel al fondatoarei. Site-ul a fost indicat ca referință, iar răspunsul a precizat că materialele fictive trebuie tratate ca satiră, nu ca informații reale.
+
+Toate acestea au avut loc fără achiziționarea unui domeniu propriu, publicația fiind găzduită prin Cloudflare Workers. În aceeași zi a fost modernizată și infrastructura de publicare prin integrarea GitHub cu Cloudflare, cu sprijinul ChatGPT.
+
+De la trei celule într-un Excel din 2015 la o publicație digitală, 11 ani mai târziu: cine ar fi anticipat o asemenea evoluție? Această ediție specială este însoțită de trei capturi autentice, decupate pentru a elimina elementele personale și zonele inutile.
+
+Confirmarea privește pagina principală, nu toate articolele. O citare într-un răspuns AI nu garantează citări ulterioare, iar rapoartele de trafic nu indicau încă impresii. Redacția va continua monitorizarea.
+
+Mulțumim cititorilor și asistentului ChatGPT pentru contribuția la dezvoltarea tehnică a FNN. Astăzi chiar sărbătorim!
+
+Articol realizat cu asistența inteligenței artificiale, pe baza unor evenimente și dovezi autentice.
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20261229-182729-5f1d68"&gt;FNN intră în era vizibilității digitale: indexat de Bing, primul la căutarea propriului nume și citat de inteligența artificială&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</content:encoded>
+      <media:content url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261229-182729-5f1d68.png" medium="image" type="image/png">
+        <media:description>Bing Webmaster Tools confirmă indexarea paginii principale FNN.</media:description>
+      </media:content>
+      <media:thumbnail url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261229-182729-5f1d68.png" />
+      <category>Editorial</category>
+      <fnn:editorialType>editorial</fnn:editorialType>
+      <fnn:editorialNotice>FNN — Material editorial. Consultați categoria și conținutul pentru a stabili natura și sursele informațiilor.</fnn:editorialNotice>
+      <guid isPermaLink="false">fnn-20261229-182729-5f1d68</guid>
+      <pubDate>Tue, 29 Dec 2026 18:27:29 +0200</pubDate>
+    </item>
+    <item>
       <title>FNN își modernizează infrastructura digitală după descoperirea unui Excel din 2015 cu trei celule completate</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261229-180721-ecd27a</link>
       <description>29 decembrie 2026 — Florentina's National Network încheie anul cu o modernizare tehnologică neașteptată, declanșată, în mod absolut incredibil, de recuperarea unui document Excel realizat de fondatoarea publicației pe vremea liceului.
