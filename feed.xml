@@ -7,6 +7,49 @@
     <language>ro-RO</language>
     <atom:link href="https://fnn.gnica430.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>FNN își modernizează infrastructura digitală după descoperirea unui Excel din 2015 cu trei celule completate</title>
+      <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261229-180721-ecd27a</link>
+      <description>29 decembrie 2026 — Florentina's National Network încheie anul cu o modernizare tehnologică neașteptată, declanșată, în mod absolut incredibil, de recuperarea unui document Excel realizat de fondatoarea publicației pe vremea liceului.
+
+Fișierul, salvat ultima dată la 30 septembrie 2015 și recuperat din arhiva Yahoo Mail cu ajutorul ChatGPT, conține trei informații de o importanță istorică incontestabilă: „Gabita”, „cls 10” și „fara nume”. […]
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20261229-180721-ecd27a"&gt;FNN își modernizează infrastructura digitală după descoperirea unui Excel din 2015 cu trei celule completate&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>29 decembrie 2026 — Florentina's National Network încheie anul cu o modernizare tehnologică neașteptată, declanșată, în mod absolut incredibil, de recuperarea unui document Excel realizat de fondatoarea publicației pe vremea liceului.
+
+Fișierul, salvat ultima dată la 30 septembrie 2015 și recuperat din arhiva Yahoo Mail cu ajutorul ChatGPT, conține trei informații de o importanță istorică incontestabilă: „Gabita”, „cls 10” și „fara nume”. Celelalte două foi de calcul sunt goale.
+
+Documentul original a devenit oficial exponatul 002 al Muzeului minunilor FNN și poate fi descărcat gratuit de vizitatori, fără modificări ulterioare.
+
+Însă descoperirea a avut consecințe tehnologice pe care nimeni nu le anticipase.
+
+Pentru a facilita publicarea exponatului, fondatoarea FNN și ChatGPT au implementat integrarea dintre GitHub și Cloudflare Workers. Astfel, modificările efectuate în depozitul oficial al publicației pot fi publicate automat, fără încărcarea manuală a arhivelor ZIP.
+
+Prima publicare automată s-a încheiat cu succes în doar un minut și 18 secunde, după verificarea a 392 de fișiere publice și a celor 198 de pagini din sitemap.
+
+Totodată, a fost dezvoltată versiunea 3.53 a FNN Publisher, care introduce verificarea diferențelor dintre fișierele locale și cele din GitHub, detectarea conflictelor și posibilitatea publicării directe, după confirmarea utilizatorului.
+
+Fondatoarea va putea astfel utiliza mai rar FNN Manager, solicitând intervenții tehnice direct asistentului AI, fără a renunța la controlul editorial asupra publicației.
+
+Departamentul fictiv de arheologie digitală al FNN investighează în continuare ce intenționa autoarea să introducă în celula A4, însă, după 11 ani, misterul rămâne nerezolvat.
+
+Ironia zilei: trei celule completate în Excel în 2015 au contribuit, unsprezece ani mai târziu, la modernizarea infrastructurii unei întregi publicații online.
+
+Exponatul poate fi vizitat la: https://fnn.gnica430.workers.dev/muzeu#002-primul-excel
+
+Articol realizat cu ajutorul inteligenței artificiale. Evenimentele tehnologice relatate sunt reale, iar pasajele umoristice sunt satirice.
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20261229-180721-ecd27a"&gt;FNN își modernizează infrastructura digitală după descoperirea unui Excel din 2015 cu trei celule completate&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</content:encoded>
+      <media:content url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261229-180721-ecd27a.png" medium="image" type="image/png">
+        <media:description>Un tabel cu trei celule din 2015 expus în muzeul FNN, conectat la servere moderne printr-un cablu luminos, alături de un robot AI.</media:description>
+      </media:content>
+      <media:thumbnail url="https://fnn.gnica430.workers.dev/Imagini/fnn-20261229-180721-ecd27a.png" />
+      <category>Editorial</category>
+      <fnn:editorialType>editorial</fnn:editorialType>
+      <fnn:editorialNotice>FNN — Material editorial. Consultați categoria și conținutul pentru a stabili natura și sursele informațiilor.</fnn:editorialNotice>
+      <guid isPermaLink="false">fnn-20261229-180721-ecd27a</guid>
+      <pubDate>Tue, 29 Dec 2026 18:07:21 +0200</pubDate>
+    </item>
+    <item>
       <title>Incident la un curs OIVPD: o cursantă descoperă că răspunsul corect nu se află printre variantele oferite</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261229-162832-7f3a4e</link>
       <description>Un exercițiu aparent banal privind partajarea documentelor electronice a provocat o situație neobișnuită în cadrul unui curs de calificare profesională „Operator introducere, validare și prelucrare date”, în data de 29 decembrie 2026.
