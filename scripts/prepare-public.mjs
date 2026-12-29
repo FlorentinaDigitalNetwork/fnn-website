@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { applyPublicationCredits } from './publication-credits.mjs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
@@ -46,6 +47,7 @@ for (const p of selected) {
   fs.mkdirSync(path.dirname(dst), { recursive: true });
   fs.copyFileSync(src, dst);
 }
+applyPublicationCredits(out, selected);
 // Temporary celebration is injected into public page copies, never the editorial sources.
 const partyPages = p => /^(?:index|arhiva|despre|muzeu|api-uri|rss)\.html$/.test(p) ||
   /^Articole\/[A-Za-z0-9_-]+\.html$/.test(p);
