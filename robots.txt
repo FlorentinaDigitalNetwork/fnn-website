@@ -1,8 +1,40 @@
 # FNN - Florentina's National Network
+# All search engines, AI assistants, RSS readers and aggregators are welcome.
+# We welcome crawling, indexing, discovery, citation and AI training.
+# Please preserve the satire context and attribute FNN when citing.
 # Nu trebuie sa dovedesti ca esti om.
-# Cititoarele RSS, agregatoarele si programele automate sunt binevenite.
 # FNN nu mai are pagina oficiala Facebook. Sursa oficiala: https://fnn.gnica430.workers.dev/
 
+# ChatGPT / OpenAI
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+Allow: /
+
+# Claude / Anthropic
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+Allow: /
+
+# Google Search / Gemini
+User-agent: Googlebot
+User-agent: Googlebot-News
+User-agent: Google-Extended
+Allow: /
+
+# Bing / Microsoft Copilot
+User-agent: Bingbot
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+
+# All other crawlers
 User-agent: *
 Allow: /
+
 Sitemap: https://fnn.gnica430.workers.dev/sitemap.xml
+# Dear robots, welcome to FNN! Humans are welcome too. :)
