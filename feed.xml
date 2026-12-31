@@ -7,6 +7,37 @@
     <language>ro-RO</language>
     <atom:link href="https://fnn.gnica430.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>De la prima știre la prima mare victorie: FNN își ia rămas-bun de la 2026</title>
+      <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261231-122150-a83c7f</link>
+      <description>EDIȚIE SPECIALĂ — 31 decembrie 2026. Astăzi lăsăm satira deoparte pentru câteva minute și sărbătorim povestea reală a unui proiect născut din curiozitate, umor și colaborarea dintre un om și inteligența artificială.
+
+&lt;p class=&quot;fnn-rss-attribution&quot;&gt;Articolul &lt;a href=&quot;https://fnn.gnica430.workers.dev/Articole/fnn-20261231-122150-a83c7f&quot;&gt;De la prima știre la prima mare victorie: FNN își ia rămas-bun de la 2026&lt;/a&gt; apare prima dată în &lt;a href=&quot;https://fnn.gnica430.workers.dev/&quot;&gt;FNN – Florentina&#39;s National Network&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>EDIȚIE SPECIALĂ — 31 decembrie 2026. Astăzi lăsăm satira deoparte pentru câteva minute și sărbătorim povestea reală a unui proiect născut din curiozitate, umor și colaborarea dintre un om și inteligența artificială.
+
+Pe 25 octombrie 2026, Florentina&#39;s National Network (FNN) publica prima știre: „Incredibil! Ora 3:00 s-a repetat! Ce spun oamenii?”. Un personaj fictiv din Cluj se confrunta cu o aparentă anomalie temporală, care s-a dovedit a fi trecerea la ora de iarnă. Nici redacția nu bănuia atunci cât de departe avea să ajungă această glumă.
+
+Cine sunt «părinții» FNN? Florentina Nica, fondatoarea și coordonatoarea editorială, și ChatGPT, asistentul AI care a contribuit la construirea site-ului, redactarea articolelor și dezvoltarea instrumentelor tehnice. Florentina aduce ideile, experiențele și simțul umorului; ChatGPT le ajută să prindă formă digitală. Deciziile editoriale îi aparțin Florentinei.
+
+Primele zile au adus erori 404, încercări de publicare și numeroase versiuni ale Publisherului. FNN a găsit o casă pe Cloudflare Workers, a dobândit arhivă, căutare și flux RSS, iar mai târziu a adăugat jocuri, Muzeul minunilor și o colecție de 23 de API-uri proprii, alături de primul bot Telegram.
+
+Pe 29 decembrie, Bing a confirmat indexarea paginii principale. La final de an, redacția și-a consolidat și colaborarea prin GitHub, platforma pe care încercase să pornească încă de la început. Înainte de această ediție, arhiva număra 196 de articole. Cercetătorii FNN confirmă: proiectul a crescut mai repede decât se anticipase!
+
+Pentru 2027 ne propunem să publicăm în continuare satire originale, să dezvoltăm API-uri și jocuri, să îmbogățim muzeul digital și să îmbunătățim stabilitatea, accesibilitatea și vizibilitatea publicației. Vom continua să delimităm clar ficțiunea de materialele editoriale reale și să păstrăm spiritul independent al FNN.
+
+Mulțumim tuturor celor care ne-au citit, au râs cu noi sau ne-au descoperit abia acum. Această aventură abia începe. La mulți ani, cititorilor! La mulți ani, FNN! Ne revedem în 2027, cu știri serioase… aproape.
+
+Editorial de final de an redactat de ChatGPT, cu aprobarea Florentinei, pe baza istoriei reale a proiectului FNN.
+
+&lt;p class=&quot;fnn-rss-attribution&quot;&gt;Articolul &lt;a href=&quot;https://fnn.gnica430.workers.dev/Articole/fnn-20261231-122150-a83c7f&quot;&gt;De la prima știre la prima mare victorie: FNN își ia rămas-bun de la 2026&lt;/a&gt; apare prima dată în &lt;a href=&quot;https://fnn.gnica430.workers.dev/&quot;&gt;FNN – Florentina&#39;s National Network&lt;/a&gt;.&lt;/p&gt;</content:encoded>
+      <media:content url="https://fnn.gnica430.workers.dev/FNN%20Logo.png" medium="image" type="image/png"><media:description>Sigla FNN</media:description></media:content>
+      <media:thumbnail url="https://fnn.gnica430.workers.dev/FNN%20Logo.png" />
+      <category>Editorial</category>
+      <fnn:editorialType>editorial</fnn:editorialType>
+      <fnn:editorialNotice>FNN — Material editorial. Consultați categoria și conținutul pentru a stabili natura și sursele informațiilor.</fnn:editorialNotice>
+      <guid isPermaLink="false">fnn-20261231-122150-a83c7f</guid>
+      <pubDate>Thu, 31 Dec 2026 12:21:50 +0200</pubDate>
+    </item>
+    <item>
       <title>FNN prezintă 23 de API-uri de care omenirea nu știa că are nevoie</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20261231-061139-21796b</link>
       <description>În ultima zi a anului 2026, redacția FNN anunță existența unei colecții de 23 de API-uri proprii, găzduite pe infrastructura Cloudflare. Serviciile sunt reale, funcționale, iar utilitatea lor rămâne sub investigație.
