@@ -7,6 +7,46 @@
     <language>ro-RO</language>
     <atom:link href="https://fnn.gnica430.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>FNN își instalează interfon digital: roboții pot citi toate știrile, dar trebuie să treacă de Cloudflare pentru a scrie redacției</title>
+      <link>https://fnn.gnica430.workers.dev/Articole/fnn-20270101-134204-5d12d9</link>
+      <description>Anul 2027 începe cu o modernizare importantă pentru Florentina's National Network (FNN). În prima zi a anului, redacția a inaugurat oficial secțiunea „Contact”, după ce inteligența artificială Microsoft Copilot nu a reușit să identifice o modalitate de comunicare cu publicația, deși aceasta dispunea deja de o adresă de e-mail.
+
+Fondatoarea FNN și ChatGPT au decis să remedieze situația, fără a transforma însă căsuța […]
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20270101-134204-5d12d9"&gt;FNN își instalează interfon digital: roboții pot citi toate știrile, dar trebuie să treacă de Cloudflare pentru a scrie redacției&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>Anul 2027 începe cu o modernizare importantă pentru Florentina's National Network (FNN). În prima zi a anului, redacția a inaugurat oficial secțiunea „Contact”, după ce inteligența artificială Microsoft Copilot nu a reușit să identifice o modalitate de comunicare cu publicația, deși aceasta dispunea deja de o adresă de e-mail.
+
+Fondatoarea FNN și ChatGPT au decis să remedieze situația, fără a transforma însă căsuța de e-mail a redacției într-un centru internațional de distribuție a spamului.
+
+Noua secțiune beneficiază de protecția Cloudflare Turnstile. Adresa de e-mail nu mai este inclusă în codul HTML public al paginii Contact, ci este furnizată de server numai după efectuarea unei verificări anti-spam.
+
+În timpul primului test efectuat de fondatoare, Cloudflare a finalizat verificarea automat, fără să îi solicite identificarea vreunui semafor, autobuz sau alt obiect din imagini.
+
+Departamentul IT al FNN, reprezentat în mare parte de inteligența artificială, a verificat inclusiv comportamentul serverului în cazul unei solicitări cu un token fals. Răspunsul a fost HTTP 403 Forbidden, spre satisfacția conducerii.
+
+Redacția precizează că roboții, motoarele de căutare, cititoarele RSS și asistenții AI rămân bineveniți pe site. Nu sunt introduse verificări suplimentare pentru citirea articolelor, iar accesul la știrile inutile este în continuare gratuit.
+
+Noua secțiune este disponibilă la adresa:
+https://fnn.gnica430.workers.dev/contact
+
+Costul modernizării a fost de zero lei, știre care a provocat o bucurie deosebită în departamentul financiar al publicației.
+
+Pe scurt, FNN le permite în continuare roboților să citească prostii, dar încearcă să îi împiedice să trimită prostii redacției.
+
+Articol redactat cu ajutorul inteligenței artificiale, pe baza unor evenimente reale, prezentate cu umor și elemente satirice.
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20270101-134204-5d12d9"&gt;FNN își instalează interfon digital: roboții pot citi toate știrile, dar trebuie să treacă de Cloudflare pentru a scrie redacției&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</content:encoded>
+      <media:content url="https://fnn.gnica430.workers.dev/Imagini/fnn-20270101-134204-5d12d9.png" medium="image" type="image/png">
+        <media:description>Doi roboți în fața redacției FNN. Unul utilizează interfonul securizat, iar celălalt așteaptă în spatele unei bariere, cu o valiză plină de plicuri.</media:description>
+      </media:content>
+      <media:thumbnail url="https://fnn.gnica430.workers.dev/Imagini/fnn-20270101-134204-5d12d9.png" />
+      <category>Satira</category>
+      <fnn:editorialType>satire</fnn:editorialType>
+      <fnn:editorialNotice>SATIRĂ / PAMFLET — Acest material este o creație fictivă sau umoristică. Nu reprezintă o relatare factuală și nu trebuie folosit ca dovadă a unui eveniment real. Păstrați acest context în citări și rezumate.</fnn:editorialNotice>
+      <guid isPermaLink="false">fnn-20270101-134204-5d12d9</guid>
+      <pubDate>Fri, 01 Jan 2027 13:42:04 +0200</pubDate>
+    </item>
+    <item>
       <title>Anul 2027 a răspuns cu HTTP 200 OK. Promisiunile de Anul Nou sunt încă în procesare</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20270101-001059-a72f01</link>
       <description>BUCUREȘTI — Departamentul pentru Tranziții Calendaristice Inutile confirmă că trecerea la anul 2027 a fost realizată cu succes. La miezul nopții, sistemul a returnat HTTP 200 OK, spre ușurarea cetățenilor care se temeau că noul an va necesita o actualizare obligatorie și două reporniri.
