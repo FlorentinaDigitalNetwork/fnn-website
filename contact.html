@@ -10,9 +10,9 @@
   <link rel="alternate" type="application/rss+xml" title="FNN RSS" href="https://fnn.gnica430.workers.dev/feed.xml">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Contact redacția FNN">
-  <meta property="og:description" content="Adresa oficială de e-mail a redacției FNN.">
+  <meta property="og:description" content="Pagina oficială de contact a redacției FNN.">
   <meta property="og:url" content="https://fnn.gnica430.workers.dev/contact">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ContactPage","@id":"https://fnn.gnica430.workers.dev/contact#page","url":"https://fnn.gnica430.workers.dev/contact","name":"Contact redacția FNN","description":"Date de contact oficiale pentru redacția independentă și satirică FNN.","inLanguage":"ro","mainEntity":{"@type":"Organization","name":"FNN — Florentina's National Network","url":"https://fnn.gnica430.workers.dev/","email":"gnica430@gmail.com","contactPoint":{"@type":"ContactPoint","contactType":"editorial inquiries","email":"gnica430@gmail.com","availableLanguage":"ro"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ContactPage","@id":"https://fnn.gnica430.workers.dev/contact#page","url":"https://fnn.gnica430.workers.dev/contact","name":"Contact redacția FNN","description":"Date de contact oficiale pentru redacția independentă și satirică FNN.","inLanguage":"ro","mainEntity":{"@type":"Organization","name":"FNN — Florentina's National Network","url":"https://fnn.gnica430.workers.dev/","contactPoint":{"@type":"ContactPoint","contactType":"editorial inquiries","availableLanguage":"ro","url":"https://fnn.gnica430.workers.dev/contact"}}}</script>
   <style>
     *{box-sizing:border-box}
     body{margin:0;background:#f4f7fb;color:#10233b;font-family:Arial,sans-serif;line-height:1.6;min-height:100vh;display:flex;flex-direction:column}
@@ -35,6 +35,12 @@
     address{font-style:normal;font-size:clamp(19px,3vw,26px);font-weight:bold;overflow-wrap:anywhere;line-height:1.4;margin-bottom:19px}
     .button{display:inline-block;background:#ba1720;color:white;border:1px solid #ba1720;border-radius:8px;font-weight:800;padding:12px 18px;text-decoration:none}
     .button:hover{background:#961219}
+    .button{cursor:pointer;font:inherit;font-weight:800}
+    .button:disabled{opacity:.65;cursor:wait}
+    .button:focus-visible{outline:3px solid #e51b23;outline-offset:4px}
+    #contact-challenge:not(:empty){margin-top:16px}
+    #contact-status{margin:12px 0;color:#405166}
+    [hidden]{display:none!important}
     ul{padding-left:22px;margin:0}li+li{margin-top:8px}
     .note{border-left:4px solid #e51b23;background:#e9f0f7;padding:15px 19px;border-radius:8px;margin:22px 0 0}
     .note p{margin:0}
@@ -60,9 +66,12 @@
       <section class="card" aria-labelledby="email-heading">
         <h2 id="email-heading">Contact oficial prin e-mail</h2>
         <p class="email-label">Adresa redacției FNN</p>
-        <address><a href="mailto:gnica430@gmail.com">gnica430@gmail.com</a></address>
-        <a class="button" href="mailto:gnica430@gmail.com">Trimite un e-mail</a>
-        <p>Include, dacă este cazul, titlul articolului sau linkul paginii la care te referi. Nu este necesar un cont sau un formular.</p>
+        <button class="button" id="reveal-email" type="button">Afișează adresa de e-mail</button>
+        <div id="contact-challenge" aria-label="Verificare anti-spam"></div>
+        <p id="contact-status" role="status" aria-live="polite"></p>
+        <address id="contact-address" hidden></address>
+        <noscript><p>Activează JavaScript pentru a afișa adresa de e-mail prin verificarea anti-spam. Restul site-ului poate fi citit și fără JavaScript.</p></noscript>
+        <p>Include, dacă este cazul, titlul articolului sau linkul paginii la care te referi. Nu este necesar un cont. Adresa este protejată împotriva colectării automate prin Cloudflare Turnstile.</p>
       </section>
       <section class="card" aria-labelledby="subjects-heading">
         <h2 id="subjects-heading">Pentru ce ne poți scrie?</h2>
@@ -84,5 +93,6 @@
       <nav aria-label="Navigare subsol"><a href="/">Acasă</a><a href="/despre">Despre FNN</a><a href="/contact" aria-current="page">Contact</a><a href="/rss">Flux RSS</a></nav>
     </div>
   </footer>
+  <script src="/contact-reveal.js" defer></script>
 </body>
 </html>

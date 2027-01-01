@@ -8,7 +8,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const out = path.join(root, 'dist');
 const required = [
   'index.html', 'arhiva.html', 'despre.html', 'contact.html', 'muzeu.html', 'api-uri.html',
-  'rss.html', 'feed.xml', 'robots.txt', 'sitemap.xml', 'search-index.json',
+  'rss.html', 'contact-reveal.js', 'feed.xml', 'robots.txt', 'sitemap.xml', 'search-index.json',
   'BingSiteAuth.xml', 'googledc3f9f1bb90e47ae.html',
   'Jocuri/index.html', 'Jocuri/duel-imobiliar.html', 'Jocuri/simulator-piata-muncii.html',
   'Muzeu/primul-excel-2015.xls', 'fnn-party.js', 'fnn-party.mp3'
@@ -66,6 +66,20 @@ for (const p of selected) {
   const target = path.join(out, p);
   const html = fs.readFileSync(target, 'utf8');
   const updated = addContactNav(html);
+  if (updated !== html) fs.writeFileSync(target, updated);
+}
+// The Publisher regenerates the legacy JavaScript email reveal in its footers.
+// Remove it from EVERY published HTML asset, including older articles and games.
+// The protected server endpoint is the only supported way to obtain the address.
+const oldContact = /<span\b[^>]*\bclass=["']fnn-contact-reveal["'][^>]*>[\s\S]*?<\/script>\s*<\/span>/gi;
+for (const p of selected) {
+  if (!/\.html$/i.test(p)) continue;
+  const target = path.join(out, p);
+  const html = fs.readFileSync(target, 'utf8');
+  const updated = html.replace(oldContact, '<a href="/contact">pagina Contact</a>');
+  if (/<span\b[^>]*\bclass=["']fnn-contact-reveal["']/i.test(updated)) {
+    throw new Error('Unrecognized legacy contact control: ' + p);
+  }
   if (updated !== html) fs.writeFileSync(target, updated);
 }
 // Keep the deployed sitemap in sync with the required Contact page.
