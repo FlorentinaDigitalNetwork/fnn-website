@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const out = path.join(root, 'dist');
 const required = [
-  'index.html', 'arhiva.html', 'despre.html', 'muzeu.html', 'api-uri.html',
+  'index.html', 'arhiva.html', 'despre.html', 'contact.html', 'muzeu.html', 'api-uri.html',
   'rss.html', 'feed.xml', 'robots.txt', 'sitemap.xml', 'search-index.json',
   'BingSiteAuth.xml', 'googledc3f9f1bb90e47ae.html',
   'Jocuri/index.html', 'Jocuri/duel-imobiliar.html', 'Jocuri/simulator-piata-muncii.html',
@@ -25,7 +25,13 @@ const selected = new Set(tracked.filter(publicPath));
 for (const p of required) {
   if (!selected.has(p)) throw new Error('Missing public file: ' + p);
 }
-const sitemap = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
+// FNN Publisher can regenerate its own sitemap without the separately managed Contact page.
+let sitemap = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
+const contactUrl = 'https://fnn.gnica430.workers.dev/contact';
+if (![...sitemap.matchAll(/<loc>(.*?)<\/loc>/gs)].some(m => m[1].trim() === contactUrl)) {
+  if (!/<\/urlset\s*>/i.test(sitemap)) throw new Error('Invalid sitemap: missing urlset');
+  sitemap = sitemap.replace(/<\/urlset\s*>/i, '<url><loc>' + contactUrl + '</loc></url>\n</urlset>');
+}
 const urls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/gs)].map(m => new URL(m[1]));
 if (!urls.length) throw new Error('Empty sitemap');
 for (const url of urls) {
@@ -47,6 +53,23 @@ for (const p of selected) {
   fs.mkdirSync(path.dirname(dst), { recursive: true });
   fs.copyFileSync(src, dst);
 }
+// Keep Contact discoverable even when Publisher regenerates the editorial HTML.
+// Only modify site navigation in the public build; article text remains untouched.
+const addContactNav = html => html.replace(/<nav\b[^>]*>[\s\S]*?<\/nav>/gi, nav => {
+  if (/\bhref\s*=\s*["']\/contact(?:\.html)?["']/i.test(nav)) return nav;
+  return nav.replace(/(<a\b[^>]*\bhref\s*=\s*["']\/despre(?:\.html)?["'][^>]*>[\s\S]*?<\/a>)/i,
+    '$1<a href="/contact">Contact</a>');
+});
+for (const p of selected) {
+  if (!/^(?:index|arhiva|despre|muzeu|api-uri|rss|contact)\.html$/.test(p) &&
+      !/^Articole\/[A-Za-z0-9_-]+\.html$/.test(p) && p !== 'Jocuri/index.html') continue;
+  const target = path.join(out, p);
+  const html = fs.readFileSync(target, 'utf8');
+  const updated = addContactNav(html);
+  if (updated !== html) fs.writeFileSync(target, updated);
+}
+// Keep the deployed sitemap in sync with the required Contact page.
+fs.writeFileSync(path.join(out, 'sitemap.xml'), sitemap);
 applyPublicationCredits(out, selected);
 // Temporary celebration is injected into public page copies, never the editorial sources.
 const partyPages = p => /^(?:index|arhiva|despre|muzeu|api-uri|rss)\.html$/.test(p) ||
