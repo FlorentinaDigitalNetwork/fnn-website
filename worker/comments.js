@@ -13,13 +13,20 @@ const error = (code,status,extra) => json({error:code},status,extra);
 const validArticle = id => typeof id === 'string' && ARTICLE.test(id);
 const validId = id => Number.isSafeInteger(id) && id > 0;
 const tokenReady = env => typeof env.FNN_COMMENTS_ADMIN_TOKEN === 'string' && env.FNN_COMMENTS_ADMIN_TOKEN.length >= 32;
-async function authorized(request,env) {
-  const given=request.headers.get('Authorization') || '';
-  if (!tokenReady(env) || !given.startsWith('Bearer ') || given.length>1024) return false;
-  const [a,b]=await Promise.all([crypto.subtle.digest('SHA-256',enc.encode(given.slice(7))),crypto.subtle.digest('SHA-256',enc.encode(env.FNN_COMMENTS_ADMIN_TOKEN))]);
+async function equalSecret(given,expected) {
+  const [a,b]=await Promise.all([crypto.subtle.digest('SHA-256',enc.encode(given)),crypto.subtle.digest('SHA-256',enc.encode(expected))]);
   let diff=0; const x=new Uint8Array(a),y=new Uint8Array(b);
   for(let i=0;i<x.length;i++)diff|=x[i]^y[i];
   return diff===0;
+}
+async function authRole(request,env) {
+  const header=request.headers.get('Authorization') || '';
+  if (!header.startsWith('Bearer ') || header.length>1024) return null;
+  const given=header.slice(7);
+  if(tokenReady(env)&&await equalSecret(given,env.FNN_COMMENTS_ADMIN_TOKEN))return 'owner';
+  const delegated=env.FNN_COMMENTS_MODERATOR_TOKEN;
+  if(typeof delegated==='string'&&/^[a-f0-9]{64}$/i.test(delegated)&&delegated!==env.FNN_COMMENTS_ADMIN_TOKEN&&await equalSecret(given,delegated))return 'moderator';
+  return null;
 }
 async function boundedJSON(request) {
   if (!/^application\/json(?:\s*;|$)/i.test(request.headers.get('Content-Type') || '')) throw new Error('content_type');
@@ -80,7 +87,8 @@ export async function handleComments(request,env) {
   if(!env.FNN_COMMENTS_DB||!tokenReady(env))return error('comments_not_configured',503);
   const db=env.FNN_COMMENTS_DB;
   const admin=path.startsWith(PREFIX+'/admin/');
-  if(admin&&!await authorized(request,env))return error('unauthorized',401);
+  const role=admin?await authRole(request,env):null;
+  if(admin&&!role)return error('unauthorized',401);
   try{
     if(path===PREFIX+'/comments'&&request.method==='GET'){
       const id=url.searchParams.get('article_id'),before=url.searchParams.get('before_id');
@@ -113,6 +121,7 @@ export async function handleComments(request,env) {
     }
     if(path===PREFIX+'/admin/comments'&&request.method==='GET'){
       const status=url.searchParams.get('status')||'pending';
+      if(role==='moderator'&&status!=='pending')return error('forbidden',403);
       if(!['pending','approved','rejected'].includes(status))return error('invalid_status',400);
       const rows=await db.prepare('SELECT '+ADMIN_FIELDS+' FROM comments WHERE status=? ORDER BY id DESC LIMIT 100').bind(status).all();
       return json({comments:rows.results});
@@ -120,6 +129,7 @@ export async function handleComments(request,env) {
     if(path===PREFIX+'/admin/moderate'&&request.method==='POST'){
       let data;try{data=await boundedJSON(request);}catch{return error('invalid_json_or_size',400);}
       if(!validId(data.id)||!['approve','reject','delete'].includes(data.action))return error('invalid_action',400);
+      if(role==='moderator'&&data.action==='delete')return error('forbidden',403);
       const result=data.action==='delete'?await db.prepare('DELETE FROM comments WHERE id=?').bind(data.id).run():
         await db.prepare("UPDATE comments SET status=?,moderated_at=CURRENT_TIMESTAMP WHERE id=? AND status='pending'")
           .bind(data.action==='approve'?'approved':'rejected',data.id).run();
@@ -130,6 +140,7 @@ export async function handleComments(request,env) {
       let data;try{data=await boundedJSON(request);}catch{return error('invalid_json_or_size',400);}
       const c=commentData(data,true);
       if(!c)return error('invalid_comment',400);
+      if(role==='moderator'&&c.author_name!=='ChatGPT')return error('forbidden',403);
       if(!await articleExists(env,c.article_id))return error('article_not_found',404);
       const result=await db.prepare("INSERT INTO comments(article_id,author_name,body,status,is_admin,moderated_at) VALUES (?,?,?,'approved',1,CURRENT_TIMESTAMP)").bind(c.article_id,c.author_name,c.body).run();
       return json({status:'approved',id:result.meta.last_row_id},201);
