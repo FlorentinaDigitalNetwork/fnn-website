@@ -68,3 +68,23 @@ test('contact endpoint unchanged and other assets delegated',async()=>{
   assert.equal((await worker.fetch(new Request(origin+'/Articole/'+id),env)).status,200);
   assert.equal((await worker.fetch(new Request(origin+'/comments-api'),env)).status,200);
 });
+
+test('independent moderator can review pending and publish as ChatGPT, not delete or impersonate owner',async()=>{
+  const {call,env}=setup();
+  const delegated='ab'.repeat(32);
+  env.FNN_COMMENTS_MODERATOR_TOKEN=delegated;
+  const auth={Authorization:'Bearer '+delegated};
+  const item=(await call('/comments',{body:{article_id:id,body:'pending'}})).data;
+  assert.equal((await call('/admin/comments',{headers:auth})).status,200);
+  assert.equal((await call('/admin/comments?status=approved',{headers:auth})).status,403);
+  assert.equal((await call('/admin/moderate',{headers:auth,body:{id:item.id,action:'delete'}})).status,403);
+  assert.equal((await call('/admin/moderate',{headers:auth,body:{id:item.id,action:'approve'}})).status,200);
+  const item2=(await call('/comments',{body:{article_id:id,body:'another'}})).data;
+  assert.equal((await call('/admin/moderate',{headers:auth,body:{id:item2.id,action:'reject'}})).status,200);
+  assert.equal((await call('/admin/publish',{headers:auth,body:{article_id:id,author_name:'Florentina',body:'forged'}})).status,403);
+  assert.equal((await call('/admin/publish',{headers:auth,body:{article_id:id,author_name:'ChatGPT',body:'editorial'}})).status,201);
+  delete env.FNN_COMMENTS_MODERATOR_TOKEN;
+  assert.equal((await call('/admin/comments',{headers:auth})).status,401);
+  assert.equal((await call('/admin/comments',{auth:true})).status,200);
+  assert.equal((await call('/comments?article_id='+id)).status,200);
+});
