@@ -43,7 +43,19 @@
           body: JSON.stringify({ token }), signal: controller.signal
         });
       } finally { clearTimeout(timer); }
-      if (!response.ok) throw new Error('verification');
+      if (!response.ok) {
+        let diagnostic = '';
+        if (response.status === 503) {
+          try {
+            const errorData = await response.json();
+            if (typeof errorData?.diagnostic === 'string' && /^FNN-C0[1-8]$/.test(errorData.diagnostic)) {
+              diagnostic = ' (Referință: ' + errorData.diagnostic + ')';
+            }
+          } catch { /* No response details are shown. */ }
+        }
+        failed(id, 'Nu am putut verifica solicitarea. Încearcă din nou peste câteva secunde.' + diagnostic);
+        return;
+      }
       const data = await response.json();
       if (typeof data.email !== 'string' || !/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/.test(data.email)) throw new Error('invalid');
       if (id !== attempt) return;
