@@ -9,9 +9,18 @@
     "binding": "ASSETS",
     "run_worker_first": [
       "/contact-email",
-      "/contact-email/"
+      "/contact-email/",
+      "/comments-api",
+      "/comments-api/*"
     ]
   },
   "main": "worker/contact.js",
-  "keep_vars": true
+  "keep_vars": true,
+  "d1_databases": [
+    {
+      "binding": "FNN_COMMENTS_DB",
+      "database_name": "fnn-comments",
+      "database_id": "6810d956-3ad7-4508-aa8a-b4d283f95d7c"
+    }
+  ]
 }

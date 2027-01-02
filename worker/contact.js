@@ -1,3 +1,4 @@
+import { handleComments } from './comments.js';
 const HOST = 'fnn.gnica430.workers.dev';
 const ORIGIN = 'https://' + HOST;
 const VERIFY_URL = 'https://challenges.cloudflare.com/turnstile/v0/siteverify';
@@ -30,6 +31,7 @@ async function boundedJSON(request) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.pathname === '/comments-api' || url.pathname.startsWith('/comments-api/')) return handleComments(request, env);
     if (url.pathname !== '/contact-email' && url.pathname !== '/contact-email/') return env.ASSETS.fetch(request);
     if (url.origin !== ORIGIN) return json({error:'not_found'}, 404);
     if (request.method !== 'POST') return json({error:'method_not_allowed'}, 405, {'Allow':'POST'});
