@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bingo Emoji — FNN Games</title>
+<meta name="description" content="Bingo cu emoji-uri, cartonașe aleatorii, narator vocal și mod accesibil cu text. Joc gratuit FNN, fără mize sau premii.">
+<link rel="canonical" href="https://fnn.gnica430.workers.dev/Jocuri/bingo-emoji">
+<style>
+*{box-sizing:border-box} :root{font-family:Arial,system-ui,sans-serif;color:#10233b;background:#f4f7fb;color-scheme:light} body{margin:0} header{background:#0d2742;color:#fff;border-bottom:4px solid #e51b23} .head{max-width:1080px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:20px} header strong{font-size:24px} header a{color:white;font-weight:700} main{max-width:1080px;margin:auto;padding:20px 14px 40px} h1{font-size:clamp(28px,5vw,42px);margin:0 0 8px} h2{margin:0 0 12px;font-size:20px} p{line-height:1.55;margin:8px 0 14px} .intro{padding:22px;background:#163e66;color:white;border-radius:16px;margin-bottom:16px} .intro p{margin-bottom:0} .layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px;align-items:start} .panel{background:white;border:1px solid #d5e0eb;border-radius:16px;padding:16px;box-shadow:0 4px 16px #13243c0d} .side{display:grid;gap:16px} .board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;margin:12px 0} .tile{min-width:0;min-height:84px;position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;border:2px solid #d4dfeb;background:#f3f7fc;color:#10233b;border-radius:9px;padding:6px 2px;font:inherit;cursor:pointer;text-align:center} .tile .emoji{font-size:clamp(20px,4.4vw,36px);line-height:1.1} .tile .name{font-size:clamp(10px,1.6vw,14px);line-height:1.15;overflow-wrap:anywhere;max-width:100%} .tile.marked{border-color:#176e50;background:#d8f4e4;color:#164b33;font-weight:bold} .tile.marked:after{content:"✓";position:absolute;top:1px;right:3px;font-size:13px;font-weight:bold}.tile.winner{border-color:#a66b00;background:#fff0bd;color:#503300}.tile.free{cursor:default} .tile:hover:not(:disabled){border-color:#163e66} button,a,input{touch-action:manipulation} button{font:inherit} button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #c96005;outline-offset:3px} button:disabled{cursor:default;opacity:.65}.tile:disabled{opacity:1} .btn{border:1px solid #aebed0;background:#fff;color:#10233b;padding:10px 12px;border-radius:9px;min-height:44px;font-weight:bold;cursor:pointer} .primary{background:#163e66;color:white;border-color:#163e66} .primary:hover:not(:disabled){background:#0d2742}.controls{display:flex;flex-wrap:wrap;gap:8px}.draw{background:#e8f0fa;border-radius:12px;text-align:center;padding:18px 8px;margin:10px 0 14px;min-height:118px;display:grid;place-content:center;gap:6px}.draw .emoji{font-size:55px;line-height:1.1}.draw .name{font-size:23px;font-weight:800}.status{border-left:4px solid #163e66;background:#eef4fb;padding:12px;border-radius:6px;min-height:50px;margin:12px 0}.status.win{border-color:#a66b00;background:#fff0bd;font-weight:bold} .muted{color:#425970;font-size:14px}.history{max-height:160px;overflow:auto;list-style:none;padding:0;display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 0}.history li{border:1px solid #d5e0eb;border-radius:7px;padding:5px 7px;font-size:13px}.history .emoji{margin-right:4px} .settings{margin-top:16px}.settings label{display:flex;gap:8px;align-items:center;min-height:40px}.settings input{width:20px;height:20px}.options{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:4px 12px;margin:12px 0}.text-only .emoji{display:none!important}.text-only .tile .name{font-size:clamp(12px,1.8vw,17px)}.text-only .tile{min-height:65px}.text-only .history .name{font-size:14px}[hidden]{display:none!important}footer{text-align:center;color:#425970;padding:18px}footer a{color:#163e66} @media(max-width:740px){.layout{grid-template-columns:1fr}.side{display:contents}.side>section:first-child{grid-row:1}.layout>section{grid-row:2}.side>section:last-child{grid-row:3}.panel{padding:12px}.board{gap:4px}.tile{min-height:70px}.draw{min-height:95px}.draw .emoji{font-size:40px}.intro{padding:16px}} @media(max-width:350px){main{padding:12px 7px}.panel{padding:8px}.tile{min-height:68px}.tile .name{font-size:10px}}
+</style>
+</head>
+<body>
+<header><div class="head"><strong>FNN · Games</strong><a href="/Jocuri/">Înapoi la FNN Games</a></div></header>
+<main id="game">
+<section class="intro"><h1>Bingo Emoji</h1><p>Extrage simboluri, marchează-le pe cartonaș și completează o linie. Un joc al redacției FNN, fără bani, mize sau premii.</p></section>
+<noscript><p>Activează JavaScript pentru a putea juca.</p></noscript>
+<div class="layout">
+<section class="panel" aria-labelledby="board-title"><h2 id="board-title">Cartonașul tău</h2><p class="muted" id="progress"></p><div class="board" id="board" aria-label="Cartonaș Bingo, cinci rânduri și cinci coloane"></div><p id="status" class="status" role="status">Extrage primul simbol.</p><div class="controls"><button type="button" class="btn" id="check">Verifică BINGO</button><button type="button" class="btn" id="reset">Rundă nouă</button></div><p class="muted">Marchează doar simbolurile deja extrase. Câștigi cu un rând, o coloană sau o diagonală completă; centrul este liber. Poți marca și extragerile anterioare.</p></section>
+<div class="side"><section class="panel"><h2>Extragerea FNN</h2><div class="draw" id="current" aria-live="polite" aria-atomic="true"><span class="name">Apasă „Extrage”</span></div><div class="controls"><button type="button" class="btn primary" id="draw">Extrage următorul</button><button type="button" class="btn" id="repeat" disabled>Repetă vocea</button></div><p class="muted" id="count"></p><h2>Simboluri extrase</h2><ol class="history" id="history" aria-label="Istoricul extragerilor"></ol></section>
+<section class="panel"><h2>Accesibilitate</h2><div class="controls"><button type="button" class="btn" id="voice" aria-pressed="true">Narator: pornit</button><button type="button" class="btn" id="testVoice">Testează vocea</button><button type="button" class="btn" id="textMode" aria-pressed="false">Doar text: oprit</button><button type="button" class="btn" id="missing" aria-expanded="false" aria-controls="missingPanel">Nu văd un emoji</button></div><p class="muted" id="voiceStatus">Vocea română depinde de browser și de dispozitiv.</p><p class="muted">Denumirile rămân vizibile chiar dacă dispozitivul nu afișează un emoji. Modul text păstrează runda în curs.</p></section></div></div>
+<section id="missingPanel" class="panel settings" hidden><h2>Schimbă simbolurile incompatibile</h2><p>Bifează simbolurile pe care nu le poți vedea. Ele vor fi excluse din cartonaș și din extragerile noii runde. Sunt necesare cel puțin 24 de simboluri disponibile. Dacă nu sunt suficiente, folosește modul „Doar text”.</p><div class="options" id="options"></div><p id="excludeStatus" role="status" class="muted"></p><div class="controls"><button type="button" class="btn primary" id="apply">Aplică și începe o rundă nouă</button><button type="button" class="btn" id="cancel">Anulează</button><button type="button" class="btn" id="fallback">Continuă runda doar cu text</button></div></section>
+</main><footer><a href="/">FNN</a> · <a href="/Jocuri/">Toate jocurile</a><p>Florentina's National Network · Proiect realizat cu ajutorul AI.</p></footer>
+<script>
+(function(){
+"use strict";
+var POOL=[
+["☀","Soare"],["☁","Nor"],["☂","Umbrelă"],["⭐","Stea"],["♥","Inimă"],["☕","Cafea"],["☎","Telefon"],["✈","Avion"],["✉","Plic"],["⚽","Minge"],["⚓","Ancoră"],["⛄","Om de zăpadă"],["⚡","Fulger"],["☺","Zâmbet"],["🌙","Lună"],["🎵","Muzică"],
+["🍎","Măr"],["🍌","Banană"],["🍇","Struguri"],["🍉","Pepene"],["🍓","Căpșună"],["🍒","Cireșe"],["🍋","Lămâie"],["🐱","Pisică"],["🐶","Câine"],["🐭","Șoarece"],["🐰","Iepure"],["🐸","Broască"],["🐻","Urs"],["🐟","Pește"],["🐦","Pasăre"],["🌷","Lalea"],["🌻","Floarea-soarelui"],["🎁","Cadou"],["🎈","Balon"],["🚗","Mașină"],["🏠","Casă"],["🔑","Cheie"],["📚","Cărți"],["🍄","Ciupercă"]
+];
+var FREE=-1, LINES=[];
+for(var i=0;i<5;i++){var r=[],c=[];for(var j=0;j<5;j++){r.push(i*5+j);c.push(j*5+i);}LINES.push(r,c);}
+LINES.push([0,6,12,18,24],[4,8,12,16,20]);
+function randomInt(n){
+ if(window.crypto && typeof window.crypto.getRandomValues==="function"){
+  var a=new Uint32Array(1), limit=Math.floor(4294967296/n)*n;
+  try{do{window.crypto.getRandomValues(a);}while(a[0]>=limit);return a[0]%n;}catch(e){}
+ }
+ return Math.floor(Math.random()*n);
+}
+function shuffle(values){var a=values.slice();for(var i=a.length-1;i>0;i--){var j=randomInt(i+1),t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function newRound(excluded){
+ var ids=POOL.map(function(_,i){return i;}).filter(function(i){return excluded.indexOf(i)<0;});
+ if(ids.length<24) return null;
+ var board=shuffle(ids).slice(0,24);board.splice(12,0,FREE);
+ return {board:board,deck:shuffle(ids),history:[],marked:[12],won:false};
+}
+function drawNext(s){if(s.won||!s.deck.length)return null;var id=s.deck.pop();s.history.push(id);return id;}
+function winning(s){return LINES.filter(function(line){return line.every(function(i){return s.marked.indexOf(i)>=0;});});}
+function toggleMark(s,index){
+ if(s.won||index===12||index<0||index>=25||s.history.indexOf(s.board[index])<0)return false;
+ var p=s.marked.indexOf(index);if(p<0)s.marked.push(index);else s.marked.splice(p,1);return true;
+}
+var $=function(id){return document.getElementById(id);}, excluded=[], state=newRound(excluded), tiles=[], textOnly=false, voiceOn=true, speechToken=0;
+var api=window.speechSynthesis && typeof window.SpeechSynthesisUtterance==="function"?window.speechSynthesis:null;
+function el(tag,cls,value){var node=document.createElement(tag);if(cls)node.className=cls;if(value!==undefined)node.textContent=value;return node;}
+function symbol(node,id){node.textContent="";if(id===FREE){node.appendChild(el("span","name","LIBER"));return;}var icon=el("span","emoji",POOL[id][0]);icon.setAttribute("aria-hidden","true");node.appendChild(icon);node.appendChild(el("span","name",POOL[id][1]));}
+function status(message,win){$("status").textContent=message;$("status").classList.toggle("win",!!win);}
+function voiceInfo(){
+ if(!api){$("voiceStatus").textContent="Browserul nu oferă sinteză vocală. Jocul funcționează cu text.";return;}
+ var v=romanian();$("voiceStatus").textContent=v?"Voce română disponibilă: "+v.name+(v.localService?" (locală).":"."):"Nu este listată o voce română; browserul poate încerca vocea implicită.";
+}
+function romanian(){try{var vs=api.getVoices().filter(function(v){return /^ro(?:[-_]|$)/i.test(v.lang);});return vs.filter(function(v){return v.localService;})[0]||vs[0]||null;}catch(e){return null;}}
+function stopVoice(){speechToken++;if(api)try{api.cancel();}catch(e){}}
+function speak(message,force){
+ if(!api||(!voiceOn&&!force))return;stopVoice();var token=speechToken;
+ try{var u=new SpeechSynthesisUtterance(message),v=romanian();u.lang="ro-RO";u.rate=0.95;if(v)u.voice=v;
+ u.onstart=function(){if(token===speechToken)$("voiceStatus").textContent=v?"Narator: "+v.name+" ("+v.lang+").":"Narator pornit; vocea efectivă nu este confirmată.";};
+ u.onerror=function(e){if(token===speechToken)$("voiceStatus").textContent="Vocea nu a putut fi redată ("+(e.error||"eroare")+"). Poți continua cu text.";};api.speak(u);}catch(e){$("voiceStatus").textContent="Vocea nu a putut fi redată. Poți continua cu text.";}
+}
+function setText(value){textOnly=value;$("game").classList.toggle("text-only",value);$("textMode").textContent="Doar text: "+(value?"pornit":"oprit");$("textMode").setAttribute("aria-pressed",String(value));}
+function updateBoard(){
+ var wins=winning(state), good=[];wins.forEach(function(line){line.forEach(function(i){if(good.indexOf(i)<0)good.push(i);});});
+ tiles.forEach(function(b,i){var marked=state.marked.indexOf(i)>=0;b.classList.toggle("marked",marked);b.classList.toggle("winner",state.won&&good.indexOf(i)>=0);b.setAttribute("aria-pressed",String(marked));b.disabled=i===12||state.won;});
+ $("progress").textContent=(state.marked.length-1)+" / 24 simboluri marcate · centrul liber";
+ $("count").textContent=state.history.length+" extrase · "+state.deck.length+" rămase";
+ $("draw").disabled=state.won||!state.deck.length;$("repeat").disabled=!api||!state.history.length;$("check").disabled=state.won;
+}
+function finishIfWon(){
+ if(!winning(state).length)return false;state.won=true;updateBoard();status("BINGO! Ai completat o linie. Redacția FNN confirmă victoria!",true);speak("Bingo! Felicitări, ai completat o linie.");return true;
+}
+function buildBoard(){
+ $("board").textContent="";tiles=[];
+ state.board.forEach(function(id,i){var b=el("button","tile"+(id===FREE?" free":""));b.type="button";symbol(b,id);b.setAttribute("aria-label",(id===FREE?"Centru liber":POOL[id][1])+", rând "+(Math.floor(i/5)+1)+", coloană "+(i%5+1));b.addEventListener("click",function(){
+ if(!toggleMark(state,i)){status(POOL[id][1]+" nu a fost încă extras.");speak(POOL[id][1]+". Nu a fost încă extras.");return;}
+ updateBoard();if(!finishIfWon()){var marked=state.marked.indexOf(i)>=0;status(POOL[id][1]+(marked?" a fost marcat.":" a fost demarcat."));speak(POOL[id][1]+(marked?", marcat.":", demarcat."));}
+ });$("board").appendChild(b);tiles.push(b);});updateBoard();
+}
+function resetRound(nextExcluded){
+ var next=newRound(nextExcluded);if(!next){$("excludeStatus").textContent="Au rămas mai puțin de 24 de simboluri.";return false;}
+ if(state.history.length&&!state.won&&!window.confirm("Începi o rundă nouă? Progresul curent va fi pierdut."))return false;
+ stopVoice();excluded=nextExcluded.slice();state=next;$("history").textContent="";$("current").textContent="";$("current").appendChild(el("span","name","Apasă „Extrage”"));buildBoard();status("Rundă nouă. Extrage primul simbol.");return true;
+}
+$("draw").addEventListener("click",function(){var id=drawNext(state);if(id===null)return;symbol($("current"),id);var li=el("li");symbol(li,id);$("history").appendChild(li);updateBoard();status("Extras: "+POOL[id][1]+(state.board.indexOf(id)>=0?". Caută-l pe cartonaș.":". Nu se află pe cartonașul tău.")+(!state.deck.length?" Toate simbolurile au fost extrase; poți marca în continuare.":""));speak("Simbol extras: "+POOL[id][1]+".");});
+$("check").addEventListener("click",function(){if(!finishIfWon()){status("Încă nu ai BINGO. Completează un rând, o coloană sau o diagonală.");speak("Încă nu ai bingo.");}});
+$("reset").addEventListener("click",function(){resetRound(excluded);});
+$("repeat").addEventListener("click",function(){if(state.history.length)speak("Ultimul simbol extras: "+POOL[state.history[state.history.length-1]][1]+".",true);});
+$("voice").addEventListener("click",function(){voiceOn=!voiceOn;$("voice").textContent="Narator: "+(voiceOn?"pornit":"oprit");$("voice").setAttribute("aria-pressed",String(voiceOn));if(voiceOn){voiceInfo();speak("Naratorul Bingo este pornit.");}else stopVoice();});
+$("testVoice").addEventListener("click",function(){speak("Bun venit la Bingo Emoji. Soare, pisică, stea.",true);});
+$("textMode").addEventListener("click",function(){setText(!textOnly);});
+function closeMissing(){$("missingPanel").hidden=true;$("missing").setAttribute("aria-expanded","false");$("missing").focus();}
+function selectedExclusions(){return Array.prototype.map.call($("options").querySelectorAll("input:checked"),function(x){return Number(x.value);});}
+function exclusionCount(){var left=POOL.length-selectedExclusions().length;$("excludeStatus").textContent=left+" simboluri disponibile din "+POOL.length+".";$("apply").disabled=left<24;}
+$("missing").addEventListener("click",function(){if(!$("missingPanel").hidden){closeMissing();return;}$("options").textContent="";POOL.forEach(function(_,id){var label=el("label"),input=el("input");input.type="checkbox";input.value=String(id);input.checked=excluded.indexOf(id)>=0;input.addEventListener("change",exclusionCount);var item=el("span");symbol(item,id);label.appendChild(input);label.appendChild(item);$("options").appendChild(label);});exclusionCount();$("missingPanel").hidden=false;$("missing").setAttribute("aria-expanded","true");$("options").querySelector("input").focus();});
+$("apply").addEventListener("click",function(){if(resetRound(selectedExclusions()))closeMissing();});
+$("cancel").addEventListener("click",closeMissing);
+$("fallback").addEventListener("click",function(){setText(true);closeMissing();status("Mod text activat. Runda ta a rămas neschimbată.");});
+if(!api){voiceOn=false;$("voice").textContent="Narator: indisponibil";$("voice").setAttribute("aria-pressed","false");$("voice").disabled=true;$("testVoice").disabled=true;}else if(typeof api.addEventListener==="function"){api.addEventListener("voiceschanged",voiceInfo);}
+window.addEventListener("pagehide",stopVoice);voiceInfo();buildBoard();
+})();
+</script>
+</body>
+</html>

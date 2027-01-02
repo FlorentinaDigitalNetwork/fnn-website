@@ -12,7 +12,7 @@ const required = [
   'rss.html', 'contact-reveal.js', 'feed.xml', 'robots.txt', 'sitemap.xml', 'search-index.json',
   'BingSiteAuth.xml', 'googledc3f9f1bb90e47ae.html',
   'fnn-comments.js', 'fnn-comments.css', 'fnn-comments-admin.js', 'moderare-comentarii.html',
-  'Jocuri/index.html', 'Jocuri/duel-imobiliar.html', 'Jocuri/simulator-piata-muncii.html',
+  'Jocuri/index.html', 'Jocuri/duel-imobiliar.html', 'Jocuri/simulator-piata-muncii.html', 'Jocuri/bingo-emoji.html',
   'Muzeu/primul-excel-2015.xls', 'fnn-party.js', 'fnn-party.mp3'
 ];
 const optional = ['FNN Logo.png', 'FNN coperta.png', '404.html'];
@@ -27,12 +27,13 @@ const selected = new Set(tracked.filter(publicPath));
 for (const p of required) {
   if (!selected.has(p)) throw new Error('Missing public file: ' + p);
 }
-// FNN Publisher can regenerate its own sitemap without the separately managed Contact page.
+// FNN Publisher can regenerate its own sitemap without separately managed public pages.
 let sitemap = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
-const contactUrl = 'https://fnn.gnica430.workers.dev/contact';
-if (![...sitemap.matchAll(/<loc>(.*?)<\/loc>/gs)].some(m => m[1].trim() === contactUrl)) {
+const extraUrls = ['https://fnn.gnica430.workers.dev/contact', 'https://fnn.gnica430.workers.dev/Jocuri/bingo-emoji'];
+for (const extraUrl of extraUrls) {
+  if ([...sitemap.matchAll(/<loc>(.*?)<\/loc>/gs)].some(m => m[1].trim() === extraUrl)) continue;
   if (!/<\/urlset\s*>/i.test(sitemap)) throw new Error('Invalid sitemap: missing urlset');
-  sitemap = sitemap.replace(/<\/urlset\s*>/i, '<url><loc>' + contactUrl + '</loc></url>\n</urlset>');
+  sitemap = sitemap.replace(/<\/urlset\s*>/i, '<url><loc>' + extraUrl + '</loc></url>\n</urlset>');
 }
 const urls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/gs)].map(m => new URL(m[1]));
 if (!urls.length) throw new Error('Empty sitemap');
@@ -55,6 +56,18 @@ for (const p of selected) {
   fs.mkdirSync(path.dirname(dst), { recursive: true });
   fs.copyFileSync(src, dst);
 }
+// Publisher versions with two embedded games may regenerate the games catalog.
+// Preserve the separately managed Bingo entry in the public build only.
+const gamesIndexPath = path.join(out, 'Jocuri/index.html');
+let gamesIndex = fs.readFileSync(gamesIndexPath, 'utf8');
+if (!/href=["'](?:\/Jocuri\/|\.\/)?bingo-emoji(?:\.html)?["']/i.test(gamesIndex)) {
+  const bingoCard = "<article class=\"game-card\"><div class=\"game-icon\" aria-hidden=\"true\">☀</div><h2>Bingo Emoji</h2><p>Extrage emoji-uri, completează o linie pe cartonaș și ascultă naratorul. Mod text și schimbarea simbolurilor incompatibile. Fără mize sau premii.</p><a class=\"play\" href=\"/Jocuri/bingo-emoji\">Joacă Bingo Emoji</a></article>";
+  const oldGridEnd = /<\/article>\s*<\/div>\s*(?=<section class="notes">)/i;
+  if (!oldGridEnd.test(gamesIndex)) throw new Error('Games catalog structure changed; cannot add Bingo safely');
+  gamesIndex = gamesIndex.replace(oldGridEnd, '</article>\n' + bingoCard + '</div>\n');
+}
+gamesIndex = gamesIndex.replace('Două jocuri originale', 'Trei jocuri originale');
+fs.writeFileSync(gamesIndexPath, gamesIndex);
 // Keep Contact discoverable even when Publisher regenerates the editorial HTML.
 // Only modify site navigation in the public build; article text remains untouched.
 const addContactNav = html => html.replace(/<nav\b[^>]*>[\s\S]*?<\/nav>/gi, nav => {
@@ -84,7 +97,7 @@ for (const p of selected) {
   }
   if (updated !== html) fs.writeFileSync(target, updated);
 }
-// Keep the deployed sitemap in sync with the required Contact page.
+// Keep the deployed sitemap in sync with separately managed public pages.
 fs.writeFileSync(path.join(out, 'sitemap.xml'), sitemap);
 applyPublicationCredits(out, selected);
 applyComments(out, selected);
