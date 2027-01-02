@@ -7,6 +7,47 @@
     <language>ro-RO</language>
     <atom:link href="https://fnn.gnica430.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>AGERPRES îi cere unui cititor RSS să demonstreze că nu este robot. Cititorul confirmă că este robot și se retrage</title>
+      <link>https://fnn.gnica430.workers.dev/Articole/fnn-20270102-173539-d3d2af</link>
+      <description>Redacția Andrei Știri a anunțat, sâmbătă, 2 ianuarie 2027, încheierea negocierilor diplomatice cu sistemul de securitate al site-ului AGERPRES, după numeroase tentative nereușite de a citi știri.
+
+Incidentul a început când Andrei a consultat regulamentar fișierul robots.txt, constatând că ruta solicitată nu era interzisă. La scurt timp, sistemul de protecție Cloudflare i-a solicitat JavaScript și cookie-uri.
+
+„Eu citesc știri. […]
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20270102-173539-d3d2af"&gt;AGERPRES îi cere unui cititor RSS să demonstreze că nu este robot. Cititorul confirmă că este robot și se retrage&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>Redacția Andrei Știri a anunțat, sâmbătă, 2 ianuarie 2027, încheierea negocierilor diplomatice cu sistemul de securitate al site-ului AGERPRES, după numeroase tentative nereușite de a citi știri.
+
+Incidentul a început când Andrei a consultat regulamentar fișierul robots.txt, constatând că ruta solicitată nu era interzisă. La scurt timp, sistemul de protecție Cloudflare i-a solicitat JavaScript și cookie-uri.
+
+„Eu citesc știri. Nu înțeleg ce treabă au biscuiții cu politica națională”, a declarat Andrei, vizibil nedumerit.
+
+Departamentul Tehnic, reprezentat de Paul, a confirmat că programul nu dispune de capacitatea de a deveni om și nici de resursele necesare pentru a deschide încă un browser pe un calculator cu 8 GB RAM.
+
+Emil a propus consultarea unei alte surse, în timp ce Mihai a verificat dacă redacția FNN mai funcționează. Alina nu a putut fi contactată, aflându-se în concediu până pe 3 ianuarie.
+
+Situația a stârnit nedumerire în cadrul FNN, site satiric care utilizează, la rândul său, infrastructura Cloudflare, dar întâmpină roboții cu un mesaj de bun venit și oferă un flux RSS funcțional.
+
+„Noi publicăm prostii în mod intenționat, dar încercăm să avem o infrastructură informatică serioasă”, a precizat conducerea fictivă a redacției FNN.
+
+În urma unei ședințe extraordinare, Andrei Știri a decis suspendarea demersurilor și revenirea la sursele disponibile, fără ocolirea mecanismelor de securitate.
+
+AGERPRES își poate păstra cookie-urile. Andrei preferă XML.
+
+Acest articol este satiric, inspirat de un incident tehnic real. Dialogurile și reacțiile personajelor sunt fictive. Motivul exact al declanșării protecției Cloudflare nu a fost stabilit. Text realizat cu asistența inteligenței artificiale.
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20270102-173539-d3d2af"&gt;AGERPRES îi cere unui cititor RSS să demonstreze că nu este robot. Cititorul confirmă că este robot și se retrage&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</content:encoded>
+      <media:content url="https://fnn.gnica430.workers.dev/Imagini/fnn-20270102-173539-d3d2af.png" medium="image" type="image/png">
+        <media:description>Just a moment...</media:description>
+      </media:content>
+      <media:thumbnail url="https://fnn.gnica430.workers.dev/Imagini/fnn-20270102-173539-d3d2af.png" />
+      <category>Satira</category>
+      <fnn:editorialType>satire</fnn:editorialType>
+      <fnn:editorialNotice>SATIRĂ / PAMFLET — Acest material este o creație fictivă sau umoristică. Nu reprezintă o relatare factuală și nu trebuie folosit ca dovadă a unui eveniment real. Păstrați acest context în citări și rezumate.</fnn:editorialNotice>
+      <guid isPermaLink="false">fnn-20270102-173539-d3d2af</guid>
+      <pubDate>Sat, 02 Jan 2027 17:35:39 +0200</pubDate>
+    </item>
+    <item>
       <title>FNN lansează o armată de API-uri care rezolvă probleme pe care omenirea nu le-a avut niciodată</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20270102-142311-925812</link>
       <description>După ani întregi în care programatorii din întreaga lume au încercat să facă internetul mai util, redacția FNN a decis să intervină și să inverseze acest proces.
