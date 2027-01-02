@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { applyComments } from './comments-build.mjs';
 import { applyPublicationCredits } from './publication-credits.mjs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -10,6 +11,7 @@ const required = [
   'index.html', 'arhiva.html', 'despre.html', 'contact.html', 'muzeu.html', 'api-uri.html',
   'rss.html', 'contact-reveal.js', 'feed.xml', 'robots.txt', 'sitemap.xml', 'search-index.json',
   'BingSiteAuth.xml', 'googledc3f9f1bb90e47ae.html',
+  'fnn-comments.js', 'fnn-comments.css', 'fnn-comments-admin.js', 'moderare-comentarii.html',
   'Jocuri/index.html', 'Jocuri/duel-imobiliar.html', 'Jocuri/simulator-piata-muncii.html',
   'Muzeu/primul-excel-2015.xls', 'fnn-party.js', 'fnn-party.mp3'
 ];
@@ -85,6 +87,7 @@ for (const p of selected) {
 // Keep the deployed sitemap in sync with the required Contact page.
 fs.writeFileSync(path.join(out, 'sitemap.xml'), sitemap);
 applyPublicationCredits(out, selected);
+applyComments(out, selected);
 // Temporary celebration is injected into public page copies, never the editorial sources.
 const partyPages = p => /^(?:index|arhiva|despre|muzeu|api-uri|rss)\.html$/.test(p) ||
   /^Articole\/[A-Za-z0-9_-]+\.html$/.test(p);

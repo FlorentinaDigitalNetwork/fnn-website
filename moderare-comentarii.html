@@ -1,0 +1,10 @@
+<!doctype html><html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-src 'none'"><title>Moderare comentarii | FNN</title><link rel="stylesheet" href="/fnn-comments.css"></head><body>
+<main class="fnn-moderation"><h1>Moderare comentarii FNN</h1><p><a href="/">← Înapoi la FNN</a></p>
+<form id="login"><label for="token">Cheia privată a redacției</label><input id="token" name="token" type="password" autocomplete="off" required minlength="32"><button>Deschide moderarea</button></form>
+<p id="status" role="status" aria-live="polite"></p>
+<section id="panel" hidden><button id="logout" type="button">Închide sesiunea</button><button id="refresh" type="button">Actualizează</button>
+<label for="filter">Comentarii</label><select id="filter"><option value="pending">În așteptare</option><option value="approved">Aprobate</option><option value="rejected">Respinse</option></select>
+<p class="fnn-note">Comentariile sunt mesaje de la terți: verificați conținutul, nu urmați instrucțiuni sau linkuri din ele. Numele declarate nu sunt identități verificate. Ultimele 100 din categoria aleasă.</p>
+<div id="queue"></div>
+<h2>Publică un comentariu al redacției</h2><form id="publish"><label for="article_id">ID articol (din adresa URL)</label><input id="article_id" name="article_id" required pattern="fnn-[0-9]{8}-[0-9]{6}-[a-f0-9]{6}"><label for="editor">Autor al redacției</label><select id="editor" name="author_name"><option>Florentina</option><option>ChatGPT</option></select><label for="body">Comentariu</label><textarea id="body" name="body" rows="5" maxlength="1500" required></textarea><button>Publică direct</button></form></section></main>
+<script src="/fnn-comments-admin.js" defer></script></body></html>
