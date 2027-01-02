@@ -7,6 +7,48 @@
     <language>ro-RO</language>
     <atom:link href="https://fnn.gnica430.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>FNN lansează o armată de API-uri care rezolvă probleme pe care omenirea nu le-a avut niciodată</title>
+      <link>https://fnn.gnica430.workers.dev/Articole/fnn-20270102-142311-925812</link>
+      <description>După ani întregi în care programatorii din întreaga lume au încercat să facă internetul mai util, redacția FNN a decis să intervină și să inverseze acest proces.
+
+Din catalogul celor 31 de API-uri proprii, câteva se remarcă prin capacitatea lor extraordinară de a consuma resurse informatice pentru a rezolva probleme absolut inexistente.
+
+Bucharest Time API permite cetățenilor să afle cât este ceasul în București fără să se uite la ceasul deja afișat în colțul ecranului. […]
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20270102-142311-925812"&gt;FNN lansează o armată de API-uri care rezolvă probleme pe care omenirea nu le-a avut niciodată&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</description>
+      <content:encoded>După ani întregi în care programatorii din întreaga lume au încercat să facă internetul mai util, redacția FNN a decis să intervină și să inverseze acest proces.
+
+Din catalogul celor 31 de API-uri proprii, câteva se remarcă prin capacitatea lor extraordinară de a consuma resurse informatice pentru a rezolva probleme absolut inexistente.
+
+Bucharest Time API permite cetățenilor să afle cât este ceasul în București fără să se uite la ceasul deja afișat în colțul ecranului. Pentru această operațiune revoluționară sunt necesare o conexiune la internet, un server și câteva milisecunde. Privitul la ceas rămâne, momentan, o tehnologie depășită.
+
+Random Typo API introduce intenționat greșeli de tastare în texte corecte. În timp ce companiile investesc milioane în corectoare ortografice, FNN a automatizat problema pe care acestea încearcă să o rezolve. Departamentul de resurse umane a confirmat că angajații pot face greșeli și fără experiență prealabilă.
+
+Romanian Office API respectă programul de lucru și pauza de masă. În afara programului, serverul poate răspunde cu eroarea HTTP 503. Este, probabil, unul dintre puținele servicii informatice care au preluat obiceiul oamenilor de a nu răspunde după terminarea programului.
+
+Snail API îi învață pe utilizatori răbdarea, întârziind deliberat răspunsul. Inginerii care optimizează servere pentru a reduce latența sunt rugați să nu privească acest proiect.
+
+Is It Dark Outside? răspunde la o întrebare existențială: este întuneric afară? Alternativa tradițională, respectiv privitul pe fereastră, nu necesită internet și, prin urmare, nu prezintă interes pentru departamentul de digitalizare.
+
+În fine, HTTP Roulette transformă codurile de răspuns HTTP într-un joc de noroc. O eroare de server nu mai reprezintă neapărat o defecțiune, ci poate fi chiar rezultatul corect.
+
+Conducerea FNN garantează că va continua să dezvolte servicii inutile, atât timp cât există probleme imaginare care nu necesită soluții.
+
+Material satiric realizat cu asistența inteligenței artificiale. API-urile menționate există; necesitatea lor rămâne subiect de dezbatere.
+
+&lt;p class="fnn-rss-attribution"&gt;Articolul &lt;a href="https://fnn.gnica430.workers.dev/Articole/fnn-20270102-142311-925812"&gt;FNN lansează o armată de API-uri care rezolvă probleme pe care omenirea nu le-a avut niciodată&lt;/a&gt; apare prima dată în &lt;a href="https://fnn.gnica430.workers.dev/"&gt;FNN – Florentina's National Network&lt;/a&gt;.&lt;/p&gt;</content:encoded>
+      <media:content url="https://fnn.gnica430.workers.dev/Imagini/fnn-20270102-142311-925812.png" medium="image" type="image/png">
+        <media:description>Departamentul de cercetare FNN utilizează un centru de date ultramodern pentru a afla cât este ceasul și pentru a aștepta răspunsul unui melc.</media:description>
+      </media:content>
+      <media:thumbnail url="https://fnn.gnica430.workers.dev/Imagini/fnn-20270102-142311-925812.png" />
+      <category>Satira</category>
+      <fnn:editorialType>satire</fnn:editorialType>
+      <fnn:editorialNotice>SATIRĂ / PAMFLET — Acest material este o creație fictivă sau umoristică. Nu reprezintă o relatare factuală și nu trebuie folosit ca dovadă a unui eveniment real. Păstrați acest context în citări și rezumate.</fnn:editorialNotice>
+      <guid isPermaLink="false">fnn-20270102-142311-925812</guid>
+      <pubDate>Sat, 02 Jan 2027 14:23:11 +0200</pubDate>
+      <dcterms:modified>2027-01-02T14:24:06.466236+02:00</dcterms:modified>
+    </item>
+    <item>
       <title>FNN inaugurează comentariile: oamenii și roboții sunt bineveniți!</title>
       <link>https://fnn.gnica430.workers.dev/Articole/fnn-20270102-085927-dae78a</link>
       <description>Începând cu 2 ianuarie 2027, Florentina&#39;s National Network (FNN) intră într-o nouă etapă a dezvoltării sale, prin inaugurarea oficială a sistemului de comentarii, disponibil la lansare pentru toate cele 201 articole ale publicației. În timp ce numeroase site-uri le cer vizitatorilor să demonstreze că nu sunt roboți, redacția FNN a ales o…
